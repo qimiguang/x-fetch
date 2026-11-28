@@ -1,7 +1,7 @@
 {
   "username": "Tsla99T",
-  "updated_at": "2026-11-28T15:21:18Z",
-  "count": 33,
+  "updated_at": "2026-11-28T23:35:21Z",
+  "count": 31,
   "tweets": [
     {
       "text": "希望Jensen想得开\n他的历史地位不亚于乔布斯\n华人的男神！",
@@ -368,27 +368,6 @@
       "tweet_id": "2115794168274731354",
       "ctx_done": 1,
       "text_zh": "Muse的免费版越来越不禁用了"
-    },
-    {
-      "text": "Waymo真烧钱",
-      "link": "https://x.com/Tsla99T/status/2115581861321670966#m",
-      "date": "Wed, 28 Oct 2026 23:09:56 GMT",
-      "tweet_id": "2115581861321670966",
-      "quoted": {
-        "user": "mehauff7",
-        "text": "🚘Waymo 3Q 2026 Results\n\nOther Bets Division:\n\n                     2Q26     3Q25      3Q26\nRevenue   $382M  $344M  $372M   +8% YoY\nIncome    -$1.8B    -$1.4B    -$2.0B   -43%\n\nNote:\n@Waymo reports under Google’s \"Other Bets\" (includes businesses like G-Fiber, Wings), so exact taxi results are unknown",
-        "text_zh": "🚘Waymo 2026 年第三季度业绩\n\n其他投注部门：\n\n                     2Q26 3Q25 3Q26\n收入 3.82 亿美元 3.44 亿美元 3.72 亿美元 同比增长 8%\n收入 -$1.8B -$1.4B -$2.0B -43%\n\n注意：\n@Waymo 根据 Google 的“其他赌注”（包括 G-Fiber、Wings 等企业）进行报告，因此确切的出租车结果未知"
-      },
-      "ctx_done": 1,
-      "text_zh": "Waymo真烧钱"
-    },
-    {
-      "text": "FSD终于学会了no turn on red？\n\nVideo",
-      "link": "https://x.com/Tsla99T/status/2115567388389408799#m",
-      "date": "Wed, 28 Oct 2026 22:12:25 GMT",
-      "tweet_id": "2115567388389408799",
-      "ctx_done": 1,
-      "text_zh": "FSD终于学会了no turn on red？\n\nVideo"
     }
   ]
 }

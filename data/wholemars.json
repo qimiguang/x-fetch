@@ -1,7 +1,7 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-11-28T15:21:31Z",
-  "count": 130,
+  "updated_at": "2026-11-28T23:35:31Z",
+  "count": 124,
   "tweets": [
     {
       "text": "Tesla Self-Driving 15 took me down the Sunset Strip to Chateau Marmont https://t.co/9djCjnkLGS",
@@ -1599,99 +1599,6 @@
       "tweet_id": "2115588593033044183",
       "ctx_done": 1,
       "text_zh": "哦，该死，这太令人失望了。仅订阅者群聊仅适用于订阅者数为 800 人或更少的人，所以我无法创建一个.. 这令人失望且有点奇怪，因为群聊最多支持 1,000 人\n\n希望这很快就会改变！"
-    },
-    {
-      "text": "5 minute EV fast charging",
-      "link": "https://x.com/wholemars/status/2115587671376695550#m",
-      "date": "Wed, 28 Oct 2026 23:33:01 GMT",
-      "tweet_id": "2115587671376695550",
-      "ctx_done": 1,
-      "text_zh": "5分钟EV快速充电"
-    },
-    {
-      "text": "anyone know how to create one? can't see the option",
-      "link": "https://x.com/wholemars/status/2115586768754069664#m",
-      "date": "Wed, 28 Oct 2026 23:29:26 GMT",
-      "tweet_id": "2115586768754069664",
-      "reply_to": "wholemars",
-      "ctx_done": 1,
-      "text_zh": "有人知道如何创建一个吗？看不到该选项"
-    },
-    {
-      "text": "Except for the parts you chased out to Florida, Texas, and Louisiana\nVideo",
-      "link": "https://x.com/wholemars/status/2115584906139144268#m",
-      "date": "Wed, 28 Oct 2026 23:22:01 GMT",
-      "tweet_id": "2115584906139144268",
-      "quoted": {
-        "user": "CAgovernor",
-        "text": "The future of space and technology is all happening right here in California.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/media/HVu8hrubYAASTrY.jpg",
-            "local": "2115584906139144268q_0.jpg"
-          }
-        ],
-        "text_zh": "太空和技术的未来都发生在加利福尼亚州。"
-      },
-      "ctx_done": 1,
-      "text_zh": "除了你追到佛罗里达州、德克萨斯州和路易斯安那州的部分\n视频"
-    },
-    {
-      "text": "my subscriber group chat gonna be wild\nVideo",
-      "link": "https://x.com/wholemars/status/2115583264815792389#m",
-      "date": "Wed, 28 Oct 2026 23:15:30 GMT",
-      "tweet_id": "2115583264815792389",
-      "quoted": {
-        "user": "XCreators",
-        "text": "Introducing Subscriber-only Group Chats.\n\nChat in real time with your most loyal supporters and build a community that keeps them subscribed. Now in beta for creators with 800 or fewer subscribers. Set yours up in Creator Studio > Subscriptions.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2115525011188436992/img/hHerGm8L2AeP0erp.jpg",
-            "local": "2115583264815792389q_0.jpg"
-          }
-        ],
-        "text_zh": "推出仅限订阅者的群聊。\n\n与最忠实的支持者实时聊天，并建立一个让他们订阅的社区。现在针对订阅者数量为 800 名或更少的创作者提供测试版。在 Creator Studio > 订阅中进行设置。"
-      },
-      "ctx_done": 1,
-      "text_zh": "我的订户群聊会很疯狂\n视频"
-    },
-    {
-      "text": "44% of our @starlink installations are complete. \n(That’s 44 out of every 100 if you're reading this, Dan Orlovsky.)\nVideo",
-      "link": "https://x.com/united/status/2115557099891761437#m",
-      "date": "Wed, 28 Oct 2026 21:31:32 GMT",
-      "tweet_id": "2115557099891761437",
-      "quoted": {
-        "user": "PatMcAfeeShow",
-        "text": "There's no way @danorlovsky7 😂😂😂\n\n#PMSLive",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2114779860870569984/img/WiTVAQh_dxxXfkfV.jpg",
-            "local": "2115557099891761437q_0.jpg"
-          }
-        ],
-        "text_zh": "没办法@danorlovsky7😂😂😂\n\n#PMSLive"
-      },
-      "ctx_done": 1,
-      "text_zh": "我们的@starlink 安装已完成 44%。 \n（丹·奥尔洛夫斯基，如果你正在读这篇文章，那么每 100 个中有 44 个。）\n视频"
-    },
-    {
-      "text": "The problems Neuralink are solving are almost “biblical in proportion.”\n“The lame can walk. The mute can speak.”\n— Thrive Capital’s Dr. Nworah Ayogu\n@elonmusk\nVideo",
-      "link": "https://x.com/sourceryy/status/2115540638997590333#m",
-      "date": "Wed, 28 Oct 2026 20:26:07 GMT",
-      "tweet_id": "2115540638997590333",
-      "quoted": {
-        "user": "neuralink",
-        "text": "Early Neuralink speech restoration data:\n\nWe are enabling speech to text and voice at conversational rates in participants with ALS. One participant achieved 75 WPM at 5.8% WER on a 125k-word vocabulary in their first week.",
-        "text_zh": "早期Neuralink语音恢复数据：\n\n我们正在为 ALS 参与者提供以会话速率进行语音转文本和语音的功能。一名参与者在第一周的 125,000 单词词汇中取得了 75 WPM 的成绩，WER 为 5.8%。"
-      },
-      "ctx_done": 1,
-      "text_zh": "Neuralink 正在解决的问题几乎是“符合圣经的”。\n“瘸子能走路，哑巴能说话。”\n— Thrive Capital 的 Nworah Ayogu 博士\n@埃隆马斯克\n视频"
     }
   ]
 }
