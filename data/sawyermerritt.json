@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-11-28T23:35:43Z",
-  "count": 164,
+  "updated_at": "2026-11-29T06:47:57Z",
+  "count": 163,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -1776,27 +1776,6 @@
       "reply_to": "SawyerMerritt",
       "ctx_done": 1,
       "text_zh": "归档：docs.fcc.gov/public/attachme..."
-    },
-    {
-      "text": "Tesla knows you won't want to use anything else after you try it.",
-      "link": "https://x.com/SawyerMerritt/status/2115649071251677290#m",
-      "date": "Thu, 29 Oct 2026 03:37:00 GMT",
-      "tweet_id": "2115649071251677290",
-      "quoted": {
-        "user": "ethanmckanna",
-        "text": "Robotaxi now gives people their first ride for free",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HVw3i0QXUAEQob-.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HVw3i0QXUAEQob-.jpg?name=orig",
-            "local": "2115649071251677290q_0.jpg"
-          }
-        ],
-        "text_zh": "Robotaxi 现在为人们提供免费的第一次乘车服务"
-      },
-      "ctx_done": 1,
-      "text_zh": "特斯拉知道您在尝试后就不会再想使用其他任何东西。"
     }
   ]
 }
