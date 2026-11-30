@@ -1,8 +1,281 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-11-29T23:55:02Z",
+  "updated_at": "2026-11-30T07:26:40Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "RT @teslaownersSV: TED's Chris Anderson on @elonmusk: \"The world's most remarkable living entrepreneur.\" https://t.co/t6btba3xJi",
+      "link": "https://x.com/teslaownersSV/status/2127294893248962806",
+      "date": "Mon Nov 30 06:53:20 +0000 2026",
+      "tweet_id": "2127294893248962806",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
+          "local": "2127294893248962806_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
+          "local": "2127294893248962806_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：TED 的 Chris Anderson 在 @elonmusk 上：“世界上最杰出的在世企业家。” https://t.co/t6btba3xJi"
+    },
+    {
+      "text": "TED's Chris Anderson on @elonmusk: \"The world's most remarkable living entrepreneur.\" https://t.co/t6btba3xJi",
+      "link": "https://x.com/teslaownersSV/status/2127251269194547346",
+      "date": "Mon Nov 30 03:59:59 +0000 2026",
+      "tweet_id": "2127251269194547346",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
+          "local": "2127251269194547346_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
+          "local": "2127251269194547346_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "TED 的克里斯·安德森 (Chris Anderson) 在@elonmusk 上说道：“世界上最杰出的在世企业家。” https://t.co/t6btba3xJi"
+    },
+    {
+      "text": "Jensen Huang on Elon Musk:\n\n\"As far as I know, there's only one person in the world who could do that.\"\n\n@elonmusk was quoted 18 to 24 months for a 100,000 GPU cluster. His post on Sep 2, 2024: \"From start to finish, it was done in 122 days.\"\n\nVideo: @BG2Pod, @spacexai, https://t.co/AAfzRcWj6Y",
+      "link": "https://x.com/teslaownersSV/status/2127245905665413264",
+      "date": "Mon Nov 30 03:38:40 +0000 2026",
+      "tweet_id": "2127245905665413264",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127245870441660416/pu/vid/avc1/1280x720/3uqB472tUjdcJwK1.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127245870441660416/pu/img/bkl0rGzZ1vAzO4ci.jpg",
+          "local": "2127245905665413264_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127245870441660416/pu/vid/avc1/1280x720/3uqB472tUjdcJwK1.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127245870441660416/pu/img/bkl0rGzZ1vAzO4ci.jpg",
+          "local": "2127245905665413264_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "This weekend, the @xAI team brought our Colossus 100k H100 training cluster online. From start to finish, it was done in 122 days. \n\nColossus is the most powerful AI training system in the world. Moreover, it will double in size to 200k (50k H200s) in a few months. \n\nExcellent",
+        "text_zh": "本周末，@xAI 团队将我们的 Colossus 100k H100 训练集群上线。从开始到完成，历时122天。 \n\nColossus 是世界上最强大的人工智能训练系统。此外，几个月后其规模将增加一倍，达到 200k（50k H200）。 \n\n出色的"
+      },
+      "ctx_done": 1,
+      "text_zh": "黄仁勋谈埃隆·马斯克：\n\n“据我所知，世界上只有一个人能做到这一点。”\n\n@elonmusk 引用了 100,000 个 GPU 集群需要 18 到 24 个月的时间。他在 2024 年 9 月 2 日发帖称：“从开始到结束，只用了 122 天就完成了。”\n\n视频：@BG2Pod、@spacexai、https://t.co/AAfzRcWj6Y"
+    },
+    {
+      "text": "From an old Ford dealership to Giga Texas\n\n@elonmusk at Cyber Rodeo, the Giga Texas grand opening, Apr 7 2022. Video: Tesla https://t.co/4CTNjOgRyp",
+      "link": "https://x.com/teslaownersSV/status/2127236168152498537",
+      "date": "Mon Nov 30 02:59:59 +0000 2026",
+      "tweet_id": "2127236168152498537",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127236103342006272/pu/vid/avc1/1280x720/y07PGQNDSJbgeYvP.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127236103342006272/pu/img/2GIlx1HLFq_Nhwnf.jpg",
+          "local": "2127236168152498537_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127236103342006272/pu/vid/avc1/1280x720/y07PGQNDSJbgeYvP.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127236103342006272/pu/img/2GIlx1HLFq_Nhwnf.jpg",
+          "local": "2127236168152498537_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "从旧的福特经销店到德克萨斯州超级工厂\n\n@elonmusk 在 Cyber Rodeo，Giga Texas 盛大开幕式上，2022 年 4 月 7 日。视频：Tesla https://t.co/4CTNjOgRyp"
+    },
+    {
+      "text": "Holiday light show season is here.\n\nWho's putting on a Tesla Light Show this December? Driveway, cul-de-sac, a whole row of Teslas.\n\nDrop your video below. Share yours.",
+      "link": "https://x.com/teslaownersSV/status/2127228660037902342",
+      "date": "Mon Nov 30 02:30:09 +0000 2026",
+      "tweet_id": "2127228660037902342",
+      "ctx_done": 1,
+      "text_zh": "假日灯光秀季节到了。\n\n今年 12 月谁将举办特斯拉灯光秀？车道、死胡同、一整排特斯拉。\n\n将您的视频放在下面。分享你的。"
+    },
+    {
+      "text": "What does a Typical Tesla store in Japan look like? https://t.co/wfi6IhZJp9",
+      "link": "https://x.com/teslaownersSV/status/2127224238759428344",
+      "date": "Mon Nov 30 02:12:35 +0000 2026",
+      "tweet_id": "2127224238759428344",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127223066325307392/vid/avc1/720x1280/Sj1nOwgBDsshwzL8.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127223066325307392/img/oE4iplwpZR8TP-1w.jpg",
+          "local": "2127224238759428344_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127223066325307392/vid/avc1/720x1280/Sj1nOwgBDsshwzL8.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127223066325307392/img/oE4iplwpZR8TP-1w.jpg",
+          "local": "2127224238759428344_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Visiting the Tesla Store in Yokohama https://t.co/FHXc937HTY",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
+            "local": "2127224238759428344q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
+            "local": "2127224238759428344q_1.jpg"
+          }
+        ],
+        "text_zh": "参观横滨特斯拉专卖店 https://t.co/FHXc937HTY"
+      },
+      "ctx_done": 1,
+      "text_zh": "日本典型的特斯拉商店是什么样的？ https://t.co/wfi6IhZJp9"
+    },
+    {
+      "text": "RT @darenyoong: What does the future of X Takeover—and the broader Muskonomy—look like from the inside? ⚡🚀\n\nRight after X Takeover Japan 20…",
+      "link": "https://x.com/teslaownersSV/status/2127223343426502842",
+      "date": "Mon Nov 30 02:09:01 +0000 2026",
+      "tweet_id": "2127223343426502842",
+      "ctx_done": 1,
+      "text_zh": "RT @darenyoong：从内部来看，X Takeover 以及更广泛的 Muskonomy 的未来是什么样的？ ⚡🚀\n\nX Takeover Japan 20 之后……"
+    },
+    {
+      "text": "What does the future of X Takeover—and the broader Muskonomy—look like from the inside? ⚡🚀\n\nRight after X Takeover Japan 2026 in Yokohama, I sat down with @teslaownersSV Founder &amp; President John Stringer and VP Kelvin Gee—the builders behind the world's largest Tesla community https://t.co/DuOButdmAt",
+      "link": "https://x.com/darenyoong/status/2127223263231357386",
+      "date": "Mon Nov 30 02:08:42 +0000 2026",
+      "tweet_id": "2127223263231357386",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127221056650027008/vid/avc1/1920x1080/vvUG9rx1C62j9qHL.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127221056650027008/img/anxQIUuEY0XX7U99.jpg",
+          "local": "2127223263231357386_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127221056650027008/vid/avc1/1920x1080/vvUG9rx1C62j9qHL.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127221056650027008/img/anxQIUuEY0XX7U99.jpg",
+          "local": "2127223263231357386_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "从内部来看，X Takeover 以及更广泛的 Muskonomy 的未来是什么样的？ ⚡🚀\n\n在横滨举行的 2026 年 X Takeover Japan 会议结束后，我与 @teslaownersSV 创始人兼总裁 John Stringer 和副总裁 Kelvin Gee 坐下来，他们是世界上最大的 Tesla 社区背后的建设者 https://t.co/DuOButdmAt"
+    },
+    {
+      "text": "Elon Musk on combining SpaceX and Tesla:\n\n\"But I do think there's a lot of merit to combining the companies.\"\n\n@elonmusk on the SpaceX Q3 2026 earnings call.\n\nhttps://t.co/NSjJNPQgh3 https://t.co/F9k1EXH3LE",
+      "link": "https://x.com/teslaownersSV/status/2127223050672218185",
+      "date": "Mon Nov 30 02:07:51 +0000 2026",
+      "tweet_id": "2127223050672218185",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127223023669272576/pu/vid/avc1/1280x720/pVyydK9dOUTzVYoD.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127223023669272576/pu/img/KxJGY_GVFeoqy3I3.jpg",
+          "local": "2127223050672218185_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127223023669272576/pu/vid/avc1/1280x720/pVyydK9dOUTzVYoD.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127223023669272576/pu/img/KxJGY_GVFeoqy3I3.jpg",
+          "local": "2127223050672218185_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "JUST IN: SpaceX and Tesla are closing in on a merger that would be the biggest deal ever, and it could come before the end of the year, WSJ reports.\n\nIndependent committees at both companies are negotiating. @elonmusk has said he can't be in the discussions because he leads both.",
+        "text_zh": "据《华尔街日报》报道，SpaceX 和特斯拉即将完成合并，这将是有史以来最大的交易，可能会在今年年底前完成。\n\n两家公司的独立委员会正在进行谈判。 @elonmusk 表示他不能参加讨论，因为他领导着这两项讨论。"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈 SpaceX 和特斯拉的合并：\n\n“但我确实认为合并这些公司有很多好处。”\n\n@elonmusk 在 SpaceX 2026 年第三季度财报电话会议上。\n\nhttps://t.co/NSjJNPQgh3 https://t.co/F9k1EXH3LE"
+    },
+    {
+      "text": "Visiting the Tesla Store in Yokohama https://t.co/FHXc937HTY",
+      "link": "https://x.com/teslaownersSV/status/2127222885072928905",
+      "date": "Mon Nov 30 02:07:12 +0000 2026",
+      "tweet_id": "2127222885072928905",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
+          "local": "2127222885072928905_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
+          "local": "2127222885072928905_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "参观横滨特斯拉专卖店 https://t.co/FHXc937HTY"
+    },
+    {
+      "text": "When Elon turned a shareholder meeting into a drive-in\n\n@elonmusk at Tesla's 2020 Annual Meeting and Battery Day. Video: Tesla https://t.co/ISsaWj83ON",
+      "link": "https://x.com/teslaownersSV/status/2127221232382689340",
+      "date": "Mon Nov 30 02:00:38 +0000 2026",
+      "tweet_id": "2127221232382689340",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127221181384126464/pu/vid/avc1/1280x720/7PjflzKs5PL1LUY6.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127221181384126464/pu/img/98BiscWSrfEFYj1a.jpg",
+          "local": "2127221232382689340_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2127221181384126464/pu/vid/avc1/1280x720/7PjflzKs5PL1LUY6.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127221181384126464/pu/img/98BiscWSrfEFYj1a.jpg",
+          "local": "2127221232382689340_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "当埃隆把股东大会变成汽车影院时\n\n@elonmusk 在特斯拉 2020 年年会和电池日上。视频：特斯拉 https://t.co/ISsaWj83ON"
+    },
+    {
+      "text": "Yokohama Japan @darenyoong @1florianschmid @kgee https://t.co/mAEIjLhgo8",
+      "link": "https://x.com/teslaownersSV/status/2127218935128846369",
+      "date": "Mon Nov 30 01:51:30 +0000 2026",
+      "tweet_id": "2127218935128846369",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYVmVt1WQAAQjX4.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYVmVt1WQAAQjX4.jpg?format=jpg&name=large",
+          "local": "2127218935128846369_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYVmVt1WQAAQjX4.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYVmVt1WQAAQjX4.jpg?format=jpg&name=large",
+          "local": "2127218935128846369_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "日本横滨 @darenyoong @1florianschmid @kgee https://t.co/mAEIjLhgo8"
+    },
+    {
+      "text": "RT @Teslalightshows: FINLAND DID IT AGAIN 🇫🇮 with ONE SERIOUSLY BIG @Tesla Light Show in HYVINKÄÄ with @teslaclubfin and @enhauto... It was…",
+      "link": "https://x.com/teslaownersSV/status/2127194239952138737",
+      "date": "Mon Nov 30 00:13:22 +0000 2026",
+      "tweet_id": "2127194239952138737",
+      "ctx_done": 1,
+      "text_zh": "RT @Teslalightshows：芬兰再次做到了🇫🇮，与 @teslaclubfin 和 @enhauto 一起在 HYVINKää 举办了一场大型 @Tesla 灯光秀……那是……"
+    },
     {
       "text": "Elon Musk on USAID:\n\n\"Some of the things that I say will be incorrect and should be corrected. So nobody's going to bat a thousand.\"\n\n@elonmusk in the Oval Office with President Trump, Feb 11, 2025.\n\nVideo: The White House https://t.co/zywknPXZCe",
       "link": "https://x.com/teslaownersSV/status/2127172323811958944",
@@ -89,6 +362,28 @@
       "tweet_id": "2127155636802666751",
       "ctx_done": 1,
       "text_zh": "SpaceX 和特斯拉即将达成一项交易，该交易将巩固埃隆·马斯克的商业帝国，并成为有史以来最大的企业合作 https://t.co/jtshKcvHiH"
+    },
+    {
+      "text": "FINLAND DID IT AGAIN 🇫🇮 with ONE SERIOUSLY BIG @Tesla Light Show in HYVINKÄÄ with @teslaclubfin and @enhauto... It was freezing out there but the SHOW WAS HOT 🔥🔥🔥\n\n🚨🔉 PLAY IT LOAD 🔉🚨\n\nMade on Earth by HUMAN POPSICLES 🥶🌍❤️ https://t.co/VBQdTARuqS",
+      "link": "https://x.com/Teslalightshows/status/2127151330192220571",
+      "date": "Sun Nov 29 21:22:52 +0000 2026",
+      "tweet_id": "2127151330192220571",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127140958089179136/vid/avc1/1920x1080/0D4u7_E3mdY1Krea.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127140958089179136/img/-EyR4RL__Jyq4dPI.jpg",
+          "local": "2127151330192220571_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127140958089179136/vid/avc1/1920x1080/0D4u7_E3mdY1Krea.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127140958089179136/img/-EyR4RL__Jyq4dPI.jpg",
+          "local": "2127151330192220571_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "芬兰再次做到了🇫🇮，与 @teslaclubfin 和 @enhauto 在 HYVINKä 举办了一场大型 @Tesla 灯光秀……那里很冷，但演出很火爆 🔥🔥🔥\n\n🚨🔉 尽情玩耍🔉🚨\n\n由人类冰棒在地球上制造🥶🌍❤️ https://t.co/VBQdTARuqS"
     },
     {
       "text": "Elon Musk and Shivon with Trump at Mar a Lago https://t.co/isxGwkAbi2",
@@ -4583,269 +4878,6 @@
       "tweet_id": "2125994310680363446",
       "ctx_done": 1,
       "text_zh": "RT @ALScyborg：本周，Elon 在 X 上🚀 我排名前 8 的 @elonmusk 帖子：\n\n1️⃣ 🎁 美国每个孩子都有两份 @SpaceX 股份\n2️⃣🤝@nvidia b…"
-    },
-    {
-      "text": "JUST IN: Tesla is now the #1 brand for German drivers switching from petrol or diesel to a new EV, according to Germany's largest car insurer\n\nAmong private drivers who made the switch from January to September 2026:\n\nTesla: 10.1% (up from 5.6% in 2025)\nSkoda: 9.8%\nBMW: 7.1% https://t.co/Bvaj0hQznk",
-      "link": "https://x.com/teslaownersSV/status/2125991576346476886",
-      "date": "Thu Nov 26 16:34:25 +0000 2026",
-      "tweet_id": "2125991576346476886",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYEKEmKawAEVYoO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYEKEmKawAEVYoO.jpg?format=jpg&name=large",
-          "local": "2125991576346476886_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYEKEmKawAEVYoO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYEKEmKawAEVYoO.jpg?format=jpg&name=large",
-          "local": "2125991576346476886_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "最新消息：根据德国最大的汽车保险公司的数据，特斯拉现在是德国司机从汽油或柴油转向新型电动汽车的第一品牌\n\n在 2026 年 1 月至 9 月期间更换的私人司机中：\n\n特斯拉：10.1%（高于 2025 年的 5.6%）\n斯柯达：9.8%\n宝马：7.1% https://t.co/Bvaj0hQznk"
-    },
-    {
-      "text": "Some battles you can't fight for someone. You can only refuse to leave their side.",
-      "link": "https://x.com/teslaownersSV/status/2125991321173385390",
-      "date": "Thu Nov 26 16:33:24 +0000 2026",
-      "tweet_id": "2125991321173385390",
-      "ctx_done": 1,
-      "text_zh": "有些战斗你无法为某人而战。你只能拒绝离开他们的身边。"
-    },
-    {
-      "text": "What's luv?\n\nAshanti",
-      "link": "https://x.com/teslaownersSV/status/2125990422518612048",
-      "date": "Thu Nov 26 16:29:50 +0000 2026",
-      "tweet_id": "2125990422518612048",
-      "ctx_done": 1,
-      "text_zh": "爱是什么？\n\n阿散蒂"
-    },
-    {
-      "text": "Happy Thanksgiving to the Musk family and to all of you.\n\nMaye Musk on Thanksgiving 2019, about Elon, Kimbal and Tosca: \"I am so thankful for my three children who are doing good for this world (and maybe other worlds?)\"\nThat's a proud mom. https://t.co/piF5EYbZLV",
-      "link": "https://x.com/teslaownersSV/status/2125989880471929304",
-      "date": "Thu Nov 26 16:27:41 +0000 2026",
-      "tweet_id": "2125989880471929304",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYEIh3wawAYhVmt.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYEIh3wawAYhVmt.jpg?format=jpg&name=large",
-          "local": "2125989880471929304_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYEIh3wawAYhVmt.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYEIh3wawAYhVmt.jpg?format=jpg&name=large",
-          "local": "2125989880471929304_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "祝马斯克家族和你们所有人感恩节快乐。\n\n梅耶·马斯克 (Maye Musk) 在 2019 年感恩节谈到埃隆 (Elon)、金巴尔 (Kimbal) 和托斯卡 (Tosca) 时表示：“我非常感谢我的三个孩子，他们为这个世界（也许还有其他世界？）做出了贡献。”\n这是一位值得骄傲的妈妈。 https://t.co/piF5EYbZLV"
-    },
-    {
-      "text": "Elon on X, this week 🚀 My ranked top 8 @elonmusk posts:\n\n1️⃣ 🎁 Two @SpaceX shares for every child in America\n2️⃣ 🤝 @nvidia brings Jensen Huang back: \"The mistake has been corrected\"\n3️⃣ 🛰️ @BrendanCarrFCC and the @FCC approve 1 million SpaceX Starmind satellites\n4️⃣ 🚗 @Tesla FSD https://t.co/TIvUdYF5Cq",
-      "link": "https://x.com/ALScyborg/status/2125986775843868996",
-      "date": "Thu Nov 26 16:15:20 +0000 2026",
-      "tweet_id": "2125986775843868996",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125985833992011776/vid/avc1/1920x1080/pJTroMYHGSdG-Bqw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125985833992011776/img/_XFsu7GdssIJwDVm.jpg",
-          "local": "2125986775843868996_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125985833992011776/vid/avc1/1920x1080/pJTroMYHGSdG-Bqw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125985833992011776/img/_XFsu7GdssIJwDVm.jpg",
-          "local": "2125986775843868996_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Elon 在 X 上，本周 🚀 我排名前 8 的 @elonmusk 帖子：\n\n1️⃣ 🎁 美国每个孩子都有两份 @SpaceX 股份\n2️⃣ 🤝 @nvidia 让黄仁勋回来：“错误已被纠正”\n3️⃣ 🛰️ @BrendanCarrFCC 和 @FCC 批准 100 万颗 SpaceX Starmind 卫星\n4️⃣ 🚗 @特斯拉 FSD https://t.co/TIvUdYF5Cq"
-    },
-    {
-      "text": "JUST IN: Tesla Roadster's flying launch just won Moment of the Year at the 2027 https://t.co/01pn64fIli Awards\n\nTop Gear watched it live: \"That was comfortably the most astonishing thing I have ever seen.\"\n\nA car flipping through the air on jets of compressed gas, then landing on https://t.co/hJvqOkXSHF",
-      "link": "https://x.com/teslaownersSV/status/2125972308871582157",
-      "date": "Thu Nov 26 15:17:51 +0000 2026",
-      "tweet_id": "2125972308871582157",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYD4jEbboAAS2af.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYD4jEbboAAS2af.jpg?format=jpg&name=large",
-          "local": "2125972308871582157_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYD4jEbboAAS2af.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYD4jEbboAAS2af.jpg?format=jpg&name=large",
-          "local": "2125972308871582157_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：特斯拉 Roadster 的飞行发射刚刚荣获 2027 年年度最佳时刻 https://t.co/01pn64fIli 奖\n\nTop Gear 观看了现场直播：“这是我见过的最令人惊讶的事情。”\n\n一辆汽车通过压缩气体喷射在空中翻转，然后降落在 https://t.co/hJvqOkXSHF"
-    },
-    {
-      "text": "Elon Musk on why even a millionth of the Sun's energy changes everything\n\n\"If we say that our goal is to even get a millionth of the sun's energy, that would be more than a thousand times as much energy as could possibly be produced on Earth.\" https://t.co/j0GKB2OhRI",
-      "link": "https://x.com/teslaownersSV/status/2125971460607050207",
-      "date": "Thu Nov 26 15:14:29 +0000 2026",
-      "tweet_id": "2125971460607050207",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125971393330450432/vid/avc1/1920x1080/wcdebNMJBMQ_2meS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125971393330450432/img/03QEhdYmHsKEwGoa.jpg",
-          "local": "2125971460607050207_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125971393330450432/vid/avc1/1920x1080/wcdebNMJBMQ_2meS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125971393330450432/img/03QEhdYmHsKEwGoa.jpg",
-          "local": "2125971460607050207_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "If SpaceX succeeds in making life multiplanetary and harnessing even a millionth of the Sun’s energy, it will be worth about a million times the current global economy.\n\nThese are obviously absurdly difficult goals, but there is a path to achieving them.\n\nI recommend holding on",
-        "text_zh": "如果 SpaceX 成功地让生命进入多行星并利用哪怕是百万分之一的太阳能量，其价值将是当前全球经济的约一百万倍。\n\n这些显然是极其困难的目标，但有一条实现它们的途径。\n\n我建议坚持下去"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克解释为什么即使是百万分之一的太阳能量也会改变一切\n\n“如果我们的目标是获得太阳能量的百万分之一，那么这将是地球上可能产生的能量的一千倍以上。” https://t.co/j0GKB2OhRI"
-    },
-    {
-      "text": "Elon Musk on why catching Starship changes everything\n\n\"Nine months to refurbish between flights... Starship is designed... to be reused immediately.\" https://t.co/wkz6H9uAHX",
-      "link": "https://x.com/teslaownersSV/status/2125971032855183408",
-      "date": "Thu Nov 26 15:12:47 +0000 2026",
-      "tweet_id": "2125971032855183408",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125970977045848064/vid/avc1/1920x1080/AA-qDsESbdU_uurR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125970977045848064/img/gh9pB7Uj3rdnyowR.jpg",
-          "local": "2125971032855183408_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125970977045848064/vid/avc1/1920x1080/AA-qDsESbdU_uurR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125970977045848064/img/gh9pB7Uj3rdnyowR.jpg",
-          "local": "2125971032855183408_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Hard to believe this finally happened https://t.co/427CZqEEZY",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=large",
-            "local": "2125971032855183408q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=large",
-            "local": "2125971032855183408q_1.jpg"
-          }
-        ],
-        "text_zh": "很难相信这最终发生了 https://t.co/427CZqEEZY"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 讲述为何捕捉星际飞船会改变一切\n\n“两次飞行之间需要九个月的时间进行翻新……星际飞船的设计……可以立即重复使用。” https://t.co/wkz6H9uAHX"
-    },
-    {
-      "text": "JUST IN: SpaceX will invest at least $10 million to give a historic Louisiana school a new future\n\nUL Lafayette confirms a 40-year lease of the former Pecan Island School in Vermilion Parish, just miles from the planned Starbase Louisiana.\n\nClosed since Hurricane Rita in 2005, https://t.co/HvCiKVn5OE",
-      "link": "https://x.com/teslaownersSV/status/2125969705924264326",
-      "date": "Thu Nov 26 15:07:31 +0000 2026",
-      "tweet_id": "2125969705924264326",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYD2LjNbYAAHH2I.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYD2LjNbYAAHH2I.jpg?format=jpg&name=large",
-          "local": "2125969705924264326_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYD2LjNbYAAHH2I.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYD2LjNbYAAHH2I.jpg?format=jpg&name=large",
-          "local": "2125969705924264326_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：SpaceX 将投资至少 1000 万美元，为路易斯安那州一所历史悠久的学校带来新的未来\n\nUL Lafayette 确认对位于 Vermilion Parish 的前山核桃岛学校 (Pecan Island School) 进行 40 年租约，该学校距离计划中的路易斯安那州 Starbase 仅几英里。\n\n自 2005 年丽塔飓风以来一直关闭，https://t.co/HvCiKVn5OE"
-    },
-    {
-      "text": "If SpaceX succeeds in making life multiplanetary and harnessing even a millionth of the Sun’s energy, it will be worth about a million times the current global economy.\n\nThese are obviously absurdly difficult goals, but there is a path to achieving them.\n\nI recommend holding on",
-      "link": "https://x.com/elonmusk/status/2125867208358105441",
-      "date": "Thu Nov 26 08:20:13 +0000 2026",
-      "tweet_id": "2125867208358105441",
-      "reply_to": "elonmusk",
-      "ctx_done": 1,
-      "text_zh": "如果 SpaceX 成功地让生命进入多行星并利用哪怕是百万分之一的太阳能量，其价值将是当前全球经济的约一百万倍。\n\n这些显然是极其困难的目标，但有一条实现它们的途径。\n\n我建议坚持下去"
-    },
-    {
-      "text": "RT @stevenmarkryan: In case you missed my chat with @teslaownersSV 🚀\n\nWe covered a LOT of ground:\n\nTIMESTAMPS:\n\n0:00 Coming up\n0:59 Welcome…",
-      "link": "https://x.com/teslaownersSV/status/2125859457616019656",
-      "date": "Thu Nov 26 07:49:25 +0000 2026",
-      "tweet_id": "2125859457616019656",
-      "ctx_done": 1,
-      "text_zh": "RT @stevenmarkryan：如果你错过了我与 @teslaownersSV 的聊天🚀\n\n我们涵盖了很多内容：\n\n时间戳：\n\n0:00 即将到来\n0:59 欢迎..."
-    },
-    {
-      "text": "Hard to believe this finally happened https://t.co/427CZqEEZY",
-      "link": "https://x.com/elonmusk/status/2125858270296285463",
-      "date": "Thu Nov 26 07:44:42 +0000 2026",
-      "tweet_id": "2125858270296285463",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=large",
-          "local": "2125858270296285463_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYCQ0_WWIAA08im.jpg?format=jpg&name=large",
-          "local": "2125858270296285463_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "很难相信这最终发生了 https://t.co/427CZqEEZY"
-    },
-    {
-      "text": "In case you missed my chat with @teslaownersSV 🚀\n\nWe covered a LOT of ground:\n\nTIMESTAMPS:\n\n0:00 Coming up\n0:59 Welcome Steven Mark Ryan\n1:39 Reaction to the Starship catch\n4:38 Starlink after Starship\n7:05 Data centers in space\n11:00 Replacing GPUs in orbit\n14:43 Power, cooling",
-      "link": "https://x.com/stevenmarkryan/status/2125844809646833870",
-      "date": "Thu Nov 26 06:51:13 +0000 2026",
-      "tweet_id": "2125844809646833870",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2124563178390732800/vid/avc1/1920x1080/oP8aFnOkpMprdVAN.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2124563178390732800/img/EbmqRqRzjIJ3M7qj.jpg",
-          "local": "2125844809646833870_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2124563178390732800/vid/avc1/1920x1080/oP8aFnOkpMprdVAN.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2124563178390732800/img/EbmqRqRzjIJ3M7qj.jpg",
-          "local": "2125844809646833870_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "如果您错过了我与 @teslaownersSV 的聊天🚀\n\n我们涵盖了很多内容：\n\n时间戳：\n\n0:00 即将到来\n0:59 欢迎史蒂文·马克·瑞安\n1:39 对星舰捕获的反应\n4:38 星舰之后的星链\n7:05 太空数据中心\n11:00 更换在轨 GPU\n14:43 电源、冷却"
-    },
-    {
-      "text": "Cancer will show you very quickly how helpless you are.",
-      "link": "https://x.com/teslaownersSV/status/2125836282693931228",
-      "date": "Thu Nov 26 06:17:20 +0000 2026",
-      "tweet_id": "2125836282693931228",
-      "ctx_done": 1,
-      "text_zh": "巨蟹座很快就会向你展示你是多么无助。"
     }
   ]
 }
