@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-01T15:21:45Z",
-  "count": 98,
+  "updated_at": "2026-12-02T15:04:26Z",
+  "count": 82,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15 handled today's storms in Los Angeles with ease https://t.co/06LsVnVMdk",
+      "link": "https://x.com/wholemars/status/2127904729951084695",
+      "date": "Tue Dec 01 23:16:36 +0000 2026",
+      "tweet_id": "2127904729951084695",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127903999315906560/vid/avc1/3840x2160/ekVRLHNcny_PlcrF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127903999315906560/img/9ax_gepLVDfzzcI8.jpg",
+          "local": "2127904729951084695_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2127903999315906560/vid/avc1/3840x2160/ekVRLHNcny_PlcrF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127903999315906560/img/9ax_gepLVDfzzcI8.jpg",
+          "local": "2127904729951084695_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla 自动驾驶 15 轻松应对今天洛杉矶的暴风雨 https://t.co/06LsVnVMdk"
+    },
     {
       "text": "Tesla Self-Driving 15 took me down the Sunset Strip to Chateau Marmont https://t.co/9djCjnkLGS",
       "link": "https://x.com/wholemars/status/2126363527510184039",
@@ -1075,178 +1097,6 @@
       "tweet_id": "2116949774771654693",
       "ctx_done": 1,
       "text_zh": "本周最有趣的特斯拉/电动汽车/人工智能新闻是什么？"
-    },
-    {
-      "text": "Nonetheless, look at how generic and banal day-to-day corpo fashion and cars have become for over 2 decades!!\n\nTime for a total reset in fashion. \n\nTo quote my son, Saxon, “Why does everything today look like 2015?? \n\nThe future should look like the future!”\n\nWe will make it so.",
-      "link": "https://x.com/elonmusk/status/2116878724943458644#m",
-      "date": "Sun, 01 Nov 2026 13:03:12 GMT",
-      "tweet_id": "2116878724943458644",
-      "reply_to": "Grimezsz",
-      "ctx_done": 1,
-      "text_zh": "尽管如此，看看二十多年来，日常的企业时尚和汽车变得多么普通和平庸！\n\n时尚界是时候彻底重置了。 \n\n引用我儿子撒克逊的话：“为什么今天的一切看起来都像 2015 年？ \n\n未来应该像未来一样！”\n\n我们会做到这一点。"
-    },
-    {
-      "text": "Our capex efficiency is greatly underestimated",
-      "link": "https://x.com/elonmusk/status/2116857802844950964#m",
-      "date": "Sun, 01 Nov 2026 11:40:04 GMT",
-      "tweet_id": "2116857802844950964",
-      "reply_to": "MilkRoadStocks",
-      "ctx_done": 1,
-      "text_zh": "我们的资本支出效率被大大低估"
-    },
-    {
-      "text": "R to @wholemars: Image",
-      "link": "https://x.com/wholemars/status/2116798982655729974#m",
-      "date": "Sun, 01 Nov 2026 07:46:20 GMT",
-      "tweet_id": "2116798982655729974",
-      "reply_to": "wholemars",
-      "ctx_done": 1,
-      "text_zh": "R 至@wholemars：图片"
-    },
-    {
-      "text": "A Neuralink hat for consumers would be sick",
-      "link": "https://x.com/wholemars/status/2116787392527175918#m",
-      "date": "Sun, 01 Nov 2026 07:00:17 GMT",
-      "tweet_id": "2116787392527175918",
-      "ctx_done": 1,
-      "text_zh": "给消费者戴上 Neuralink 帽子会让人恶心"
-    },
-    {
-      "text": "Or the military could just use the Starshield network they control built on the exact same technology?\n\n\nLaura Rozen (@lrozen)\n\nEconomist (and Nobel laureate) Paul Krugman: “Control of Starlink must, one way or another, be taken away from Elon Musk. It’s a matter of national security: we cannot let private individuals make foreign and defense policy, and it would be totally irresponsible to leave a crucial military asset in the hands of a racist, authoritarian conspiracy theorist.”\n\npaulkrugman.substack.com/p/i…\n\n\n\n— http://nitter.meowing.monster/lrozen/status/2116250640309801332#m",
-      "link": "https://x.com/wholemars/status/2116780611008704827#m",
-      "date": "Sun, 01 Nov 2026 06:33:20 GMT",
-      "tweet_id": "2116780611008704827",
-      "quoted": {
-        "user": "lrozen",
-        "text": "Economist (and Nobel laureate) Paul Krugman: “Control of Starlink must, one way or another, be taken away from Elon Musk. It’s a matter of national security: we cannot let private individuals make foreign and defense policy, and it would be totally irresponsible to leave a crucial military asset in the hands of a racist, authoritarian conspiracy theorist.”\n\nhttps://paulkrugman.substack.com/p/its-time-to-take-starlink-away-from?r=3tv9q&utm_campaign=post-expanded-share&utm_medium=web",
-        "text_zh": "经济学家（诺贝尔奖获得者）保罗·克鲁格曼：“无论怎样，星链的控制权必须从埃隆·马斯克手中夺走。这是国家安全问题：我们不能让私人制定外交和国防政策，将重要的军事资产留在种族主义、独裁阴谋论者手中是完全不负责任的。”\n\nhttps://paulkrugman.substack.com/p/its-time-to-take-starlink-away-from?r=3tv9q&utm_campaign=post-expanded-share&utm_medium=web"
-      },
-      "ctx_done": 1,
-      "text_zh": "或者军方可以使用他们控制的基于完全相同技术的星盾网络？\n\n\n劳拉·罗森 (@lrozen)\n\n经济学家（诺贝尔奖获得者）保罗·克鲁格曼：“无论怎样，星链的控制权必须从埃隆·马斯克手中夺走。这是国家安全问题：我们不能让私人制定外交和国防政策，将重要的军事资产留在种族主义、独裁阴谋论者手中是完全不负责任的。”\n\npaulkrugman.substack.com/p/i…\n\n\n\n— http://nitter.meowing.monster/lrozen/status/2116250640309801332#m"
-    },
-    {
-      "text": "service is back but having trouble getting an ojai",
-      "link": "https://x.com/wholemars/status/2116761311342428358#m",
-      "date": "Sun, 01 Nov 2026 05:16:38 GMT",
-      "tweet_id": "2116761311342428358",
-      "reply_to": "wholemars",
-      "ctx_done": 1,
-      "text_zh": "服务已恢复，但无法获得 ojai"
-    },
-    {
-      "text": "Waymo is down in Los Angeles right now. Trying to get a ride in an Ojai to show Lincoln",
-      "link": "https://x.com/wholemars/status/2116756374654951774#m",
-      "date": "Sun, 01 Nov 2026 04:57:01 GMT",
-      "tweet_id": "2116756374654951774",
-      "ctx_done": 1,
-      "text_zh": "Waymo 目前已抵达洛杉矶。试图搭一辆 Ojai 去见林肯"
-    },
-    {
-      "text": "Image",
-      "link": "https://x.com/wholemars/status/2116742751056433491#m",
-      "date": "Sun, 01 Nov 2026 04:02:53 GMT",
-      "tweet_id": "2116742751056433491",
-      "ctx_done": 1,
-      "text_zh": "图像"
-    },
-    {
-      "text": "I now have a Grok Bot looking for sponsorship deals for me \n\nYou can email them at wholemars@mail.grokbot.com",
-      "link": "https://x.com/wholemars/status/2116742703455318072#m",
-      "date": "Sun, 01 Nov 2026 04:02:42 GMT",
-      "tweet_id": "2116742703455318072",
-      "ctx_done": 1,
-      "text_zh": "我现在有一个 Grok 机器人为我寻找赞助交易 \n\n您可以发送电子邮件至 Wholemars@mail.grokbot.com"
-    },
-    {
-      "text": "probably some indian guy posting rage bait content lol",
-      "link": "https://x.com/wholemars/status/2116735252190359833#m",
-      "date": "Sun, 01 Nov 2026 03:33:05 GMT",
-      "tweet_id": "2116735252190359833",
-      "reply_to": "wholemars",
-      "ctx_done": 1,
-      "text_zh": "可能是一些印度人发布了愤怒诱饵内容，哈哈"
-    },
-    {
-      "text": "Image",
-      "link": "https://x.com/wholemars/status/2116734253681787350#m",
-      "date": "Sun, 01 Nov 2026 03:29:07 GMT",
-      "tweet_id": "2116734253681787350",
-      "ctx_done": 1,
-      "text_zh": "图像"
-    },
-    {
-      "text": "Perfect",
-      "link": "https://x.com/tesla_na/status/2116723804873633845#m",
-      "date": "Sun, 01 Nov 2026 02:47:36 GMT",
-      "tweet_id": "2116723804873633845",
-      "quoted": {
-        "user": "venturetwins",
-        "text": "Peak SF Halloween",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HWAHKJla8AA7jBr.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HWAHKJla8AA7jBr.jpg?name=orig",
-            "local": "2116723804873633845q_0.jpg"
-          }
-        ],
-        "text_zh": "旧金山高峰万圣节"
-      },
-      "ctx_done": 1,
-      "text_zh": "完美的"
-    },
-    {
-      "text": "This is what the app should look like\nVideo",
-      "link": "https://x.com/wholemars/status/2116709448370769976#m",
-      "date": "Sun, 01 Nov 2026 01:50:33 GMT",
-      "tweet_id": "2116709448370769976",
-      "quoted": {
-        "user": "dkrasniy",
-        "text": "Rebuilt the Robotaxi app with liquid glass, morphing  trays and springy page transitions to make it feel buttery. \n\nFully react native with @expo \n\ntry it on your iPhone! testflight link →",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2116652937107939328/img/ksn4tIFObEnW-W7o.jpg",
-            "local": "2116709448370769976q_0.jpg"
-          }
-        ],
-        "text_zh": "使用液体玻璃、变形托盘和弹性页面过渡重建了 Robotaxi 应用程序，使其感觉黄油般。 \n\n与 @expo 完全反应本机 \n\n在您的 iPhone 上尝试一下！试飞链接 →"
-      },
-      "ctx_done": 1,
-      "text_zh": "这就是应用程序应该的样子\n视频"
-    },
-    {
-      "text": "Anyone know where the Roadster is in LA? Is it in Hawthorne under the booster still?",
-      "link": "https://x.com/wholemars/status/2116700236852998511#m",
-      "date": "Sun, 01 Nov 2026 01:13:57 GMT",
-      "tweet_id": "2116700236852998511",
-      "ctx_done": 1,
-      "text_zh": "有人知道 Roadster 在洛杉矶哪里吗？还在助推器下的霍桑吗？"
-    },
-    {
-      "text": "Peak SF Halloween",
-      "link": "https://x.com/venturetwins/status/2116699699659084287#m",
-      "date": "Sun, 01 Nov 2026 01:11:49 GMT",
-      "tweet_id": "2116699699659084287",
-      "ctx_done": 1,
-      "text_zh": "旧金山高峰万圣节"
-    },
-    {
-      "text": "Anthropic just filed to go public.\n\nThe ticker will be ANT, and the hosts say they're aiming to raise $100 billion.\n\nThe same week, Google lost about $500 billion in value in a single day.\n\nI pulled the biggest moments from this week's @theallinpod and added my own take.\n\n@DavidSacks explains the $80 billion \"loss\" and why he calls Anthropic a model of capital efficiency.\n\n@friedberg walks through how fast big customers are growing.\n\n@chamath digs into the risk factors and asks if AI borrowing could crowd out Treasuries.\n\n@Jason on Google's wild week.\n\nAs someone who relies on AI every day, this one hit home for me.\n\nCommentary is in my own voice, cloned with AI.\n\nWatch and tell me what you think.\n\nVideo",
-      "link": "https://x.com/ALScyborg/status/2116696425702772864#m",
-      "date": "Sun, 01 Nov 2026 00:58:48 GMT",
-      "tweet_id": "2116696425702772864",
-      "ctx_done": 1,
-      "text_zh": "Anthropic刚刚申请上市。\n\n股票代码为 ANT，主办方表示他们的目标是筹集 1000 亿美元。\n\n同一周，谷歌单日市值损失约 5000 亿美元。\n\n我从本周的 @theallinpod 中摘录了最重要的时刻，并添加了我自己的看法。\n\n@DavidSacks 解释了 800 亿美元的“损失”以及为什么他将 Anthropic 称为资本效率模型。\n\n@friedberg 介绍了大客户的增长速度。\n\n@chamath 深入研究了风险因素，并询问人工智能借贷是否会挤出美国国债。\n\n@Jason 谈 Google 疯狂的一周。\n\n作为一个每天都依赖人工智能的人，这一点对我来说很重要。\n\n评论是用我自己的声音，用人工智能克隆的。\n\n观看并告诉我你的想法。\n\n视频"
-    },
-    {
-      "text": "RT by @wholemars: Image",
-      "link": "https://x.com/johncoogan/status/2116696154452918668#m",
-      "date": "Sun, 01 Nov 2026 00:57:44 GMT",
-      "tweet_id": "2116696154452918668",
-      "ctx_done": 1,
-      "text_zh": "RT @wholemars：图片"
     }
   ]
 }

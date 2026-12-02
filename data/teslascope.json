@@ -1,8 +1,43 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-01T15:20:19Z",
-  "count": 55,
+  "updated_at": "2026-12-02T15:02:30Z",
+  "count": 56,
   "tweets": [
+    {
+      "text": "All Tesla Semis on our platform are on 2026.38.6.\n\nIn addition, we've found that the earlier Tesla Semis included HW3, but the \"V2\" includes the latest AI4 computer. https://t.co/JHD7rQN8Qm",
+      "link": "https://x.com/teslascope/status/2127886414281081066",
+      "date": "Tue Dec 01 22:03:50 +0000 2026",
+      "tweet_id": "2127886414281081066",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=large",
+          "local": "2127886414281081066_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=large",
+          "local": "2127886414281081066_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "teslascope",
+        "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers.",
+        "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
+      },
+      "ctx_done": 1,
+      "text_zh": "我们平台上的所有 Tesla Semi 均于 2026 年 38 月 6 日上市。\n\n此外，我们发现早期的 Tesla Semi 包含 HW3，但“V2”包含最新的 AI4 计算机。 https://t.co/JHD7rQN8Qm"
+    },
+    {
+      "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers.",
+      "link": "https://x.com/teslascope/status/2127883787417850160",
+      "date": "Tue Dec 01 21:53:23 +0000 2026",
+      "tweet_id": "2127883787417850160",
+      "ctx_done": 1,
+      "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
+    },
     {
       "text": "Here's our Full Self-Driving V15 rollout and general information post:\n\n1️⃣ V15.0.1 is only available on 2025 and newer Model Y. No other models have received it at this time.\n\n2️⃣ The Tesla team has collectively communicated a number of improvements planned including a ~35%",
       "link": "https://x.com/teslascope/status/2124678796091793419",
@@ -625,14 +660,6 @@
       },
       "ctx_done": 1,
       "text_zh": "Robotaxi 明天将扩展到新城市！"
-    },
-    {
-      "text": "Happy Halloween! 🎃🐈‍⬛",
-      "link": "https://x.com/teslascope/status/2116665008545509688#m",
-      "date": "Sat, 31 Oct 2026 22:53:58 GMT",
-      "tweet_id": "2116665008545509688",
-      "ctx_done": 1,
-      "text_zh": "万圣节快乐！ 🎃🐈‍⬛"
     }
   ]
 }
