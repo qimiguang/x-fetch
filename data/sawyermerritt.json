@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-02T15:07:14Z",
-  "count": 130,
+  "updated_at": "2026-12-03T17:14:31Z",
+  "count": 116,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -1292,130 +1292,6 @@
       "tweet_id": "2117325162873819601",
       "ctx_done": 1,
       "text_zh": "我创建了一个新的 Grok @Bot 效率优化器模板，可帮助您延长 Grok Bot 使用/积分的持续时间。\n\n每周它都会分析机器人和例程的使用情况，识别效率低下的地方，并推荐减少不必要使用的方法。它还每周一次，让您快速了解前一周使用最多的机器人和例程。\n\n该模板将减少您的总体使用量，而不是增加它。它不会持续运行，我对它的测试仅使用了不到 1% 的容量。它只是每周向您发送一份效率审查和一份简短的回顾，说明哪些内容消耗了最多的使用量，并就如何提高使用效率提出了建议。\nx.ai/bot/6q44k3eKlHmC0keocH7…\n\n链接\n\n\n\nSawyer 的 Grok Bot 效率优化器\n\nHelps you get more out of Grok Bot while using less of your usage. Every week it reviews how your bots and routines run and suggests simple ways to make...\nx.ai"
-    },
-    {
-      "text": "With today’s launch of @Tesla’s Robotaxi service in Fort Worth, Texas, its unsupervised Robotaxi geofences now cover a combined ~1% of the entire U.S. population.",
-      "link": "https://x.com/SawyerMerritt/status/2117139487083933972#m",
-      "date": "Mon, 02 Nov 2026 06:19:22 GMT",
-      "tweet_id": "2117139487083933972",
-      "ctx_done": 1,
-      "text_zh": "随着@Tesla 今天在德克萨斯州沃思堡推出 Robotaxi 服务，其无人监管的 Robotaxi 地理围栏现已覆盖全美约 1% 的人口。"
-    },
-    {
-      "text": "Tesla's Unsupervised Robotaxi service is now available in 7 cities as of Nov 2nd.\n\nUpdated Robotaxi geofence sizes (in square miles):\n• Austin: 272\n• Houston: 254\n• Fort Worth: 143 (New city launch on Nov 2)\n• Dallas: 81\n• Miami: 31\n• Orlando: 26\n• Tampa: 24",
-      "link": "https://x.com/SawyerMerritt/status/2117134092739252327#m",
-      "date": "Mon, 02 Nov 2026 05:57:56 GMT",
-      "tweet_id": "2117134092739252327",
-      "ctx_done": 1,
-      "text_zh": "截至 11 月 2 日，特斯拉无人监督的 Robotaxi 服务现已在 7 个城市推出。\n\n更新的 Robotaxi 地理围栏尺寸（以平方英里为单位）：\n•奥斯汀：272\n• 休斯顿：254\n• 沃斯堡：143（新城市于 11 月 2 日推出）\n•达拉斯：81\n• 迈阿密：31\n•奥兰多：26\n• 坦帕：24"
-    },
-    {
-      "text": "Tesla has just officially announced a new Robotaxi city, their first new city expansion in ~3 months!\n\nFort Worth, Texas Tesla robotaxi rides begin on November 2nd at 6 AM CT.",
-      "link": "https://x.com/SawyerMerritt/status/2117129992815726783#m",
-      "date": "Mon, 02 Nov 2026 05:41:39 GMT",
-      "tweet_id": "2117129992815726783",
-      "ctx_done": 1,
-      "text_zh": "特斯拉刚刚正式宣布建立一个新的 Robotaxi 城市，这是他们三个月来的首次新城市扩张！\n\n德克萨斯州沃思堡 Tesla 机器人出租车服务将于 11 月 2 日上午 6 点（中部时间）开始。"
-    },
-    {
-      "text": "I think it would be good for @SpaceX to introduce higher tiers for heavy Grok Bot users.\n\nWhat I'd suggest:\n• Free: $0\n• Plus: $8/month\n• Premium: $30/month\n• Super: $100/month\n• $200/month (current top tier plan)\n• $500/month (new tier)\n• $1,000/month (new tier)",
-      "link": "https://x.com/SawyerMerritt/status/2117066099472638316#m",
-      "date": "Mon, 02 Nov 2026 01:27:45 GMT",
-      "tweet_id": "2117066099472638316",
-      "ctx_done": 1,
-      "text_zh": "我认为 @SpaceX 为 Grok Bot 的重度用户引入更高的级别是件好事。\n\n我的建议是：\n• 免费：0 美元\n• 加：8 美元/月\n• 保费：30 美元/月\n• 超级：100 美元/月\n• 200 美元/月（当前顶级计划）\n• 500 美元/月（新级别）\n• 1,000 美元/月（新级别）"
-    },
-    {
-      "text": "I think AI compute cost-per-watt prices are going to stay elevated a lot longer than many people expect.\n\nLess than 5% of U.S. consumers even pay a subscription for an AI product, with some putting the estimate <2%. People are clearly finding Grok Bot to be very useful because @SpaceX just had to significantly cut back usage capacity due to overwhelming demand. But we're still so early in the AI adoption curve.\n\nExisting users are going to eat up significantly more compute as models get better and agents start handling increasingly complex tasks and jobs. Inference will increasingly become a larger and larger share of compute capacity.\n\nPeople are seriously underestimating how much demand is still ahead of us and how long it'll take supply to catch up. I think this is partly why Elon thinks SpaceX could exit 2027 with an annual recurring revenue rate of $500 billion to $1 trillion. They can deploy the compute faster than anyone else, and the demand for that compute is insatiable, and likely will be for a long time to come.",
-      "link": "https://x.com/SawyerMerritt/status/2117061732250042826#m",
-      "date": "Mon, 02 Nov 2026 01:10:24 GMT",
-      "tweet_id": "2117061732250042826",
-      "ctx_done": 1,
-      "text_zh": "我认为人工智能计算的每瓦成本价格将保持高位，时间比许多人预期的要长得多。\n\n不到 5% 的美国消费者甚至为人工智能产品付费订阅，有些人估计这一比例还不到 2%。人们显然发现 Grok Bot 非常有用，因为 @SpaceX 由于需求巨大而不得不大幅削减使用容量。但我们仍处于人工智能采用曲线的早期阶段。\n\n随着模型变得更好并且代理开始处理日益复杂的任务和工作，现有用户将消耗更多的计算量。推理将在计算能力中所占的份额越来越大。\n\n人们严重低估了我们还有多少需求以及供应需要多长时间才能赶上。我认为这就是埃隆认为 SpaceX 可能会在 2027 年以 5000 亿至 1 万亿美元的年经常性收入退出的部分原因。他们可以比其他人更快地部署计算，并且对计算的需求是无法满足的，并且可能会持续很长一段时间。"
-    },
-    {
-      "text": "Elon on why some Grok Bot users hit their usage limit more quickly this cycle:\n\n\nElon Musk (@elonmusk)\n\nThe cost of serving Grok Bot was unsustainably high relative to revenue\n\n\n\n— https://nitter.kareem.one/elonmusk/status/2116992258520064397#m",
-      "link": "https://x.com/SawyerMerritt/status/2116996456204640264#m",
-      "date": "Sun, 01 Nov 2026 20:51:01 GMT",
-      "tweet_id": "2116996456204640264",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@DogecoinNorway The cost of serving Grok Bot was unsustainably high relative to revenue",
-        "text_zh": "@DogecoinNorway 相对于收入而言，为 Grok Bot 提供服务的成本过高，不可持续"
-      },
-      "ctx_done": 1,
-      "text_zh": "Elon 解释了为什么一些 Grok Bot 用户在本周期更快地达到了使用限制：\n\n\n埃隆·马斯克 (@elonmusk)\n\n相对于收入而言，为 Grok Bot 提供服务的成本过高，不可持续\n\n\n\n— https://nitter.kareem.one/elonmusk/status/2116992258520064397#m"
-    },
-    {
-      "text": "I find myself getting more and more bullish on @SpaceX by the week. The technologies they've developed, the rapid pace of deployment, and their manufacturing capabilities are so far ahead that it's actually wild the company is 'only' at a $1.8T market cap.\n\nIf Elon's predictions for compute deployments and revenue growth actually materialize next year and beyond, SpaceX is extremely undervalued right now.\n\nEven if Elon is off by 50% on the low end of his projected $500B–$1T annualized revenue run rate by the end of 2027, that would still mean $250B. Pretty damn good.\n\nAnd this is all before next-gen Starlink Mobile and orbital compute really get going lol\n\nVideo",
-      "link": "https://x.com/SawyerMerritt/status/2116926072176472091#m",
-      "date": "Sun, 01 Nov 2026 16:11:20 GMT",
-      "tweet_id": "2116926072176472091",
-      "ctx_done": 1,
-      "text_zh": "我发现自己一周越来越看好@SpaceX。他们开发的技术、快速的部署速度以及制造能力都遥遥领先，以至于该公司“仅”拥有 1.8T 的市值，这实际上很疯狂。\n\n如果埃隆对计算部署和收入增长的预测在明年及以后真正实现，那么 SpaceX 目前的价值被严重低估。\n\n即使 Elon 到 2027 年底预计年化收入运行率 $500B-$1T 的低端下降 50%，这仍然意味着 $250B。非常好。\n\n这一切都是在下一代星链移动和轨道计算真正开始之前进行的，哈哈\n\n视频"
-    },
-    {
-      "text": "I guess I need to pare back some of my Grok Bot usage 😭\n\nI wish there were a plan above the $200/month Ultra Plan.",
-      "link": "https://x.com/SawyerMerritt/status/2116919112190640293#m",
-      "date": "Sun, 01 Nov 2026 15:43:41 GMT",
-      "tweet_id": "2116919112190640293",
-      "ctx_done": 1,
-      "text_zh": "我想我需要减少一些 Grok Bot 的使用 😭\n\n我希望有一个高于 200 美元/月 Ultra Plan 的计划。"
-    },
-    {
-      "text": "😂🔥",
-      "link": "https://x.com/SawyerMerritt/status/2116716484160294955#m",
-      "date": "Sun, 01 Nov 2026 02:18:31 GMT",
-      "tweet_id": "2116716484160294955",
-      "ctx_done": 1,
-      "text_zh": "😂🔥"
-    },
-    {
-      "text": "Frunk or Treat with my Model Y 🎃👻🪦\n\nThe car plays spooky sounds from its exterior speaker and flickers the lights when you walk up to it.\n\nVideo",
-      "link": "https://x.com/SawyerMerritt/status/2116698707118948667#m",
-      "date": "Sun, 01 Nov 2026 01:07:52 GMT",
-      "tweet_id": "2116698707118948667",
-      "ctx_done": 1,
-      "text_zh": "与我的 Model Y 一起吃饱或款待 🎃👻🪦\n\n当你走近汽车时，汽车的外部扬声器会发出怪异的声音，并且灯光会闪烁。\n\n视频"
-    },
-    {
-      "text": "Happy Halloween\n\nIf fortune favors you, you might catch a glimpse of our spooky riders in Austin tonight...\n\nVideo",
-      "link": "https://x.com/robotaxi/status/2116689579730436367#m",
-      "date": "Sun, 01 Nov 2026 00:31:36 GMT",
-      "tweet_id": "2116689579730436367",
-      "ctx_done": 1,
-      "text_zh": "万圣节快乐\n\n如果运气好的话，今晚您可能会在奥斯汀看到我们幽灵般的骑手......\n\n视频"
-    },
-    {
-      "text": "I hope Spam doesn’t produce too much spam! 😂",
-      "link": "https://x.com/elonmusk/status/2116595355848470762#m",
-      "date": "Sat, 31 Oct 2026 18:17:11 GMT",
-      "tweet_id": "2116595355848470762",
-      "reply_to": "SawyerMerritt",
-      "ctx_done": 1,
-      "text_zh": "我希望垃圾邮件不要产生太多垃圾邮件！ 😂"
-    },
-    {
-      "text": "Elon has unveiled the names of @SpaceX’s two new supercomputer clusters that are coming soon, which will bring online an additional ~$35+ billion of GPUs:\n• Gun Range: Late November\n• Spam: December\nThat’s ~420,000 Nvidia GB300s GPUs between them. SpaceX is absolutely COOKIN’ with how quickly they’re putting up these new clusters.",
-      "link": "https://x.com/SawyerMerritt/status/2116592175823642670#m",
-      "date": "Sat, 31 Oct 2026 18:04:33 GMT",
-      "tweet_id": "2116592175823642670",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Macroharder and Minihard both have 220k GB300s with 800 gig nics configured for training. Gun Range will have the same. Spam (used to house Hormel products) will have ~200k GB300s, but configured for inference, so much simpler networking and less than half the fiber. \n\nI walked the whole Colossus 2 site around midnight and again this morning. \n\nGood progress by the SpaceX team and contractors. Gun Range is tracking to be operational by end of November and Spam in December.",
-        "text_zh": "Macroharder 和 Minihard 都有 220k GB300，并配置了 800 个千兆网卡用于训练。射击场也会有同样的情况。 Spam（用于容纳荷美尔产品）将有约 200k GB300，但配置用于推理，因此网络更简单，光纤数量还不到一半。 \n\n我在午夜前后走遍了《巨像 2》的整个站点，今天早上又走了一遍。 \n\nSpaceX 团队和承包商取得了良好进展。 Gun Range 预计将于 11 月底投入运营，Spam 则将于 12 月投入运营。"
-      },
-      "ctx_done": 1,
-      "text_zh": "Elon 公布了 @SpaceX 即将推出的两个新超级计算机集群的名称，这将额外带来约 35 亿美元以上的 GPU：\n• 射击场：11 月下旬\n• 垃圾邮件：12 月\n它们之间大约有 420,000 个 Nvidia GB300s GPU。 SpaceX 对他们搭建这些新集群的速度感到非常满意。"
-    },
-    {
-      "text": "RT @elonmusk: @SPCX100T Terrestrial compute will be peanuts compared to orbital compute. \n\nOrbital compute deployed per month probably exce…",
-      "link": "https://x.com/SawyerMerritt/status/2116570759598387602#m",
-      "date": "Sat, 31 Oct 2026 16:39:27 GMT",
-      "tweet_id": "2116570759598387602",
-      "reply_to": "SPCX100T",
-      "ctx_done": 1,
-      "text_zh": "RT @elonmusk：@SPCX100T 与轨道计算相比，地面计算微不足道。 \n\n每月部署的轨道计算量可能超过……"
     }
   ]
 }

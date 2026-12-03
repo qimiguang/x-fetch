@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-02T15:04:26Z",
-  "count": 82,
+  "updated_at": "2026-12-03T17:14:19Z",
+  "count": 81,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.0.2 drives to downtown Los Angeles flawlessly and then parks on the street https://t.co/qWVBKDPK2s",
+      "link": "https://x.com/wholemars/status/2128394939482690040",
+      "date": "Thu Dec 03 07:44:31 +0000 2026",
+      "tweet_id": "2128394939482690040",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128392339693707264/vid/avc1/3840x2160/Y1xsWPF3hFW9CPwI.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128392339693707264/img/2-PaEmGl4mpkaSXi.jpg",
+          "local": "2128394939482690040_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128392339693707264/vid/avc1/3840x2160/Y1xsWPF3hFW9CPwI.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128392339693707264/img/2-PaEmGl4mpkaSXi.jpg",
+          "local": "2128394939482690040_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.0.2 完美行驶到洛杉矶市中心，然后停在街上 https://t.co/qWVBKDPK2s"
+    },
     {
       "text": "Tesla Self-Driving 15 handled today's storms in Los Angeles with ease https://t.co/06LsVnVMdk",
       "link": "https://x.com/wholemars/status/2127904729951084695",
@@ -1081,22 +1103,6 @@
       "tweet_id": "2118053110203707701",
       "ctx_done": 1,
       "text_zh": "在 GTA 6 之前你还有 3 周的时间来发货"
-    },
-    {
-      "text": "The most valuable company in every U.S. state",
-      "link": "https://x.com/wholemars/status/2116952006996984094#m",
-      "date": "Sun, 01 Nov 2026 17:54:24 GMT",
-      "tweet_id": "2116952006996984094",
-      "ctx_done": 1,
-      "text_zh": "美国各州最有价值的公司"
-    },
-    {
-      "text": "What was the most interesting Tesla / EV / AI news of the week?",
-      "link": "https://x.com/wholemars/status/2116949774771654693#m",
-      "date": "Sun, 01 Nov 2026 17:45:31 GMT",
-      "tweet_id": "2116949774771654693",
-      "ctx_done": 1,
-      "text_zh": "本周最有趣的特斯拉/电动汽车/人工智能新闻是什么？"
     }
   ]
 }
