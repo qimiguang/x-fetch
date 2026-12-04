@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-04T09:39:21Z",
-  "count": 106,
+  "updated_at": "2026-12-04T20:37:58Z",
+  "count": 100,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -1130,68 +1130,6 @@
       "tweet_id": "2117722590110478489",
       "ctx_done": 1,
       "text_zh": "摩根士丹利的 Adam Jonas 在新的 @SpaceX 笔记中：\n\n“自启动以来仅 4 个月，我们就将 2027 年收入（至 $175B）和息税前利润预期几乎翻了一番，同时将自由现金流盈亏平衡点提前了四年（至 2031 年），并从预计的债务发行中削减了约 2800 亿美元。在 2028 财年，$SPCX 的交易价格比标准普尔 500 指数便宜。有趣。\n\n我们的财务预测已显着改善：\n• 收入：2027 财年和28 财年收入分别上调93% 和84% 至$175B 和$289B。\n• 营业收入：我们的 2028 财年息税前利润预测已上调 72% 至 $119B。\n• 自由现金流：在我们成立之初，我们预计 SPCX 在 2035 年之前 FCF 为负值。今天，我们预测该公司到 2031 年将实现正 FCF - 提前 4 年实现 FCF 盈亏平衡。\n• 预期借款：一开始，我们预计 SPCX 将在 2035 年期间筹集总计 $670B 的外部资金（IG 借款）。今天，我们预测到 2031 年借款总额将达到 390B 美元。\n\n按照我们新的 2028 年盈利（调整后）为 109B 美元和当前市值 1.91T 美元（每股 140 美元）计算，SPCX 将以 17.6 倍市盈率交易，低于标准普尔 500 指数 2028 年远期市盈率 17.7 倍（MSe），同时从 2026 年到 2030 年，盈利将以约 150% 的复合年增长率增长。”"
-    },
-    {
-      "text": "Grok @Bot's new calling feature is very impressive.\n\nYou just tell it who to call and why, and it handles the conversation for you. It shows a real-time transcript of the call, and if Grok needs additional info from you, a little answer box pops up where you type/select your response, and Grok relays it to the person on the phone. Pretty incredible.\n\nHere's an example (with the call audio) of what's it's like to use:\n\nVideo",
-      "link": "https://x.com/SawyerMerritt/status/2117697749009207386#m",
-      "date": "Tue, 03 Nov 2026 19:17:42 GMT",
-      "tweet_id": "2117697749009207386",
-      "ctx_done": 1,
-      "text_zh": "Grok @Bot 的新呼叫功能非常令人印象深刻。\n\n您只需告诉它要给谁打电话以及为什么，它就会为您处理对话。它会显示通话的实时记录，如果 Grok 需要您提供其他信息，则会弹出一个小答案框，您可以在其中输入/选择您的回复，然后 Grok 将其转发给电话中的人员。太不可思议了。\n\n这是一个使用示例（带有通话音频）：\n\n视频"
-    },
-    {
-      "text": "New slow-motion video of the next-gen @Tesla Roadster's rear rocket thrusters. This is not AI/SI.\nVideo\nVideo",
-      "link": "https://x.com/SawyerMerritt/status/2117662355526164834#m",
-      "date": "Tue, 03 Nov 2026 16:57:04 GMT",
-      "tweet_id": "2117662355526164834",
-      "quoted": {
-        "user": "Tesla",
-        "text": "POV you’re a flying car",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2117659748313313280/img/rbqvN47omA7xzOn9.jpg",
-            "local": "2117662355526164834q_0.jpg"
-          }
-        ],
-        "text_zh": "POV 你是一辆飞行汽车"
-      },
-      "ctx_done": 1,
-      "text_zh": "下一代 @Tesla Roadster 后火箭推进器的新慢动作视频。这不是人工智能/SI。\n视频\n视频"
-    },
-    {
-      "text": "Insane POV of the next-gen Tesla Roadster doing a kickflip, going up the ramp and 0-60 mph test.\n\nThat shot of the rear rocket thrusters in the first clip looks awesome.\n\nVideo",
-      "link": "https://x.com/SawyerMerritt/status/2117660862332740016#m",
-      "date": "Tue, 03 Nov 2026 16:51:08 GMT",
-      "tweet_id": "2117660862332740016",
-      "ctx_done": 1,
-      "text_zh": "下一代 Tesla Roadster 的疯狂 POV 进行踢腿翻转、爬上坡道和 0-60 英里/小时的测试。\n\n第一个剪辑中后火箭推进器的镜头看起来棒极了。\n\n视频"
-    },
-    {
-      "text": "Source: rdw.nl/over-rdw/nieuws/2026/…\n\nLink\n\n\n\nRDW keurt wijzigingen aan Tesla-rijhulpsysteem goed\n\nrdw.nl",
-      "link": "https://x.com/SawyerMerritt/status/2117644472431599687#m",
-      "date": "Tue, 03 Nov 2026 15:46:00 GMT",
-      "tweet_id": "2117644472431599687",
-      "reply_to": "SawyerMerritt",
-      "ctx_done": 1,
-      "text_zh": "资料来源：rdw.nl/over-rdw/nieuws/2026/...\n\n链接\n\n\n\nRDW 批准对特斯拉驾驶员辅助系统进行更改\n\nrdw.nl"
-    },
-    {
-      "text": "The Dutch vehicle authority (RDW), which often sets standards that influence much of Europe, announced today that it has approved several changes to @Tesla's FSD (now called Tesla Assisted Driving in Europe).\n\nWhat's changing:\n• The maximum allowable speed offset is being reduced from +50% to +10%.\n• The speed offset will reset to 0% when the vehicle starts, with other speed-related functions disabled by default.\n• Tesla will roll out the changes through a software update.\n• FSD (Supervised) will be renamed Tesla Assisted Driving (TAD) in the vehicle interface, manuals, and driver information. Tesla formally renamed it to TAD a few weeks ago.\n• This update applies to the Tesla models running Tesla Assisted Driving and hardware version 4.0 (HW4) and above.\n\nRDW says its assessment found no adverse or unintended effects on the system's operation or the vehicle's driving behavior. The approval process for TAD to get approval throughout the European Union is still ongoing within the European Technical Committee for Motor Vehicles (TCMV). The information shared within the TCMV and the conversations that take place there are confidential.",
-      "link": "https://x.com/SawyerMerritt/status/2117644468891406476#m",
-      "date": "Tue, 03 Nov 2026 15:45:59 GMT",
-      "tweet_id": "2117644468891406476",
-      "ctx_done": 1,
-      "text_zh": "经常制定影响欧洲大部分地区的标准的荷兰车辆管理局 (RDW) 今天宣布，它已批准对 @Tesla 的 FSD（现在在欧洲称为特斯拉辅助驾驶）进行多项更改。\n\n发生了什么变化：\n• 最大允许速度偏差从+50% 减少到+10%。\n• 车辆启动时，速度偏移将重置为0%，其他与速度相关的功能默认禁用。\n• 特斯拉将通过软件更新推出这些变化。\n• 在车辆界面、手册和驾驶员信息中，FSD（监督式）将更名为 Tesla 辅助驾驶 (TAD)。几周前，特斯拉正式将其更名为 TAD。\n• 此更新适用于运行 Tesla 辅助驾驶和硬件版本 4.0 (HW4) 及更高版本的 Tesla 车型。\n\nRDW 表示，其评估未发现对系统运行或车辆驾驶行为产生不利或意外影响。 TAD 在整个欧盟范围内获得批准的审批流程仍在欧洲机动车辆技术委员会 (TCMV) 内进行。 TCMV 内共享的信息以及在那里进行的对话都是保密的。"
-    },
-    {
-      "text": "Ferrari announced today that its Luce EV is sold out for 2027 and that it expects demand to grow further.\n\n\"Everything we plan ​to sell next year is already fully ​allocated. Client test drives, scheduled for next year, will help further ​boost demand. We have no critical issues, neither on manufacturing nor ​on demand ​side. Obviously the car is more complex because it has many ​new parts and many new technologies,\" CEO Benedetto Vigna said today.",
-      "link": "https://x.com/SawyerMerritt/status/2117636585030029427#m",
-      "date": "Tue, 03 Nov 2026 15:14:40 GMT",
-      "tweet_id": "2117636585030029427",
-      "ctx_done": 1,
-      "text_zh": "法拉利今天宣布，2027 年的 Luce EV 已售罄，预计需求将进一步增长。\n\n“我们计划明年销售的所有产品都已全部分配完毕。定于明年进行的客户试驾将有助于进一步提振需求。无论是在制造方面还是在需求方面，我们都没有出现严重问题。显然，这款车更加复杂，因为它有许多新零件和新技术，”首席执行官贝内代托·维尼亚 (Benedetto Vigna) 今天表示。"
     }
   ]
 }

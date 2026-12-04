@@ -1,8 +1,599 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-04T09:38:27Z",
+  "updated_at": "2026-12-04T20:36:59Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Roads were built for eyes and brains. That's why Tesla FSD runs on cameras and neural nets.\n\n@elonmusk in our 2022 interview: \"The streets were designed for eyes and biological neural nets. That's what the entire road system was designed for. ... Cameras and digital neural nets https://t.co/6sQIu7r2aK",
+      "link": "https://x.com/teslaownersSV/status/2128945501831577870",
+      "date": "Fri Dec 04 20:12:16 +0000 2026",
+      "tweet_id": "2128945501831577870",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128945475155857410/pu/vid/avc1/1280x720/70Ake-Dlkg_fcdDz.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128945475155857410/pu/img/rplrAHkhWCwo66yB.jpg",
+          "local": "2128945501831577870_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128945475155857410/pu/vid/avc1/1280x720/70Ake-Dlkg_fcdDz.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128945475155857410/pu/img/rplrAHkhWCwo66yB.jpg",
+          "local": "2128945501831577870_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "道路是为眼睛和大脑而建的。这就是 Tesla FSD 在摄像头和神经网络上运行的原因。\n\n@elonmusk 在我们 2022 年的采访中：“街道是为眼睛和生物神经网络而设计的。这就是整个道路系统的设计目的......相机和数字神经网络 https://t.co/6sQIu7r2aK"
+    },
+    {
+      "text": "Elon Musk on gas cars: \"People will look back on the internal combustion car era as a strange time.\"\n\n@elonmusk\n\nVideo: The Kilowatts https://t.co/iNA5a92Z3n",
+      "link": "https://x.com/teslaownersSV/status/2128936537391829411",
+      "date": "Fri Dec 04 19:36:38 +0000 2026",
+      "tweet_id": "2128936537391829411",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
+          "local": "2128936537391829411_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
+          "local": "2128936537391829411_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 谈汽油汽车：“人们回顾内燃机汽车时代时，会觉得这是一个奇怪的时代。”\n\n@埃隆马斯克\n\n视频：千瓦 https://t.co/iNA5a92Z3n"
+    },
+    {
+      "text": "Elon Musk on how Optimus and superintelligence could one day build you a one-of-a-kind car\n\n\"You can literally ask the robot to make any car you want... specific to you. One of a kind.\"\n\n@elonmusk\n\nVideo: @Tesla\n\nhttps://t.co/ozDiYYL1P2 https://t.co/TRY657YRaN",
+      "link": "https://x.com/teslaownersSV/status/2128930720332538143",
+      "date": "Fri Dec 04 19:13:32 +0000 2026",
+      "tweet_id": "2128930720332538143",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128930700300521472/pu/vid/avc1/1280x720/SbEZ07J44ygNua4X.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128930700300521472/pu/img/K6kqQw_5GEY-gSI-.jpg",
+          "local": "2128930720332538143_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128930700300521472/pu/vid/avc1/1280x720/SbEZ07J44ygNua4X.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128930700300521472/pu/img/K6kqQw_5GEY-gSI-.jpg",
+          "local": "2128930720332538143_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@wholemars One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. \n\nDoesn’t get cooler than that.",
+        "text_zh": "@wholemars 有一天，将会出现使用 SI 和 Optimus 制造的 Cyber​​truck V2，每个车主都可以进行高度定制。 \n\n没有比这更酷的了。"
+      },
+      "ctx_done": 1,
+      "text_zh": "伊隆·马斯克谈擎天柱和超级智能有一天如何为你打造一辆独一无二的汽车\n\n“你可以要求机器人制造任何你想要的汽车......专门为你而设计。独一无二。”\n\n@埃隆马斯克\n\n视频：@特斯拉\n\nhttps://t.co/ozDiYYL1P2 https://t.co/TRY657YRaN"
+    },
+    {
+      "text": "@wholemars One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. \n\nDoesn’t get cooler than that.",
+      "link": "https://x.com/elonmusk/status/2128922449806831673",
+      "date": "Fri Dec 04 18:40:40 +0000 2026",
+      "tweet_id": "2128922449806831673",
+      "reply_to": "wholemars",
+      "ctx_done": 1,
+      "text_zh": "@wholemars 有一天，将会出现使用 SI 和 Optimus 制造的 Cyber​​truck V2，每个车主都可以进行高度定制。 \n\n没有比这更酷的了。"
+    },
+    {
+      "text": "RT @muskonomy: 🚨Starlink Residential is 50% OFF + a FREE Hardware Kit.\n\nPlans start at $27.50/month in select areas.\n\nUse my link and we bo…",
+      "link": "https://x.com/teslaownersSV/status/2128919562804703701",
+      "date": "Fri Dec 04 18:29:11 +0000 2026",
+      "tweet_id": "2128919562804703701",
+      "ctx_done": 1,
+      "text_zh": "RT @muskonomy：🚨Starlink Residential 享有 50% 折扣 + 免费硬件套件。\n\n部分地区的套餐起价为 27.50 美元/月。\n\n使用我的链接，我们..."
+    },
+    {
+      "text": "🚨Starlink Residential is 50% OFF + a FREE Hardware Kit.\n\nPlans start at $27.50/month in select areas.\n\nUse my link and we both get a credit based on your location, up to $100. Terms apply.\n\nhttps://t.co/IYLhI1Klgl https://t.co/Okz62544JG",
+      "link": "https://x.com/muskonomy/status/2128909505975160859",
+      "date": "Fri Dec 04 17:49:14 +0000 2026",
+      "tweet_id": "2128909505975160859",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128909440414085120/vid/avc1/1080x1920/iW3nNBxSVcqITbaB.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128909440414085120/img/4G8NykyRcLmGbyrt.jpg",
+          "local": "2128909505975160859_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128909440414085120/vid/avc1/1080x1920/iW3nNBxSVcqITbaB.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128909440414085120/img/4G8NykyRcLmGbyrt.jpg",
+          "local": "2128909505975160859_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🚨Starlink Residential 享有 50% 折扣 + 免费硬件套件。\n\n部分地区的套餐起价为 27.50 美元/月。\n\n使用我的链接，我们都会根据您的位置获得最高 100 美元的积分。条款适用。\n\nhttps://t.co/IYLhI1Klgl https://t.co/Okz62544JG"
+    },
+    {
+      "text": "“He just has a grander ambition than everybody else, and a belief that it's possible.”\n\nAndrew Ross Sorkin on @elonmusk\n\nVideo: @KateMackz https://t.co/lgL8rU43sr",
+      "link": "https://x.com/teslaownersSV/status/2128897275736830052",
+      "date": "Fri Dec 04 17:00:38 +0000 2026",
+      "tweet_id": "2128897275736830052",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128897250277384192/pu/vid/avc1/1280x720/DVQh7vWu4C-9KG06.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128897250277384192/pu/img/GH0aYDpqRBtxR7-4.jpg",
+          "local": "2128897275736830052_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128897250277384192/pu/vid/avc1/1280x720/DVQh7vWu4C-9KG06.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128897250277384192/pu/img/GH0aYDpqRBtxR7-4.jpg",
+          "local": "2128897275736830052_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“他只是比其他人有更宏伟的抱负，并且相信这是可能的。”\n\n安德鲁·罗斯·索尔金@elonmusk\n\n视频：@KateMackz https://t.co/lgL8rU43sr"
+    },
+    {
+      "text": "Love the upgrades @UranderOfficial brings to Cybertruck \n\nSide storage 🧳\nMounting for awning ⛱️\nTop mounting for tents ⛺️\n\nOn sale NOW: https://t.co/OZfRaJI97B https://t.co/cePlgdNZTv",
+      "link": "https://x.com/teslaownersSV/status/2128893650457518325",
+      "date": "Fri Dec 04 16:46:13 +0000 2026",
+      "tweet_id": "2128893650457518325",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128891903877795840/vid/avc1/2160x3840/sz2MfL0KfeMPMK1W.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128891903877795840/img/EKTRqwiND8NUW1v2.jpg",
+          "local": "2128893650457518325_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128891903877795840/vid/avc1/2160x3840/sz2MfL0KfeMPMK1W.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128891903877795840/img/EKTRqwiND8NUW1v2.jpg",
+          "local": "2128893650457518325_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "喜欢 @UranderOfficial 为 Cybertruck 带来的升级 \n\nSide storage 🧳\n遮阳篷安装⛱️\n帐篷顶部安装⛺️\n\n现已发售：https://t.co/OZfRaJI97B https://t.co/cePlgdNZTv"
+    },
+    {
+      "text": "🫶🏼",
+      "link": "https://x.com/teslaownersSV/status/2128890732593193175",
+      "date": "Fri Dec 04 16:34:38 +0000 2026",
+      "tweet_id": "2128890732593193175",
+      "ctx_done": 1,
+      "text_zh": "🫶🏼"
+    },
+    {
+      "text": "RT @Newsforce: IS TESLA FINALLY MAKING THINGS RIGHT FOR HARDWARE 3 OWNERS? | THE STACK\n\n“It should have always went with the person and not…",
+      "link": "https://x.com/teslaownersSV/status/2128889826191802800",
+      "date": "Fri Dec 04 16:31:02 +0000 2026",
+      "tweet_id": "2128889826191802800",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128889826191802800q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：特斯拉最终为硬件 3 所有者做好了准备吗？ |堆栈\n\n“它应该始终伴随着人，而不是......"
+    },
+    {
+      "text": "IS TESLA FINALLY MAKING THINGS RIGHT FOR HARDWARE 3 OWNERS? | THE STACK\n\n“It should have always went with the person and not stuck married to the vehicle.”\n\n@teslaownersSV and @SjvTesla discuss @Tesla's plans to offer eligible Hardware 3 owners discounts and FSD transfers, as https://t.co/Dp1JwB7Lgu",
+      "link": "https://x.com/Newsforce/status/2128889571693781075",
+      "date": "Fri Dec 04 16:30:01 +0000 2026",
+      "tweet_id": "2128889571693781075",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862745726488577/vid/avc1/1920x1080/c7ztVU9bRuR_mUcJ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862745726488577/img/ylfszLuc-PCR7umL.jpg",
+          "local": "2128889571693781075_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862745726488577/vid/avc1/1920x1080/c7ztVU9bRuR_mUcJ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862745726488577/img/ylfszLuc-PCR7umL.jpg",
+          "local": "2128889571693781075_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128889571693781075q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "特斯拉终于为硬件 3 所有者提供了正确的选择吗？ |堆栈\n\n“它应该一直伴随着人，而不是与车辆结合在一起。”\n\n@teslaownersSV 和 @SjvTesla 讨论 @Tesla 为符合条件的 Hardware 3 所有者提供折扣和 FSD 转让的计划，网址为 https://t.co/Dp1JwB7Lgu"
+    },
+    {
+      "text": "RT @SjvTesla: I hope you found my page as a respite from the woes of the world outside of our bubble. It's been a wild year and Grok gave m…",
+      "link": "https://x.com/teslaownersSV/status/2128889546549141866",
+      "date": "Fri Dec 04 16:29:55 +0000 2026",
+      "tweet_id": "2128889546549141866",
+      "ctx_done": 1,
+      "text_zh": "RT @SjvTesla：我希望您发现我的页面可以作为我们泡沫之外世界的灾难的喘息之机。这是疯狂的一年，Grok 给了我……"
+    },
+    {
+      "text": "Tokyo is such a modern city https://t.co/gOSaZ2sCAO",
+      "link": "https://x.com/teslaownersSV/status/2128884645726961823",
+      "date": "Fri Dec 04 16:10:26 +0000 2026",
+      "tweet_id": "2128884645726961823",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128884612877156352/vid/avc1/720x1280/B3c2RwnlkV6xCmXv.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128884612877156352/img/OScpBNEkHPqH2LwQ.jpg",
+          "local": "2128884645726961823_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128884612877156352/vid/avc1/720x1280/B3c2RwnlkV6xCmXv.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128884612877156352/img/OScpBNEkHPqH2LwQ.jpg",
+          "local": "2128884645726961823_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "东京是一个如此现代化的城市 https://t.co/gOSaZ2sCAO"
+    },
+    {
+      "text": "I hope you found my page as a respite from the woes of the world outside of our bubble. It's been a wild year and Grok gave me the numbers. \nThank you all. Biggest thanks to @teslaownersSV @kgee https://t.co/W61l6Pp7XG",
+      "link": "https://x.com/SjvTesla/status/2128883278040203441",
+      "date": "Fri Dec 04 16:05:00 +0000 2026",
+      "tweet_id": "2128883278040203441",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128883090714222592/vid/avc1/1080x1920/CTNWrvp4L9eKRjf0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128883090714222592/img/5K6Bwt5n9oORM5S8.jpg",
+          "local": "2128883278040203441_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128883090714222592/vid/avc1/1080x1920/CTNWrvp4L9eKRjf0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128883090714222592/img/5K6Bwt5n9oORM5S8.jpg",
+          "local": "2128883278040203441_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我希望你发现我的页面可以让你暂时摆脱我们泡沫之外的世界的困境。这是疯狂的一年，Grok 给了我这些数字。 \n谢谢大家。非常感谢@teslaownersSV @kgee https://t.co/W61l6Pp7XG"
+    },
+    {
+      "text": "RT @Newsforce: TESLA IS BUILDING THE LARGEST BUILDING ON EARTH? | THE STACK\n\n“They'll still push things out of that factory even if it's no…",
+      "link": "https://x.com/teslaownersSV/status/2128883226978459724",
+      "date": "Fri Dec 04 16:04:48 +0000 2026",
+      "tweet_id": "2128883226978459724",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128883226978459724q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：特斯拉正在建造地球上最大的建筑？ |堆栈\n\n“即使没有……他们仍然会把东西从工厂里推出去。”"
+    },
+    {
+      "text": "RT @Newsforce: IS GROK BECOMING THE BRAIN BEHIND ELON MUSK'S EMPIRE? | THE STACK\n\n“Grok is kind of low key becoming the mind behind everyth…",
+      "link": "https://x.com/teslaownersSV/status/2128883204530577486",
+      "date": "Fri Dec 04 16:04:43 +0000 2026",
+      "tweet_id": "2128883204530577486",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128883204530577486q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：GROK 会成为埃隆·马斯克帝国背后的大脑吗？ |堆栈\n\n“Grok 有点低调，成为一切背后的思想......"
+    },
+    {
+      "text": "RT @Newsforce: IS A TESLA-SPACEX MERGER INEVITABLE? | THE STACK\n\n“They're better together than they are apart.”\n\n@teslaownersSV and @SjvTes…",
+      "link": "https://x.com/teslaownersSV/status/2128883179419480550",
+      "date": "Fri Dec 04 16:04:37 +0000 2026",
+      "tweet_id": "2128883179419480550",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128883179419480550q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：特斯拉与 SPACEX 的合并不可避免吗？ |堆栈\n\n“他们在一起比分开更好。”\n\n@teslaownersSV 和 @SjvTes…"
+    },
+    {
+      "text": "RT @Newsforce: THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER &amp; THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become…",
+      "link": "https://x.com/teslaownersSV/status/2128883167843201072",
+      "date": "Fri Dec 04 16:04:34 +0000 2026",
+      "tweet_id": "2128883167843201072",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S FSD V15, JENSEN HUANG'S COMEBACK & NEURALINK TAKES ON GTA 6\n\nHas @Tesla taken self-driving to the next level? Could @SpaceX soon launch rockets less than 24 hours apart? And what if you could play GTA 6 using nothing but your mind?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down Tesla's FSD V15 rollout, Cybercab's expansion into Dallas, the Cybertruck price hike and @JensenHuang's dramatic return to @NVIDIA.\n\nBut that's just the beginning. From America's proposed restrictions on Chinese-linked vehicles to @Neuralink's gaming breakthrough and the global humanoid robot race, how fast is the future arriving?\n\n02:21 - Tesla FSD V15\n07:12 - Cybercab hits Dallas\n11:11 - Cybertruck price hike\n17:40 - Jensen Huang's comeback\n19:30 - SpaceX's launch record\n23:45 - Proposed Chinese car ban\n27:54 - Neuralink meets GTA 6\n32:38 - The humanoid robot race",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128202833702817792/img/8D7Hk0xLEPjKXafv.jpg",
+            "local": "2128883167843201072q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的 FSD V15、JENSEN HUANG 的回归以及 NEURALINK 挑战 GTA 6\n\n@Tesla 是否将自动驾驶提升到了一个新的水平？ @SpaceX 很快就能发射间隔不到 24 小时的火箭吗？如果你只用头脑就能玩《GTA 6》怎么办？\n\nJohn Stringer (@teslaownersSV) 和 Joseph Jefferson (@SjvTesla) 详细介绍了 Tesla 的 FSD V15 推出、Cyber​​cab 向达拉斯的扩张、Cyber​​truck 价格上涨以及 @JensenHuang 戏剧性地回归 @NVIDIA。\n\n但这只是开始。从美国提出的对中国相关车辆的限制，到@Neuralink的游戏突破和全球人形机器人竞赛，未来到来的速度有多快？\n\n02:21 - 特斯拉 FSD V15\n07:12 - Cybercab 袭击达拉斯\n11:11 - Cybertruck 价格上涨\n17:40 - 黄仁勋复出\n19:30 - SpaceX 的发射记录\n23:45 - 拟议的中国汽车禁令\n27:54 - Neuralink 遇上 GTA 6\n32:38 - 人形机器人竞赛"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：堆栈：特斯拉股东大会、潜在的 SPACEX 合并以及 OPTIMUS 的未来\n\n@Tesla 和 @SpaceX 能否成为……"
+    },
+    {
+      "text": "TESLA IS BUILDING THE LARGEST BUILDING ON EARTH? | THE STACK\n\n“They'll still push things out of that factory even if it's not done.”\n\n@teslaownersSV and @SjvTesla discuss @Tesla's ambitious TeraFab project in Texas, with the first AI test chips for Optimus expected as early as https://t.co/MjKOja7Exr",
+      "link": "https://x.com/Newsforce/status/2128882019233145160",
+      "date": "Fri Dec 04 16:00:00 +0000 2026",
+      "tweet_id": "2128882019233145160",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862319081824256/vid/avc1/1920x1080/x9XeY0dCfW511sW4.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862319081824256/img/rJwvMlCc-Yjxds7L.jpg",
+          "local": "2128882019233145160_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862319081824256/vid/avc1/1920x1080/x9XeY0dCfW511sW4.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862319081824256/img/rJwvMlCc-Yjxds7L.jpg",
+          "local": "2128882019233145160_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128882019233145160q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "特斯拉正在建造地球上最大的建筑？ |堆栈\n\n“即使没有完成，他们仍然会把工厂的东西推出去。”\n\n@teslaownersSV 和 @SjvTesla 讨论 @Tesla 在德克萨斯州雄心勃勃的 TeraFab 项目，预计最早将于 https://t.co/MjKOja7Exr 推出 Optimus 的首款 AI 测试芯片"
+    },
+    {
+      "text": "https://t.co/yflMw6Tlqx",
+      "link": "https://x.com/teslaownersSV/status/2128880179195838532",
+      "date": "Fri Dec 04 15:52:42 +0000 2026",
+      "tweet_id": "2128880179195838532",
+      "reply_to": "teslaownersSV",
+      "ctx_done": 1,
+      "text_zh": "https://t.co/yflMw6Tlqx"
+    },
+    {
+      "text": "Incredible!!\n\nMarket shows 80% outcome that Tesla will sell a Cybercab for $30k or less before EOY 🚖⚡️ https://t.co/MCuqo0yRF8",
+      "link": "https://x.com/teslaownersSV/status/2128880176775737721",
+      "date": "Fri Dec 04 15:52:41 +0000 2026",
+      "tweet_id": "2128880176775737721",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYtINZGWUAAb2m3.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYtINZGWUAAb2m3.jpg?format=jpg&name=large",
+          "local": "2128880176775737721_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYtINZGWUAAb2m3.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYtINZGWUAAb2m3.jpg?format=jpg&name=large",
+          "local": "2128880176775737721_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "极好的！！\n\n市场显示 80% 的结果表明特斯拉将在 EOY 之前以 3 万美元或更少的价格出售 Cyber​​cab 🚖⚡️ https://t.co/MCuqo0yRF8"
+    },
+    {
+      "text": "IS GROK BECOMING THE BRAIN BEHIND ELON MUSK'S EMPIRE? | THE STACK\n\n“Grok is kind of low key becoming the mind behind everything.”\n\n@teslaownersSV and @SjvTesla explore how @Grok could connect Tesla's autonomous vehicles, Optimus robots and Musk's wider technological ecosystem. https://t.co/7rrN6V4XqX",
+      "link": "https://x.com/Newsforce/status/2128874472237040052",
+      "date": "Fri Dec 04 15:30:01 +0000 2026",
+      "tweet_id": "2128874472237040052",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862009185775616/vid/avc1/1920x1080/kgpmynq93T0esh4F.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862009185775616/img/KN3AutoM8hYgPsP4.jpg",
+          "local": "2128874472237040052_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128862009185775616/vid/avc1/1920x1080/kgpmynq93T0esh4F.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128862009185775616/img/KN3AutoM8hYgPsP4.jpg",
+          "local": "2128874472237040052_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128874472237040052q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "Grok 会成为埃隆·马斯克帝国背后的大脑吗？ |堆栈\n\n“Grok 有点低调，成为一切背后的思想。”\n\n@teslaownersSV 和 @SjvTesla 探索 @Grok 如何连接 Tesla 的自动驾驶汽车、Optimus 机器人和 Musk 更广泛的技术生态系统。 https://t.co/7rrN6V4XqX"
+    },
+    {
+      "text": "IS A TESLA-SPACEX MERGER INEVITABLE? | THE STACK\n\n“They're better together than they are apart.”\n\n@teslaownersSV and @SjvTesla discuss Tesla's board re-elections, the potential merger between @Tesla and @SpaceX, and what bringing two of Elon Musk's biggest companies together https://t.co/leQgunTzbz",
+      "link": "https://x.com/Newsforce/status/2128866933692907530",
+      "date": "Fri Dec 04 15:00:04 +0000 2026",
+      "tweet_id": "2128866933692907530",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128860310387728384/vid/avc1/1920x1080/CMeydnVEVdfXmaF3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128860310387728384/img/dQPMVDvDz_dmTfsI.jpg",
+          "local": "2128866933692907530_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128860310387728384/vid/avc1/1920x1080/CMeydnVEVdfXmaF3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128860310387728384/img/dQPMVDvDz_dmTfsI.jpg",
+          "local": "2128866933692907530_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER & THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down the biggest revelations from Tesla's shareholder meeting, from the potential SpaceX merger and ambitious TerraFab plans to the future of autonomous driving and Optimus.\n\nBut that's just the beginning. From @Neuralink's FDA-cleared pivotal trial and SpaceX shares for American children to data centres in space, how far could @ElonMusk's technological empire go?\n\n00:50 Tesla shareholder meeting \n08:54 AI integration & TerraFab\n13:54 Tesla FSD & Hardware 3\n17:23 Cybertruck vs. Cybercab\n24:12 The future of Optimus\n37:34 Neuralink's pivotal trial\n43:53 SpaceX shares \n47:25 Colossus 2 & StarMind",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+            "local": "2128866933692907530q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 (@teslaownersSV) 和约瑟夫·杰斐逊 (@SjvTesla) 详细分析了特斯拉股东大会的重大启示，从潜在的 SpaceX 合并和雄心勃勃的 TerraFab 计划，到自动驾驶和 Optimus 的未来。\n\n但这只是开始。从 @Neuralink 获得 FDA 批准的关键试验和 SpaceX 为美国儿童提供的股份到太空数据中心，@ElonMusk 的技术帝国能走多远？\n\n00:50 特斯拉股东大会 \n08:54 人工智能集成和 TerraFab\n13:54 特斯拉 FSD 和硬件 3\n17:23 Cybertruck 与 Cybercab\n24:12 擎天柱的未来\n37:34 Neuralink 的关键试验\n43:53 SpaceX股票 \n47:25 巨像2和StarMind"
+      },
+      "ctx_done": 1,
+      "text_zh": "特斯拉与 Spacex 的合并不可避免吗？ |堆栈\n\n“他们在一起比分开更好。”\n\n@teslaownersSV 和 @SjvTesla 讨论了特斯拉的董事会重新选举、@Tesla 和 @SpaceX 之间的潜在合并，以及埃隆·马斯克旗下两家最大公司的合并 https://t.co/leQgunTzbz"
+    },
+    {
+      "text": "THE STACK: TESLA'S SHAREHOLDER MEETING, THE POTENTIAL SPACEX MERGER &amp; THE FUTURE OF OPTIMUS\n\nCould @Tesla and @SpaceX become one company? Is the @Cybertruck being sacrificed for the Cybercab? And could humanoid robots eventually account for 80% of Tesla's revenue?\n\nJohn Stringer https://t.co/90dU2iC4JU",
+      "link": "https://x.com/Newsforce/status/2128859373761909088",
+      "date": "Fri Dec 04 14:30:01 +0000 2026",
+      "tweet_id": "2128859373761909088",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128849386327117824/vid/avc1/1920x1080/NcWvtx97XZXUXP7x.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+          "local": "2128859373761909088_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128849386327117824/vid/avc1/1920x1080/NcWvtx97XZXUXP7x.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128849386327117824/img/n6mr22nHF18k58cS.jpg",
+          "local": "2128859373761909088_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "THE STACK: TESLA'S FSD V15, JENSEN HUANG'S COMEBACK & NEURALINK TAKES ON GTA 6\n\nHas @Tesla taken self-driving to the next level? Could @SpaceX soon launch rockets less than 24 hours apart? And what if you could play GTA 6 using nothing but your mind?\n\nJohn Stringer (@teslaownersSV) and Joseph Jefferson (@SjvTesla) break down Tesla's FSD V15 rollout, Cybercab's expansion into Dallas, the Cybertruck price hike and @JensenHuang's dramatic return to @NVIDIA.\n\nBut that's just the beginning. From America's proposed restrictions on Chinese-linked vehicles to @Neuralink's gaming breakthrough and the global humanoid robot race, how fast is the future arriving?\n\n02:21 - Tesla FSD V15\n07:12 - Cybercab hits Dallas\n11:11 - Cybertruck price hike\n17:40 - Jensen Huang's comeback\n19:30 - SpaceX's launch record\n23:45 - Proposed Chinese car ban\n27:54 - Neuralink meets GTA 6\n32:38 - The humanoid robot race",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128202833702817792/img/8D7Hk0xLEPjKXafv.jpg",
+            "local": "2128859373761909088q_0.jpg"
+          }
+        ],
+        "text_zh": "堆栈：特斯拉的 FSD V15、JENSEN HUANG 的回归以及 NEURALINK 挑战 GTA 6\n\n@Tesla 是否将自动驾驶提升到了一个新的水平？ @SpaceX 很快就能发射间隔不到 24 小时的火箭吗？如果你只用头脑就能玩《GTA 6》怎么办？\n\nJohn Stringer (@teslaownersSV) 和 Joseph Jefferson (@SjvTesla) 详细介绍了 Tesla 的 FSD V15 推出、Cyber​​cab 向达拉斯的扩张、Cyber​​truck 价格上涨以及 @JensenHuang 戏剧性地回归 @NVIDIA。\n\n但这只是开始。从美国提出的对中国相关车辆的限制，到@Neuralink的游戏突破和全球人形机器人竞赛，未来到来的速度有多快？\n\n02:21 - 特斯拉 FSD V15\n07:12 - Cybercab 袭击达拉斯\n11:11 - Cybertruck 价格上涨\n17:40 - 黄仁勋复出\n19:30 - SpaceX 的发射记录\n23:45 - 拟议的中国汽车禁令\n27:54 - Neuralink 遇上 GTA 6\n32:38 - 人形机器人竞赛"
+      },
+      "ctx_done": 1,
+      "text_zh": "堆栈：特斯拉的股东大会、潜在的 SPACEX 合并以及 Optimus 的未来\n\n@Tesla 和 @SpaceX 可以成为一家公司吗？ @Cyber​​truck 是为了 Cyber​​cab 而牺牲的吗？人形机器人最终能否占据特斯拉80%的收入？\n\n约翰·斯金格 https://t.co/90dU2iC4JU"
+    },
+    {
+      "text": "JUST IN: Tesla has started rolling out FSD (Supervised) to owners in China\n\nThe feature, called Tesla Assisted Driving in China, can change lanes, take forks and exits along the route, steer around obstacles and turn at intersections. Tesla China says enablement takes an https://t.co/c84AsRg722",
+      "link": "https://x.com/teslaownersSV/status/2128840705912996308",
+      "date": "Fri Dec 04 13:15:50 +0000 2026",
+      "tweet_id": "2128840705912996308",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYspV0lXoAAnmp8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYspV0lXoAAnmp8.jpg?format=jpg&name=large",
+          "local": "2128840705912996308_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYspV0lXoAAnmp8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYspV0lXoAAnmp8.jpg?format=jpg&name=large",
+          "local": "2128840705912996308_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "最新消息：特斯拉已开始向中国车主推出 FSD（受监管）\n\n该功能在中国被称为特斯拉辅助驾驶，可以改变车道、沿路线走岔路和出口、绕过障碍物以及在十字路口转弯。特斯拉中国表示，启用需要https://t.co/c84AsRg722"
+    },
+    {
+      "text": "JUST IN: France will vote YES on Tesla FSD (Supervised) at the EU vote on December 15\n\nFrance's Transport Ministry says Tesla made significant safety improvements after independent road tests in August and September. If a qualified majority of EU states approves, Tesla can turn https://t.co/QGysDDzX2n",
+      "link": "https://x.com/teslaownersSV/status/2128832710454001911",
+      "date": "Fri Dec 04 12:44:04 +0000 2026",
+      "tweet_id": "2128832710454001911",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYsiEZyXEAAGwaz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYsiEZyXEAAGwaz.jpg?format=jpg&name=large",
+          "local": "2128832710454001911_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYsiEZyXEAAGwaz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYsiEZyXEAAGwaz.jpg?format=jpg&name=large",
+          "local": "2128832710454001911_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚：法国将在 12 月 15 日的欧盟投票中对特斯拉 FSD（受监督）投赞成票\n\n法国交通部表示，特斯拉在 8 月和 9 月的独立道路测试后取得了显着的安全改进。如果欧盟国家的合格多数批准，特斯拉可以转向 https://t.co/QGysDDzX2n"
+    },
+    {
+      "text": "Starship in orbit, filmed by its own cameras.\n\nFlight 15 onboard views, about 50 minutes after liftoff, while the ship was deploying 26 Starlink V3 satellites.\n\nWhere were you watching from?\n\nVideo: @SpaceX https://t.co/8sbccjIp7k",
+      "link": "https://x.com/teslaownersSV/status/2128816151413010713",
+      "date": "Fri Dec 04 11:38:16 +0000 2026",
+      "tweet_id": "2128816151413010713",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128816107788095489/pu/vid/avc1/1280x720/2_tLahLw-x2t9GyJ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128816107788095489/pu/img/OCQywsd0NY19_3xP.jpg",
+          "local": "2128816151413010713_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128816107788095489/pu/vid/avc1/1280x720/2_tLahLw-x2t9GyJ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128816107788095489/pu/img/OCQywsd0NY19_3xP.jpg",
+          "local": "2128816151413010713_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰在轨道上，由其自己的摄像机拍摄。\n\n升空约 50 分钟后，15 号航班机上的景象，当时该船正在部署 26 颗星链 V3 卫星。\n\n你是从哪里看的？\n\n视频：@SpaceX https://t.co/8sbccjIp7k"
+    },
     {
       "text": "Elon Musk on becoming multiplanetary: \"Life can't be just about solving problems.\"\n\n@elonmusk at Code Conference 2016 with Walt Mossberg and Kara Swisher. Video: Recode https://t.co/T5qI9ZKJQl",
       "link": "https://x.com/teslaownersSV/status/2128770667461873817",
@@ -3771,661 +4362,6 @@
       },
       "ctx_done": 1,
       "text_zh": "RT @TeslaOwners_JP：X Takeover Japan 2026 已圆满结束。\n\n来到 Pacifico 横滨的各位。\n致所有参展的公司。\n感谢所有从前一天布置到今天清理工作提供帮助的业主。\n超越制造商的界限参与......"
-    },
-    {
-      "text": "X Takeover Japan 2026、無事に終わりました。\n\nパシフィコ横浜まで足を運んでくれた皆さん。\n出展してくれた企業の皆さん。\n前日の設営から今日の片付けまで、手を動かしてくれたオーナーの皆さん。\nメーカーの垣根をこえて参加してくれた、EVオーナーズクラブの皆さん。",
-      "link": "https://x.com/TeslaOwners_JP/status/2126991311152804314",
-      "date": "Sun Nov 29 10:47:00 +0000 2026",
-      "tweet_id": "2126991311152804314",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "TESLA\n\nThe @theXtakeover Japan is a wrap.",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYRnx7ebMAA9IoZ.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYRnx7ebMAA9IoZ.jpg?name=orig",
-            "local": "2126991311152804314q_0.jpg"
-          }
-        ],
-        "text_zh": "特斯拉\n\n@theXtakeover 日本是一个总结。"
-      },
-      "ctx_done": 1,
-      "text_zh": "X Takeover Japan 2026 已圆满结束。\n\n来到 Pacifico 横滨的各位。\n致所有参展的公司。\n感谢所有从前一天布置到今天清理工作提供帮助的业主。\n电动车车主俱乐部的每个人都跨越制造商的界限参与其中。"
-    },
-    {
-      "text": "RT @sa_futurist: I met Leo @leo1010_tesla  a Tesla Youtuber in Japan. He had a booth recreating the Roadster flip and made it a game to hav…",
-      "link": "https://x.com/teslaownersSV/status/2126984902021185962",
-      "date": "Sun Nov 29 10:21:32 +0000 2026",
-      "tweet_id": "2126984902021185962",
-      "ctx_done": 1,
-      "text_zh": "RT @sa_futurist：我在日本遇到了 Leo @leo1010_tesla，一位 Tesla Youtuber。他设立了一个摊位，重现了 Roadster 翻转，并将其变成了一个游戏……"
-    },
-    {
-      "text": "RT @enokitesla: 勿体ないことしました...！！\nX Takeover Jpan2026 フォトコンテストで最優秀賞を頂いていたようです😂\n気付かずに帰路についておりました😂\n\n日本中を旅して、瞳と胸に格納したジュニパーと日本の大地が織りなす絶景が、\n自分以外の誰…",
-      "link": "https://x.com/teslaownersSV/status/2126984850695503966",
-      "date": "Sun Nov 29 10:21:20 +0000 2026",
-      "tweet_id": "2126984850695503966",
-      "ctx_done": 1,
-      "text_zh": "RT @enokitesla：我做了一些无耻的事......！ ！\n好像在X Takeover Japan2026摄影比赛中获得了大奖😂\n我在回家的路上不知不觉😂\n\n走遍日本，存于眼中胸中的杜松和日本大地的壮丽景色，\n除了我自己以外还有谁..."
-    },
-    {
-      "text": "RT @garagex_tesla: 【会場からリアルタイム速報⚡️】\n\nX Takeover Japan 2026 開催中！\n\nGARAGEXはゴールドスポンサーとして出展しております！\n\nさらに、1時間に1回、サイバートラックのライトショーを開催しております⚡️\n\nご来場の…",
-      "link": "https://x.com/teslaownersSV/status/2126984838007722275",
-      "date": "Sun Nov 29 10:21:17 +0000 2026",
-      "tweet_id": "2126984838007722275",
-      "quoted": {
-        "user": "TeslaOwners_JP",
-        "text": "本日開催！\nX Takeover Japan 2026\n\n当日券もあります！\n会場で皆様をお待ちしてます⚡⚡⚡⚡⚡⚡",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiU1KbEAAdlAU.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiU1KbEAAdlAU.jpg?name=orig",
-            "local": "2126984838007722275q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiViTaoAAm-xj.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiViTaoAAm-xj.jpg?name=orig",
-            "local": "2126984838007722275q_1.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiWCOacAAM7tP.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiWCOacAAM7tP.jpg?name=orig",
-            "local": "2126984838007722275q_2.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiWiXbEAAVG9t.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiWiXbEAAVG9t.jpg?name=orig",
-            "local": "2126984838007722275q_3.jpg"
-          }
-        ],
-        "text_zh": "今天举行！\nX 接管日本 2026\n\n我们还有当日票！\n我们在会场等你⚡⚡⚡⚡⚡⚡"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @garagex_tesla：【会场实时消息⚡️】\n\nX Takeover Japan 2026 正在进行中！\n\nGARAGEX 作为金牌赞助商参展！\n\n另外，我们每小时举办一次Cybertruck灯光秀⚡️\n\n为您的光临..."
-    },
-    {
-      "text": "RT @TeslaClubAT: Japan 🇯🇵 Takeover hits different. Lovely people, precise organization. Great sponsors. Great job @TeslaOwners_JP https://t…",
-      "link": "https://x.com/teslaownersSV/status/2126980469493301738",
-      "date": "Sun Nov 29 10:03:55 +0000 2026",
-      "tweet_id": "2126980469493301738",
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：日本🇯🇵 收购的打击不同。可爱的人们，精确的组织。很棒的赞助商。干得好@TeslaOwners_JP https://t…"
-    },
-    {
-      "text": "I met Leo @leo1010_tesla  a Tesla Youtuber in Japan. He had a booth recreating the Roadster flip and made it a game to have the cars land and you’d win some prizes. @theXtakeover @TeslaOwners_JP https://t.co/cIod9hYlTP",
-      "link": "https://x.com/sa_futurist/status/2126966916141179297",
-      "date": "Sun Nov 29 09:10:04 +0000 2026",
-      "tweet_id": "2126966916141179297",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaSbgAADepc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaSbgAADepc.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaRakAA2X03.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaRakAA2X03.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaTa0AA_MyC.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaTa0AA_MyC.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaYacAAyi4D.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaYacAAyi4D.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaWacAEORfW.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaWacAEORfW.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaVbIAAUrA4.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaVbIAAUrA4.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaTaUAAKf3N.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaTaUAAKf3N.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaSbgAADepc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaSbgAADepc.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_7.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaRakAA2X03.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaRakAA2X03.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_8.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaTa0AA_MyC.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaTa0AA_MyC.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_9.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaYacAAyi4D.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaYacAAyi4D.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_10.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaWacAEORfW.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaWacAEORfW.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_11.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaVbIAAUrA4.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaVbIAAUrA4.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_12.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYSBIaTaUAAKf3N.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYSBIaTaUAAKf3N.jpg?format=jpg&name=large",
-          "local": "2126966916141179297_13.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我在日本遇到了 Leo @leo1010_tesla，一位 Tesla Youtuber。他设立了一个摊位，重现了 Roadster 翻转，并把它做成了一个让汽车着陆的游戏，你会赢得一些奖品。 @theXtakeover @TeslaOwners_JP https://t.co/cIod9hYlTP"
-    },
-    {
-      "text": "RT @ev_miharuno: X Takeover Japan(Tesla)大盛況のうちに閉会となりました！\nまて、来年を楽しみにしています。\nスタッフの方々、ボランティアの方々、ありがとうございました。 https://t.co/oJX8srPXJI",
-      "link": "https://x.com/teslaownersSV/status/2126959801007755590",
-      "date": "Sun Nov 29 08:41:48 +0000 2026",
-      "tweet_id": "2126959801007755590",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=large",
-          "local": "2126959801007755590_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=large",
-          "local": "2126959801007755590_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @ev_miharuno：X 收购日本（特斯拉）取得巨大成功！\n嗯，我很期待明年。\n感谢所有工作人员和志愿者。 https://t.co/oJX8srPXJI"
-    },
-    {
-      "text": "Tesla Model Y is the best-selling car on Earth",
-      "link": "https://x.com/elonmusk/status/2126959524456079404",
-      "date": "Sun Nov 29 08:40:42 +0000 2026",
-      "tweet_id": "2126959524456079404",
-      "quoted": {
-        "user": "XFreeze",
-        "text": "Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺\n\nEurope's best-selling cars from January through October 2026:\n\n• #1 Dacia Sandero - 181,080\n• #2 Tesla Model Y - 175,862\n• #3 Volkswagen Golf - 168,263\n\nModel Y registrations are up 51.6% year over year\n\nNow look at the difference in starting prices in Germany:\n\n• Dacia Sandero - €13,790\n• Tesla Model Y - €39,990\n\nDespite costing nearly THREE TIMES as much as the Dacia Sandero, Tesla Model Y is competing for the title of Europe's best-selling car\n\nModel Y has already overtaken the Volkswagen Golf and is just 5,218 vehicles away from reclaiming the #1 spot, with two months of registration data still to come",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYOds2PawAEZqDq.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYOds2PawAEZqDq.jpg?name=orig",
-            "local": "2126959524456079404q_0.jpg"
-          }
-        ],
-        "text_zh": "Tesla Model Y 现已成为 2026 年欧洲第二畅销汽车，与所有汽油、柴油、混合动力和全电动汽车竞争🇪🇺\n\n2026 年 1 月至 10 月欧洲最畅销的汽车：\n\n• #1 达西亚桑德罗 - 181,080\n• #2 特斯拉 Y 型 - 175,862\n• #3 大众高尔夫 - 168,263\n\nModel Y 注册量同比增长 51.6%\n\n现在看看德国起始价格的差异：\n\n• 达西亚桑德罗 - €13,790\n• 特斯拉 Model Y - 39,990 欧元\n\n尽管价格几乎是 Dacia Sandero 的三倍，特斯拉 Model Y 仍在争夺欧洲最畅销汽车的称号\n\nModel Y 已经超越大众高尔夫，距离夺回第一名仅差 5,218 辆，两个月的注册数据仍有待公布"
-      },
-      "ctx_done": 1,
-      "text_zh": "特斯拉 Model Y 是地球上最畅销的汽车"
-    },
-    {
-      "text": "RT @TeslaClubAT: Arigato 🙏🌎",
-      "link": "https://x.com/teslaownersSV/status/2126958676938490028",
-      "date": "Sun Nov 29 08:37:20 +0000 2026",
-      "tweet_id": "2126958676938490028",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "We took @theXtakeover global @kgee",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?name=orig",
-            "local": "2126958676938490028q_0.jpg"
-          }
-        ],
-        "text_zh": "我们采取了@theXtakeover 全球@kgee"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：阿里加托🙏🌎"
-    },
-    {
-      "text": "RT @sa_futurist: Meeting awesome people from the international crowd to local Tesla people! https://t.co/faA99V2ISd",
-      "link": "https://x.com/teslaownersSV/status/2126958593539035473",
-      "date": "Sun Nov 29 08:37:00 +0000 2026",
-      "tweet_id": "2126958593539035473",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=large",
-          "local": "2126958593539035473_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=large",
-          "local": "2126958593539035473_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @sa_futurist：与来自国际人群和当地特斯拉人的优秀人士见面！ https://t.co/faA99V2ISd"
-    },
-    {
-      "text": "Meeting awesome people from the international crowd to local Tesla people! https://t.co/faA99V2ISd",
-      "link": "https://x.com/sa_futurist/status/2126958508906250515",
-      "date": "Sun Nov 29 08:36:40 +0000 2026",
-      "tweet_id": "2126958508906250515",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehabcAE6MkL.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehabcAE6MkL.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehrawAACl04.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehrawAACl04.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehjbAAAjG64.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehjbAAAjG64.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehabYAAhEz-.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehabYAAhEz-.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehYbgAAy4gf.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehabcAE6MkL.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehabcAE6MkL.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehrawAACl04.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehrawAACl04.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_7.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehjbAAAjG64.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehjbAAAjG64.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_8.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYR5ehabYAAhEz-.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYR5ehabYAAhEz-.jpg?format=jpg&name=large",
-          "local": "2126958508906250515_9.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "结识从国际人群到当地特斯拉人的优秀人士！ https://t.co/faA99V2ISd"
-    },
-    {
-      "text": "Arigato 🙏🌎",
-      "link": "https://x.com/TeslaClubAT/status/2126958150486233214",
-      "date": "Sun Nov 29 08:35:14 +0000 2026",
-      "tweet_id": "2126958150486233214",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "We took @theXtakeover global @kgee",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?name=orig",
-            "local": "2126958150486233214q_0.jpg"
-          }
-        ],
-        "text_zh": "我们采取了@theXtakeover 全球@kgee"
-      },
-      "ctx_done": 1,
-      "text_zh": "阿里加托🙏🌎"
-    },
-    {
-      "text": "@SmartNotHard1 I almost never sing",
-      "link": "https://x.com/elonmusk/status/2126957890967683469",
-      "date": "Sun Nov 29 08:34:12 +0000 2026",
-      "tweet_id": "2126957890967683469",
-      "reply_to": "SmartNotHard1",
-      "ctx_done": 1,
-      "text_zh": "@SmartNotHard1 我几乎从不唱歌"
-    },
-    {
-      "text": "RT @Amy787: My Beloved Bernese bring me endless joy.  It was not on my Bingo card that Tesla would make a way for me to communicate with th…",
-      "link": "https://x.com/teslaownersSV/status/2126954105965048142",
-      "date": "Sun Nov 29 08:19:10 +0000 2026",
-      "tweet_id": "2126954105965048142",
-      "ctx_done": 1,
-      "text_zh": "RT @Amy787：我心爱的伯尔尼给我带来了无尽的快乐。  特斯拉不会在我的宾果卡上为我提供与……沟通的方式。"
-    },
-    {
-      "text": "RT @shugo_s: 今日はテスラのイベント「X TAKEOVER JAPAN 2026」に参加するため横浜へ！\n\n個性豊かなテスラが勢ぞろい。 同じ趣味を持つ人たちが集まるイベントは、やっぱりワクワクしますね⚡️\n\n#Tesla #テスラ #XTakeoverJapan…",
-      "link": "https://x.com/teslaownersSV/status/2126953779975352350",
-      "date": "Sun Nov 29 08:17:52 +0000 2026",
-      "tweet_id": "2126953779975352350",
-      "ctx_done": 1,
-      "text_zh": "RT @shugo_s：今天去横滨参加特斯拉的活动“X TAKEOVER JAPAN 2026”！\n\n独特的特斯拉的完整阵容。有着相同爱好的人聚集在一起的活动总是令人兴奋⚡️\n\n#特斯拉#特斯拉#XTakeoverJapan…"
-    },
-    {
-      "text": "RT @isaonakamoto: 早くFSD v15 Tesla Reality Viewを体験したい✨ https://t.co/nxuj2oV30A",
-      "link": "https://x.com/teslaownersSV/status/2126953307256308028",
-      "date": "Sun Nov 29 08:15:59 +0000 2026",
-      "tweet_id": "2126953307256308028",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=large",
-          "local": "2126953307256308028_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=large",
-          "local": "2126953307256308028_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @isaonakamoto：我想尽快体验 FSD v15 Tesla Reality View✨ https://t.co/nxuj2oV30A"
-    },
-    {
-      "text": "X Takeover Japan(Tesla)大盛況のうちに閉会となりました！\nまて、来年を楽しみにしています。\nスタッフの方々、ボランティアの方々、ありがとうございました。 https://t.co/oJX8srPXJI",
-      "link": "https://x.com/ev_miharuno/status/2126950630971556085",
-      "date": "Sun Nov 29 08:05:21 +0000 2026",
-      "tweet_id": "2126950630971556085",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=large",
-          "local": "2126950630971556085_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRyUd6a8AAdvaJ.jpg?format=jpg&name=large",
-          "local": "2126950630971556085_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "X收购日本（特斯拉）圆满结束！\n嗯，我很期待明年。\n感谢所有工作人员和志愿者。 https://t.co/oJX8srPXJI"
-    },
-    {
-      "text": "勿体ないことしました...！！\nX Takeover Jpan2026 フォトコンテストで最優秀賞を頂いていたようです😂\n気付かずに帰路についておりました😂\n\n日本中を旅して、瞳と胸に格納したジュニパーと日本の大地が織りなす絶景が、\n自分以外の誰かにも素敵だと思っていただけた事実だけで、励みになります！！ https://t.co/QWA9GdjnbO",
-      "link": "https://x.com/enokitesla/status/2126947288098783251",
-      "date": "Sun Nov 29 07:52:04 +0000 2026",
-      "tweet_id": "2126947288098783251",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM6aQAAAzmZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM6aQAAAzmZ.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM2awAABvYE.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM2awAABvYE.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM8aYAAP_tw.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM8aYAAP_tw.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM6aQAAAzmZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM6aQAAAzmZ.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM2awAABvYE.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM2awAABvYE.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRvSM8aYAAP_tw.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRvSM8aYAAP_tw.jpg?format=jpg&name=large",
-          "local": "2126947288098783251_5.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我做了无耻的事……！ ！\n好像在X Takeover Japan2026摄影比赛中获得了大奖😂\n我在回家的路上不知不觉😂\n\n走遍日本，存于眼中胸中的杜松和日本大地的壮丽景色，\n除了我之外，还有人认为这很棒，这一事实就令人鼓舞！ ！ https://t.co/QWA9GdjnbO"
-    },
-    {
-      "text": "My Beloved Bernese bring me endless joy.  It was not on my Bingo card that Tesla would make a way for me to communicate with them better.  Can’t wait. \n\n“Three years later, the first working prototype is complete and ready for board approval to put into mass production here https://t.co/wcJ3rp36ft",
-      "link": "https://x.com/Amy787/status/2126946886762234340",
-      "date": "Sun Nov 29 07:50:29 +0000 2026",
-      "tweet_id": "2126946886762234340",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV50WkAAGAr2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV50WkAAGAr2.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV51XAAAryfc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV51XAAAryfc.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV5vWUAArwiQ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV5vWUAArwiQ.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV50WkAAGAr2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV50WkAAGAr2.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV51XAAAryfc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV51XAAAryfc.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRuV5vWUAArwiQ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRuV5vWUAArwiQ.jpg?format=jpg&name=large",
-          "local": "2126946886762234340_5.jpg"
-        }
-      ],
-      "text_zh": "我心爱的伯尔尼给我带来了无尽的欢乐。  特斯拉并没有在我的宾果卡上为我提供更好地与他们沟通的方式。  等不及了。 \n\n“三年后，第一个工作原型已完成，并准备好接受董事会批准并投入大规模生产 https://t.co/wcJ3rp36ft",
-      "ctx_done": 1
-    },
-    {
-      "text": "Elon wants humans back on the Moon. Would you go?\nhttps://t.co/yP88Kch0bH",
-      "link": "https://x.com/teslaownersSV/status/2126924119400751575",
-      "date": "Sun Nov 29 06:20:01 +0000 2026",
-      "tweet_id": "2126924119400751575",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "The Russians reached orbit first, but only Americans have walked on the Moon",
-        "text_zh": "俄罗斯人首先进入轨道，但只有美国人登上过月球"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆希望人类重返月球。你会去吗？\nhttps://t.co/yP88Kch0bH"
-    },
-    {
-      "text": "Quick walk through of the 𝕏 takeover Japan event @theXtakeover @TeslaOwners_JP https://t.co/lrwkGIGgGh",
-      "link": "https://x.com/teslaownersSV/status/2126915052762755414",
-      "date": "Sun Nov 29 05:43:59 +0000 2026",
-      "tweet_id": "2126915052762755414",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126914717679779840/vid/avc1/720x1280/pyVT-zn12tQnSCjh.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126914717679779840/img/vaTlHR84eOaEoEay.jpg",
-          "local": "2126915052762755414_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126914717679779840/vid/avc1/720x1280/pyVT-zn12tQnSCjh.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126914717679779840/img/vaTlHR84eOaEoEay.jpg",
-          "local": "2126915052762755414_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "快速浏览 𝕏 收购日本活动 @theXtakeover @TeslaOwners_JP https://t.co/lrwkGIGgGh"
-    },
-    {
-      "text": "RT @TeslaOwners_JP: ゴールドスポンサーのテスラ専門店GarageXさんのブース（XL-03）をご紹介！\n\nVossenホイールの展示に、ラッピング施工車も並んでいます。\nそして今回、会場で唯一のサイバートラック展示もGarageXさんのブースです🔥\n\n実車を…",
-      "link": "https://x.com/teslaownersSV/status/2126914900081492262",
-      "date": "Sun Nov 29 05:43:23 +0000 2026",
-      "tweet_id": "2126914900081492262",
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaOwners_JP：介绍一下金牌赞助商特斯拉专卖店GarageX的展位（XL-03）！\n\n已经包装好的车辆也排列在沃森车轮展示处。\n而这次，会场唯一的Cybertruck展品就是GarageX的展位🔥\n\n实际的车..."
-    },
-    {
-      "text": "RT @kota7koji2: 神企画 https://t.co/bUDT1OWdwL",
-      "link": "https://x.com/teslaownersSV/status/2126913501461422264",
-      "date": "Sun Nov 29 05:37:49 +0000 2026",
-      "tweet_id": "2126913501461422264",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=large",
-          "local": "2126913501461422264_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=large",
-          "local": "2126913501461422264_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @kota7koji2：上帝的计划 https://t.co/bUDT1OWdwL"
-    },
-    {
-      "text": "RT @Denkiyohoushi: ご質問です！EV充電インフラは整っていると思いますか？？\nイエスかノーか⚡どの辺で整っていないと思うか教えてください✨😊\n#テスラ #TOCJ #EV充電 https://t.co/EA3CWXmdma",
-      "link": "https://x.com/teslaownersSV/status/2126913468867793108",
-      "date": "Sun Nov 29 05:37:41 +0000 2026",
-      "tweet_id": "2126913468867793108",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882900352409600/vid/avc1/1088x1440/tTW5v_RPRbqo4Atf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882900352409600/img/ASCgHVsYCWuz45eN.jpg",
-          "local": "2126913468867793108_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882900352409600/vid/avc1/1088x1440/tTW5v_RPRbqo4Atf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882900352409600/img/ASCgHVsYCWuz45eN.jpg",
-          "local": "2126913468867793108_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @Denkiyohoushi：我有一个问题！您认为电动汽车充电基础设施到位吗？ ？\n是或不是⚡请告诉我你认为哪一部分不合时宜✨😊\n#特斯拉 #TOCJ #EV 充电 https://t.co/EA3CWXmdma"
-    },
-    {
-      "text": "RT @Ayumitsu111: 凄い盛り上がり👏👏👏 https://t.co/4Xq5CxQetH",
-      "link": "https://x.com/teslaownersSV/status/2126913345852785003",
-      "date": "Sun Nov 29 05:37:12 +0000 2026",
-      "tweet_id": "2126913345852785003",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=large",
-          "local": "2126913345852785003_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=large",
-          "local": "2126913345852785003_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @Ayumitsu111：非常兴奋👏👏👏 https://t.co/4Xq5CxQetH"
-    },
-    {
-      "text": "RT @ev_miharuno: X Takeover Japan(Tesla)では、JEVRA EV-GP について、トークセッションが始まりました！ https://t.co/osmuzFRBkw",
-      "link": "https://x.com/teslaownersSV/status/2126913323820269629",
-      "date": "Sun Nov 29 05:37:07 +0000 2026",
-      "tweet_id": "2126913323820269629",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=large",
-          "local": "2126913323820269629_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=large",
-          "local": "2126913323820269629_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @ev_miharuno：关于 JEVRA EV-GP 的讲座已在 X Takeover Japan（特斯拉）开始！ https://t.co/osmuzFRBkw"
-    },
-    {
-      "text": "RT @isaonakamoto: X Takeover Japan 2026✨\n楽しみすぎて、朝早くから目が覚めたので、既に会場近く😆\nクイーンズスクエア横浜の駐車場、テスラのトランクフルで開けると照明にぶつかるのでご注意です⚠️(ぶつかりましたw)\n本日はよろしくお願いしま…",
-      "link": "https://x.com/teslaownersSV/status/2126913212289282498",
-      "date": "Sun Nov 29 05:36:40 +0000 2026",
-      "tweet_id": "2126913212289282498",
-      "ctx_done": 1,
-      "text_zh": "RT @isaonakamoto：X 接管日本 2026✨\n我很兴奋，一大早就醒了，所以已经接近会场了😆\n在横滨皇后广场的停车场，请小心，因为如果你完全打开特斯拉的后备箱，它会撞到灯⚠️（我撞到了哈哈）\n谢谢你今天的帮助..."
     }
   ]
 }
