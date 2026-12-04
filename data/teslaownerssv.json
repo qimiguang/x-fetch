@@ -1,8 +1,585 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-03T17:13:34Z",
+  "updated_at": "2026-12-04T09:38:27Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Elon Musk on becoming multiplanetary: \"Life can't be just about solving problems.\"\n\n@elonmusk at Code Conference 2016 with Walt Mossberg and Kara Swisher. Video: Recode https://t.co/T5qI9ZKJQl",
+      "link": "https://x.com/teslaownersSV/status/2128770667461873817",
+      "date": "Fri Dec 04 08:37:32 +0000 2026",
+      "tweet_id": "2128770667461873817",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128770644888195072/pu/vid/avc1/1280x720/bz9hY88p6pOQ-G9a.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128770644888195072/pu/img/BbWYjGhEnC-mTjky.jpg",
+          "local": "2128770667461873817_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128770644888195072/pu/vid/avc1/1280x720/bz9hY88p6pOQ-G9a.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128770644888195072/pu/img/BbWYjGhEnC-mTjky.jpg",
+          "local": "2128770667461873817_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈进入多行星：“生活不能只是解决问题。”\n\n@elonmusk 与 Walt Mossberg 和 Kara Swisher 一起出席 2016 年代码会议。视频：重新编码 https://t.co/T5qI9ZKJQl"
+    },
+    {
+      "text": "RT @OfficialXVal: Just sat in the next-gen Tesla Roadster at the Tesla Shareholders event.\n\nImagine 0–60 under 1.6 s (demo with thrusters h…",
+      "link": "https://x.com/teslaownersSV/status/2128733826960777573",
+      "date": "Fri Dec 04 06:11:08 +0000 2026",
+      "tweet_id": "2128733826960777573",
+      "ctx_done": 1,
+      "text_zh": "RT @OfficialXVal：刚刚在特斯拉股东活动中坐在下一代特斯拉 Roadster 中。\n\n想象一下 1.6 秒内 0-60（带推进器的演示 h..."
+    },
+    {
+      "text": "Elon says AI could cure every disease. Which one first?\n\nhttps://t.co/e7fBNscZen",
+      "link": "https://x.com/teslaownersSV/status/2128732285499289701",
+      "date": "Fri Dec 04 06:05:01 +0000 2026",
+      "tweet_id": "2128732285499289701",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Elon Musk on how superintelligence could cure essentially every human disease:\n\n\"Superintelligence will, I think, in any benign scenario, which is, I think, the most likely scenario, will solve essentially every human disease.\"\n\n\"There won't be a disease that can't be cured in https://t.co/7YF2bpfBYO",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2128623576261484544/pu/vid/avc1/1280x720/ujkCc4wIwUlFl8xl.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128623576261484544/pu/img/R5Ahhvv89KdFNkDc.jpg",
+            "local": "2128732285499289701q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2128623576261484544/pu/vid/avc1/1280x720/ujkCc4wIwUlFl8xl.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128623576261484544/pu/img/R5Ahhvv89KdFNkDc.jpg",
+            "local": "2128732285499289701q_1.jpg"
+          }
+        ],
+        "text_zh": "埃隆·马斯克谈超级智能如何治愈几乎所有人类疾病：\n\n“我认为，在任何良性的情况下，我认为这是最有可能的情况，超级智能将基本上解决所有人类疾病。”\n\n“在 https://t.co/7YF2bpfBYO 不会有治不好的病"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆说人工智能可以治愈所有疾病。第一个是哪一个？\n\nhttps://t.co/e7fBNscZen"
+    },
+    {
+      "text": "Michael Dell on working with @elonmusk on xAI: \"No customer is as demanding as Elon.\" https://t.co/rpkeE5C7Vi",
+      "link": "https://x.com/teslaownersSV/status/2128717593556963387",
+      "date": "Fri Dec 04 05:06:38 +0000 2026",
+      "tweet_id": "2128717593556963387",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128717571176206336/pu/vid/avc1/1280x720/Y5g0NJmZejSwEXbr.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128717571176206336/pu/img/6LVkFZ9ZxmcyuhFU.jpg",
+          "local": "2128717593556963387_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128717571176206336/pu/vid/avc1/1280x720/Y5g0NJmZejSwEXbr.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128717571176206336/pu/img/6LVkFZ9ZxmcyuhFU.jpg",
+          "local": "2128717593556963387_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Michael Dell 谈及与 @elonmusk 合作开发 xAI 时表示：“没有哪个客户像 Elon 那样要求严格。” https://t.co/rpkeE5C7Vi"
+    },
+    {
+      "text": "Just sat in the next-gen Tesla Roadster at the Tesla Shareholders event.\n\nImagine 0–60 under 1.6 s (demo with thrusters hit 0.81 s), over 1 MW from two rear motors with torque vectoring, suction fans for 2 g downforce even at low speed, and SpaceX cold-gas thrusters. \n\nPure https://t.co/ZdjwwQwfS3",
+      "link": "https://x.com/OfficialXVal/status/2128716132890685836",
+      "date": "Fri Dec 04 05:00:50 +0000 2026",
+      "tweet_id": "2128716132890685836",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128715811703463936/vid/avc1/1080x1920/23W9eSJfSHXKMdti.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128715811703463936/img/T9GlA_BCobLJJrIh.jpg",
+          "local": "2128716132890685836_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128715811703463936/vid/avc1/1080x1920/23W9eSJfSHXKMdti.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128715811703463936/img/T9GlA_BCobLJJrIh.jpg",
+          "local": "2128716132890685836_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚在特斯拉股东活动中坐在下一代特斯拉 Roadster 上。\n\n想象一下 1.6 秒内的 0-60 英里（推进器的演示达到 0.81 秒），两个带有扭矩矢量控制的后电机提供超过 1 兆瓦的功率，即使在低速下也能产生 2 克下压力的抽吸风扇，以及 SpaceX 冷气推进器。 \n\n纯 https://t.co/ZdjwwQwfS3"
+    },
+    {
+      "text": "On this day in 2013: SpaceX sent its first satellite to geostationary transfer orbit, SES-8.\n\nIt was only the 7th Falcon 9 launch ever, on a job usually reserved for Russia's Proton and Europe's Ariane 5. SES stuck with SpaceX even after the upper stage failed to relight on the https://t.co/Cr4UlQLHl4",
+      "link": "https://x.com/teslaownersSV/status/2128713432287351028",
+      "date": "Fri Dec 04 04:50:06 +0000 2026",
+      "tweet_id": "2128713432287351028",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128713403535433728/pu/vid/avc1/1280x720/Sg5v2N7QJts9Wb6R.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128713403535433728/pu/img/Qy4YT3N8r30X5Svw.jpg",
+          "local": "2128713432287351028_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128713403535433728/pu/vid/avc1/1280x720/Sg5v2N7QJts9Wb6R.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128713403535433728/pu/img/Qy4YT3N8r30X5Svw.jpg",
+          "local": "2128713432287351028_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2013 年的今天：SpaceX 将其第一颗卫星 SES-8 送入地球静止转移轨道。\n\nIt was only the 7th Falcon 9 launch ever, on a job usually reserved for Russia's Proton and Europe's Ariane 5. SES stuck with SpaceX even after the upper stage failed to relight on the https://t.co/Cr4UlQLHl4"
+    },
+    {
+      "text": "TOKYO… https://t.co/2pdsV1YSxo",
+      "link": "https://x.com/teslaownersSV/status/2128709383429181844",
+      "date": "Fri Dec 04 04:34:01 +0000 2026",
+      "tweet_id": "2128709383429181844",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqx5KwWcAEMuxN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqx5KwWcAEMuxN.jpg?format=jpg&name=large",
+          "local": "2128709383429181844_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqx5KwWcAEMuxN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqx5KwWcAEMuxN.jpg?format=jpg&name=large",
+          "local": "2128709383429181844_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "东京… https://t.co/2pdsV1YSxo"
+    },
+    {
+      "text": "Optimus needs a brain, so Tesla is building the largest building on Earth.\n\n@elonmusk at Tesla's 2026 shareholder meeting: \"Optimus without a mind, without a brain is essentially just a mannequin. ... That's why we need the Terafab. ... We expect this to be the largest building https://t.co/tPh6els9Nq",
+      "link": "https://x.com/teslaownersSV/status/2128708434878943533",
+      "date": "Fri Dec 04 04:30:15 +0000 2026",
+      "tweet_id": "2128708434878943533",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128708406550601728/pu/vid/avc1/1280x720/MKmZBk3-PKyjFtwR.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128708406550601728/pu/img/I3u_prf726GsEzNu.jpg",
+          "local": "2128708434878943533_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128708406550601728/pu/vid/avc1/1280x720/MKmZBk3-PKyjFtwR.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128708406550601728/pu/img/I3u_prf726GsEzNu.jpg",
+          "local": "2128708434878943533_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "擎天柱需要大脑，因此特斯拉正在建造地球上最大的建筑。\n\n@elonmusk 在特斯拉 2026 年股东大会上：“没有思想、没有大脑的擎天柱本质上只是一个人体模型……这就是我们需要 Terafab 的原因……我们预计这将成为最大的建筑 https://t.co/tPh6els9Nq"
+    },
+    {
+      "text": "Tesla Robotaxi is now past 10 million autonomous miles.\n\n@elonmusk at We, Robot in 2024: \"Supervised full self-driving is actually working quite well. ... So we'll move from supervised full self-driving to unsupervised full self-driving, where ... you could fall asleep and wake https://t.co/rcIfjE80iq",
+      "link": "https://x.com/teslaownersSV/status/2128704194139807793",
+      "date": "Fri Dec 04 04:13:23 +0000 2026",
+      "tweet_id": "2128704194139807793",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128704172027461632/pu/vid/avc1/1280x720/c72G3FWgBhUp-PjI.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128704172027461632/pu/img/Vi08z_9ULYuGSTut.jpg",
+          "local": "2128704194139807793_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128704172027461632/pu/vid/avc1/1280x720/c72G3FWgBhUp-PjI.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128704172027461632/pu/img/Vi08z_9ULYuGSTut.jpg",
+          "local": "2128704194139807793_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla Robotaxi 的自动行驶里程现已超过 1000 万英里。\n\n@elonmusk at We, Robot in 2024：“有监督的全自动驾驶实际上运行得很好……所以我们将从有监督的全自动驾驶转向无监督的全自动驾驶，在那里……你可以睡着然后醒来 https://t.co/rcIfjE80iq"
+    },
+    {
+      "text": "Model Y being used for uber https://t.co/fSzO26O2Q6",
+      "link": "https://x.com/teslaownersSV/status/2128698285213057284",
+      "date": "Fri Dec 04 03:49:55 +0000 2026",
+      "tweet_id": "2128698285213057284",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128698036360491008/vid/avc1/2160x3840/Yu_wgpvKoJ27c35z.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128698036360491008/img/O15yEU3vxuhXZZIF.jpg",
+          "local": "2128698285213057284_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128698036360491008/vid/avc1/2160x3840/Yu_wgpvKoJ27c35z.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128698036360491008/img/O15yEU3vxuhXZZIF.jpg",
+          "local": "2128698285213057284_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Y 型用于 uber https://t.co/fSzO26O2Q6"
+    },
+    {
+      "text": "“Within 24 hours, they were generating tokens.”\n\nMichael Dell on @elonmusk https://t.co/e8eWt5Pqjt",
+      "link": "https://x.com/teslaownersSV/status/2128694800807260182",
+      "date": "Fri Dec 04 03:36:04 +0000 2026",
+      "tweet_id": "2128694800807260182",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128694781660319744/pu/vid/avc1/1280x720/un838UP_Ql3WlFGe.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128694781660319744/pu/img/X6Nt9PdxVTDrZ-zx.jpg",
+          "local": "2128694800807260182_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128694781660319744/pu/vid/avc1/1280x720/un838UP_Ql3WlFGe.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128694781660319744/pu/img/X6Nt9PdxVTDrZ-zx.jpg",
+          "local": "2128694800807260182_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“24 小时内，他们就生成了代币。”\n\n迈克尔·戴尔@elonmusk https://t.co/e8eWt5Pqjt"
+    },
+    {
+      "text": "You know where to find me in Tokyo https://t.co/LrVyIPbZV1",
+      "link": "https://x.com/teslaownersSV/status/2128687375979340115",
+      "date": "Fri Dec 04 03:06:34 +0000 2026",
+      "tweet_id": "2128687375979340115",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqd4XYaAAABHuP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqd4XYaAAABHuP.jpg?format=jpg&name=large",
+          "local": "2128687375979340115_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqd4XYaAAABHuP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqd4XYaAAABHuP.jpg?format=jpg&name=large",
+          "local": "2128687375979340115_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "你知道在东京哪里可以找到我 https://t.co/LrVyIPbZV1"
+    },
+    {
+      "text": "RT @Tesla: Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance &amp; we’re doi…",
+      "link": "https://x.com/teslaownersSV/status/2128685864729346321",
+      "date": "Fri Dec 04 03:00:33 +0000 2026",
+      "tweet_id": "2128685864729346321",
+      "ctx_done": 1,
+      "text_zh": "RT @Tesla：感谢我们的股东与我们一起参与这一使命——我们正在建设一个令人惊叹的丰富世界，我们正在……"
+    },
+    {
+      "text": "Some of the coolest views of Japan https://t.co/Wl1cL10cra",
+      "link": "https://x.com/teslaownersSV/status/2128675121376166107",
+      "date": "Fri Dec 04 02:17:52 +0000 2026",
+      "tweet_id": "2128675121376166107",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqSuqoWgAEX4uv.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqSuqoWgAEX4uv.jpg?format=jpg&name=large",
+          "local": "2128675121376166107_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYqSuqoWgAEX4uv.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYqSuqoWgAEX4uv.jpg?format=jpg&name=large",
+          "local": "2128675121376166107_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "日本一些最酷的景色 https://t.co/Wl1cL10cra"
+    },
+    {
+      "text": "RT @Newsforce: 🇪🇺 @Tesla's Full Self-Driving (FSD) is already live in 25% of EU countries, with @ElonMusk aiming for broader clearance soon…",
+      "link": "https://x.com/teslaownersSV/status/2128647799176913120",
+      "date": "Fri Dec 04 00:29:18 +0000 2026",
+      "tweet_id": "2128647799176913120",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇪🇺 @Tesla 的全自动驾驶 (FSD) 已经在 25% 的欧盟国家上线，@ElonMusk 的目标是尽快获得更广泛的许可……"
+    },
+    {
+      "text": "RT @Newsforce: 🇪🇺 European drivers who’ve only ever watched FSD on YouTube and X are about to get the real thing for the first time.\n\n“Now…",
+      "link": "https://x.com/teslaownersSV/status/2128647790008099070",
+      "date": "Fri Dec 04 00:29:16 +0000 2026",
+      "tweet_id": "2128647790008099070",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇪🇺 只在 YouTube 和 X 上看过 FSD 的欧洲车手即将第一次看到真实的东西。\n\n“现在…"
+    },
+    {
+      "text": "RT @Newsforce: 🇺🇸 @Neuralink is being praised for helping people with paralysis and conditions like ALS regain independence through its bra…",
+      "link": "https://x.com/teslaownersSV/status/2128647776967999861",
+      "date": "Fri Dec 04 00:29:13 +0000 2026",
+      "tweet_id": "2128647776967999861",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "🇪🇺 European drivers who’ve only ever watched FSD on YouTube and X are about to get the real thing for the first time.\n\n“Now they're about to have it in their own hands and this is about to be the best version...the best it's been and they get it at at its peak.”\n\n@SjvTesla @teslaownersSV",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128640383512948736/img/WFwmQ56WIFgv0gLZ.jpg",
+            "local": "2128647776967999861q_0.jpg"
+          }
+        ],
+        "text_zh": "🇪🇺 只在 YouTube 和 X 上看过 FSD 的欧洲车手即将第一次看到真实的东西。\n\n“现在他们即将把它掌握在自己手中，这将是最好的版本……最好的版本，他们在巅峰时期得到了它。”\n\n@SjvTesla @teslaownersSV"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇺🇸@Neuralink 因通过其胸罩帮助瘫痪和 ALS 等疾病患者重新获得独立而受到赞扬......"
+    },
+    {
+      "text": "RT @Newsforce: 🇺🇸 @Tesla's Optimus humanoid robot production plans could dwarf those of its competitors, with @ElonMusk aiming to eventuall…",
+      "link": "https://x.com/teslaownersSV/status/2128647767832903897",
+      "date": "Fri Dec 04 00:29:10 +0000 2026",
+      "tweet_id": "2128647767832903897",
+      "quoted": {
+        "user": "Newsforce",
+        "text": "🇺🇸 @Neuralink is being praised for helping people with paralysis and conditions like ALS regain independence through its brain-computer implant technology.\n\n“Neuralink is one of those miracle companies that @ElonMusk's created. It just gives people back a life, especially ALS patients that they would have never had.”\n\n@teslaownersSV @SjvTesla",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128642275739652096/img/PvuF3-14T3vTPvkz.jpg",
+            "local": "2128647767832903897q_0.jpg"
+          }
+        ],
+        "text_zh": "🇺🇸 @Neuralink 因通过脑机植入技术帮助瘫痪和 ALS 等疾病患者重新获得独立而受到赞扬。\n\n“Neuralink 是 @ElonMusk 创建的奇迹公司之一。它让人们重获新生，尤其是 ALS 患者，这是他们从未拥有过的。”\n\n@teslaownersSV @SjvTesla"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇺🇸@Tesla 的 Optimus 人形机器人生产计划可能会让其竞争对手相形见绌，@ElonMusk 的目标是最终……"
+    },
+    {
+      "text": "🇺🇸 @Tesla's Optimus humanoid robot production plans could dwarf those of its competitors, with @ElonMusk aiming to eventually manufacture 1 million robots.\n\n“What he is worried about is running out of parts and people to make those parts, because already what he's projecting is https://t.co/SCYD7qXUEN",
+      "link": "https://x.com/Newsforce/status/2128644197464883693",
+      "date": "Fri Dec 04 00:14:59 +0000 2026",
+      "tweet_id": "2128644197464883693",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128643047218962433/vid/avc1/1920x1080/41G5iJ0LYHs6cES1.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128643047218962433/img/2cg63rKjJmEaq5u6.jpg",
+          "local": "2128644197464883693_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128643047218962433/vid/avc1/1920x1080/41G5iJ0LYHs6cES1.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128643047218962433/img/2cg63rKjJmEaq5u6.jpg",
+          "local": "2128644197464883693_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "🇺🇸 @Neuralink is being praised for helping people with paralysis and conditions like ALS regain independence through its brain-computer implant technology.\n\n“Neuralink is one of those miracle companies that @ElonMusk's created. It just gives people back a life, especially ALS patients that they would have never had.”\n\n@teslaownersSV @SjvTesla",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128642275739652096/img/PvuF3-14T3vTPvkz.jpg",
+            "local": "2128644197464883693q_0.jpg"
+          }
+        ],
+        "text_zh": "🇺🇸 @Neuralink 因通过脑机植入技术帮助瘫痪和 ALS 等疾病患者重新获得独立而受到赞扬。\n\n“Neuralink 是 @ElonMusk 创建的奇迹公司之一。它让人们重获新生，尤其是 ALS 患者，这是他们从未拥有过的。”\n\n@teslaownersSV @SjvTesla"
+      },
+      "ctx_done": 1,
+      "text_zh": "🇺🇸 @Tesla 的 Optimus 人形机器人生产计划可能会让竞争对手相形见绌，@ElonMusk 的目标是最终制造 100 万台机器人。\n\n“他担心的是零件和制造这些零件的人员耗尽，因为他已经计划了 https://t.co/SCYD7qXUEN"
+    },
+    {
+      "text": "🇺🇸 @Neuralink is being praised for helping people with paralysis and conditions like ALS regain independence through its brain-computer implant technology.\n\n“Neuralink is one of those miracle companies that @ElonMusk's created. It just gives people back a life, especially ALS https://t.co/37LMBBcY0t",
+      "link": "https://x.com/Newsforce/status/2128642717760540683",
+      "date": "Fri Dec 04 00:09:06 +0000 2026",
+      "tweet_id": "2128642717760540683",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128642275739652096/vid/avc1/1920x1080/csmsZUHUE2yriDDt.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128642275739652096/img/PvuF3-14T3vTPvkz.jpg",
+          "local": "2128642717760540683_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128642275739652096/vid/avc1/1920x1080/csmsZUHUE2yriDDt.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128642275739652096/img/PvuF3-14T3vTPvkz.jpg",
+          "local": "2128642717760540683_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Newsforce",
+        "text": "🇪🇺 European drivers who’ve only ever watched FSD on YouTube and X are about to get the real thing for the first time.\n\n“Now they're about to have it in their own hands and this is about to be the best version...the best it's been and they get it at at its peak.”\n\n@SjvTesla @teslaownersSV",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128640383512948736/img/WFwmQ56WIFgv0gLZ.jpg",
+            "local": "2128642717760540683q_0.jpg"
+          }
+        ],
+        "text_zh": "🇪🇺 只在 YouTube 和 X 上看过 FSD 的欧洲车手即将第一次看到真实的东西。\n\n“现在他们即将把它掌握在自己手中，这将是最好的版本……最好的版本，他们在巅峰时期得到了它。”\n\n@SjvTesla @teslaownersSV"
+      },
+      "ctx_done": 1,
+      "text_zh": "🇺🇸 @Neuralink 因通过脑机植入技术帮助瘫痪和 ALS 等疾病患者重新获得独立而受到赞扬。\n\n“Neuralink 是 @ElonMusk 创建的奇迹公司之一。它让人们重获新生，尤其是 ALS https://t.co/37LMBBcY0t"
+    },
+    {
+      "text": "🇪🇺 European drivers who’ve only ever watched FSD on YouTube and X are about to get the real thing for the first time.\n\n“Now they're about to have it in their own hands and this is about to be the best version...the best it's been and they get it at at its peak.”\n\n@SjvTesla https://t.co/twPC7kypwR",
+      "link": "https://x.com/Newsforce/status/2128641071546614170",
+      "date": "Fri Dec 04 00:02:34 +0000 2026",
+      "tweet_id": "2128641071546614170",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128640383512948736/vid/avc1/1920x1080/5ZBlgkdPlqtRLsdU.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128640383512948736/img/WFwmQ56WIFgv0gLZ.jpg",
+          "local": "2128641071546614170_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128640383512948736/vid/avc1/1920x1080/5ZBlgkdPlqtRLsdU.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128640383512948736/img/WFwmQ56WIFgv0gLZ.jpg",
+          "local": "2128641071546614170_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🇪🇺 只在 YouTube 和 X 上看过 FSD 的欧洲车手即将第一次看到真实的东西。\n\n“现在他们即将把它掌握在自己手中，这将是最好的版本……最好的版本，他们在巅峰时期得到了它。”\n\n@SjvTesla https://t.co/twPC7kypwR"
+    },
+    {
+      "text": "🇪🇺 @Tesla's Full Self-Driving (FSD) is already live in 25% of EU countries, with @ElonMusk aiming for broader clearance soon.\n\n“Elon said that he hopes to get EU-wide approval and approval in China this month. Fingers crossed.”\n\n@SjvTesla @teslaownersSV https://t.co/CSIgfIr4XC",
+      "link": "https://x.com/Newsforce/status/2128640251706875911",
+      "date": "Thu Dec 03 23:59:18 +0000 2026",
+      "tweet_id": "2128640251706875911",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128639815998480384/vid/avc1/1920x1080/UmLUl7ejb0wuCNXr.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128639815998480384/img/W4iBYP8fp_mMY785.jpg",
+          "local": "2128640251706875911_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128639815998480384/vid/avc1/1920x1080/UmLUl7ejb0wuCNXr.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128639815998480384/img/W4iBYP8fp_mMY785.jpg",
+          "local": "2128640251706875911_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🇪🇺 @Tesla 的全自动驾驶 (FSD) 已在 25% 的欧盟国家上线，@ElonMusk 的目标是尽快获得更广泛的许可。\n\n“埃隆表示，他希望本月获得欧盟范围内的批准以及中国的批准。祈祷吧。”\n\n@SjvTesla @teslaownersSV https://t.co/CSIgfIr4XC"
+    },
+    {
+      "text": "RT @Newsforce: 🇺🇸 One of the biggest challenges ahead could be teaching kids to stay curious as bots and AI take over more of daily life.…",
+      "link": "https://x.com/teslaownersSV/status/2128639846952698363",
+      "date": "Thu Dec 03 23:57:42 +0000 2026",
+      "tweet_id": "2128639846952698363",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇺🇸 未来最大的挑战之一可能是教孩子们保持好奇心，因为机器人和人工智能接管了更多的日常生活。"
+    },
+    {
+      "text": "RT @Newsforce: 🇺🇸 @Tesla_Optimus robots will replace human labor and unlock exponential growth once the bots start building each other.\n\n“@…",
+      "link": "https://x.com/teslaownersSV/status/2128639818754388043",
+      "date": "Thu Dec 03 23:57:35 +0000 2026",
+      "tweet_id": "2128639818754388043",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇺🇸@Tesla_Optimus 机器人将取代人类劳动力，并在机器人开始相互构建后实现指数级增长。\n\n“@……"
+    },
+    {
+      "text": "RT @Newsforce: 🇺🇸 @Tesla_Optimus has massive production targets, with Texas already lined up for 10 million units.\n\n“[@elonmusk] also menti…",
+      "link": "https://x.com/teslaownersSV/status/2128639809925362128",
+      "date": "Thu Dec 03 23:57:33 +0000 2026",
+      "tweet_id": "2128639809925362128",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：🇺🇸@Tesla_Optimus 制定了大规模的生产目标，德克萨斯州已经准备生产 1000 万辆。\n\n“[@elonmusk] 还提到……"
+    },
+    {
+      "text": "🇺🇸 One of the biggest challenges ahead could be teaching kids to stay curious as bots and AI take over more of daily life.\n\n“A lot of people may be struggling with what’s the purpose in life if essentially everything could be handed off to a bot or AI.”\n\n@teslaownersSV @SjvTesla https://t.co/0d5QUtoiTy",
+      "link": "https://x.com/Newsforce/status/2128639696297144791",
+      "date": "Thu Dec 03 23:57:06 +0000 2026",
+      "tweet_id": "2128639696297144791",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128639064903421952/vid/avc1/1920x1080/PioO4hIuDMjzXBP7.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128639064903421952/img/R68ZAWr00Nk-h7JF.jpg",
+          "local": "2128639696297144791_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128639064903421952/vid/avc1/1920x1080/PioO4hIuDMjzXBP7.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128639064903421952/img/R68ZAWr00Nk-h7JF.jpg",
+          "local": "2128639696297144791_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🇺🇸 未来最大的挑战之一可能是教孩子们保持好奇心，因为机器人和人工智能越来越多地接管日常生活。\n\n“如果基本上所有事情都可以交给机器人或人工智能，很多人可能会为生活的目的是什么而苦苦挣扎。”\n\n@teslaownersSV @SjvTesla https://t.co/0d5QUtoiTy"
+    },
+    {
+      "text": "🇺🇸 @Tesla_Optimus robots will replace human labor and unlock exponential growth once the bots start building each other.\n\n“@elonnmusk's talking about the robots making the robots, and that's a freaking cheat code right there.”\n\n@SjvTesla @teslaownersSV https://t.co/N42df3ipIw",
+      "link": "https://x.com/Newsforce/status/2128637796940145017",
+      "date": "Thu Dec 03 23:49:33 +0000 2026",
+      "tweet_id": "2128637796940145017",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128637476130426880/vid/avc1/1920x1080/uGbzOwNraPGsdI8e.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128637476130426880/img/bb5uPJ9wSkQSDNr4.jpg",
+          "local": "2128637796940145017_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128637476130426880/vid/avc1/1920x1080/uGbzOwNraPGsdI8e.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128637476130426880/img/bb5uPJ9wSkQSDNr4.jpg",
+          "local": "2128637796940145017_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🇺🇸 @Tesla_Optimus 机器人将取代人类劳动力，并在机器人开始相互构建后实现指数级增长。\n\n“@elonnmusk 正在谈论机器人制造机器人，这就是一个可怕的作弊代码。”\n\n@SjvTesla @teslaownersSV https://t.co/N42df3ipIw"
+    },
+    {
+      "text": "🇺🇸 @Tesla_Optimus has massive production targets, with Texas already lined up for 10 million units.\n\n“[@elonmusk] also mentioned in about a year, we could be seeing Optimuses in a home.”\n\n@teslaownersSV @SjvTesla https://t.co/jtAcixaliD",
+      "link": "https://x.com/Newsforce/status/2128637372568940733",
+      "date": "Thu Dec 03 23:47:52 +0000 2026",
+      "tweet_id": "2128637372568940733",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128636492922716160/vid/avc1/1920x1080/q1tiwVpfDJDN7JIu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128636492922716160/img/Xr8MN2tHw5XIszY5.jpg",
+          "local": "2128637372568940733_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128636492922716160/vid/avc1/1920x1080/q1tiwVpfDJDN7JIu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128636492922716160/img/Xr8MN2tHw5XIszY5.jpg",
+          "local": "2128637372568940733_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🇺🇸@Tesla_Optimus 制定了大规模的生产目标，德克萨斯州已经排好了 1000 万台的产量。\n\n“[@elonmusk] 还提到，大约一年后，我们可能会在家中看到擎天柱。”\n\n@teslaownersSV @SjvTesla https://t.co/jtAcixaliD"
+    },
+    {
+      "text": "Elon Musk on how superintelligence could cure essentially every human disease:\n\n\"Superintelligence will, I think, in any benign scenario, which is, I think, the most likely scenario, will solve essentially every human disease.\"\n\n\"There won't be a disease that can't be cured in https://t.co/7YF2bpfBYO",
+      "link": "https://x.com/teslaownersSV/status/2128623594007671263",
+      "date": "Thu Dec 03 22:53:07 +0000 2026",
+      "tweet_id": "2128623594007671263",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128623576261484544/pu/vid/avc1/1280x720/ujkCc4wIwUlFl8xl.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128623576261484544/pu/img/R5Ahhvv89KdFNkDc.jpg",
+          "local": "2128623594007671263_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2128623576261484544/pu/vid/avc1/1280x720/ujkCc4wIwUlFl8xl.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128623576261484544/pu/img/R5Ahhvv89KdFNkDc.jpg",
+          "local": "2128623594007671263_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈超级智能如何治愈几乎所有人类疾病：\n\n“我认为，在任何良性的情况下，我认为这是最有可能的情况，超级智能将基本上解决所有人类疾病。”\n\n“在 https://t.co/7YF2bpfBYO 不会有治不好的病"
+    },
+    {
+      "text": "Thank you to our shareholders for being a part of this mission with us – we’re building a world of amazing abundance &amp; we’re doing it sustainably, responsibly &amp; safely",
+      "link": "https://x.com/Tesla/status/2128606169279397978",
+      "date": "Thu Dec 03 21:43:53 +0000 2026",
+      "tweet_id": "2128606169279397978",
+      "ctx_done": 1,
+      "text_zh": "感谢我们的股东与我们一起参与这一使命——我们正在建设一个极其丰富的世界，并且我们正在以可持续、负责任和安全的方式实现这一目标"
+    },
     {
       "text": "REPORT: Tesla and SpaceX are \"focused on getting a deal done prior to Christmas and moving quickly,\" according to CNBC's David Faber\n\nNo deal has been announced yet. Tesla's annual shareholder meeting is today at 1 PM PT at Giga Texas.\n\n@Tesla @SpaceX @elonmusk\n\nSource: @CNBC https://t.co/93td6RFI1c",
       "link": "https://x.com/teslaownersSV/status/2128536151795413412",
@@ -3849,1000 +4426,6 @@
       "tweet_id": "2126913212289282498",
       "ctx_done": 1,
       "text_zh": "RT @isaonakamoto：X 接管日本 2026✨\n我很兴奋，一大早就醒了，所以已经接近会场了😆\n在横滨皇后广场的停车场，请小心，因为如果你完全打开特斯拉的后备箱，它会撞到灯⚠️（我撞到了哈哈）\n谢谢你今天的帮助..."
-    },
-    {
-      "text": "RT @TeslaClubAT: X Takeover lunch break. We saved you a Bento lunch box, @mayemusk https://t.co/WGEADWzONc",
-      "link": "https://x.com/teslaownersSV/status/2126913176230867296",
-      "date": "Sun Nov 29 05:36:32 +0000 2026",
-      "tweet_id": "2126913176230867296",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=large",
-          "local": "2126913176230867296_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=large",
-          "local": "2126913176230867296_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：X 接管午休时间。我们为您节省了便当午餐盒，@mayemusk https://t.co/WGEADWzONc"
-    },
-    {
-      "text": "RT @TeslaClubAT: X Takeover Japan in Yokohama 🇯🇵\nGreat venue, super nice and fun people from @TeslaOwners_JP 🥰 https://t.co/afMx9CrYkR",
-      "link": "https://x.com/teslaownersSV/status/2126913166017990870",
-      "date": "Sun Nov 29 05:36:29 +0000 2026",
-      "tweet_id": "2126913166017990870",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126836193640042496/vid/avc1/2160x3840/3YuqQKsPn_dCFuaR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126836193640042496/img/8nJgKk5BZWAex6jt.jpg",
-          "local": "2126913166017990870_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126836193640042496/vid/avc1/2160x3840/3YuqQKsPn_dCFuaR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126836193640042496/img/8nJgKk5BZWAex6jt.jpg",
-          "local": "2126913166017990870_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：X 在横滨接管日本🇯🇵\n很棒的场地，来自 @TeslaOwners_JP 的超级友善和有趣的人🥰 https://t.co/afMx9CrYkR"
-    },
-    {
-      "text": "X Takeover lunch break. We saved you a Bento lunch box, @mayemusk https://t.co/WGEADWzONc",
-      "link": "https://x.com/TeslaClubAT/status/2126905023368139195",
-      "date": "Sun Nov 29 05:04:08 +0000 2026",
-      "tweet_id": "2126905023368139195",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=large",
-          "local": "2126905023368139195_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?format=jpg&name=large",
-          "local": "2126905023368139195_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "X 接管午休时间。我们为您节省了便当午餐盒，@mayemusk https://t.co/WGEADWzONc"
-    },
-    {
-      "text": "神企画 https://t.co/bUDT1OWdwL",
-      "link": "https://x.com/kota7koji2/status/2126903009762508942",
-      "date": "Sun Nov 29 04:56:08 +0000 2026",
-      "tweet_id": "2126903009762508942",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=large",
-          "local": "2126903009762508942_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRHAybbAAAjZ4M.jpg?format=jpg&name=large",
-          "local": "2126903009762508942_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "神的计划 https://t.co/bUDT1OWdwL"
-    },
-    {
-      "text": "Elon Musk on never giving up:\n\nAfter three Falcon 1 failures in a row, 60 Minutes asked if he ever thought about packing it in.\n\n\"Never. I don't ever give up. I mean, I'd have to be dead or completely incapacitated.\"\n\nEight weeks later, Falcon 1 Flight 4 reached orbit on https://t.co/hsvERsC4et",
-      "link": "https://x.com/teslaownersSV/status/2126902937070801068",
-      "date": "Sun Nov 29 04:55:50 +0000 2026",
-      "tweet_id": "2126902937070801068",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126902903465996288/pu/vid/avc1/1280x720/lVCK3nt7DUt3FZRM.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126902903465996288/pu/img/xuzkH6KwlX1i1Fmv.jpg",
-          "local": "2126902937070801068_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126902903465996288/pu/vid/avc1/1280x720/lVCK3nt7DUt3FZRM.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126902903465996288/pu/img/xuzkH6KwlX1i1Fmv.jpg",
-          "local": "2126902937070801068_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克永不放弃：\n\n在猎鹰 1 号连续三次失败后，《60 分钟》节目询问他是否考虑过将其收起来。\n\n“永远不会。我永远不会放弃。我的意思是，我要么死了，要么完全丧失能力。”\n\n八周后，猎鹰 1 号航班 4 抵达轨道 https://t.co/hsvERsC4et"
-    },
-    {
-      "text": "Kids section at 𝕏 takeover Japan @theXtakeover https://t.co/yq81UOYsjx",
-      "link": "https://x.com/teslaownersSV/status/2126897748398293206",
-      "date": "Sun Nov 29 04:35:13 +0000 2026",
-      "tweet_id": "2126897748398293206",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRCOYVbMAA_vWo.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRCOYVbMAA_vWo.jpg?format=jpg&name=large",
-          "local": "2126897748398293206_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRCOYVbMAA_vWo.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRCOYVbMAA_vWo.jpg?format=jpg&name=large",
-          "local": "2126897748398293206_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "𝕏 takeover Japan 的儿童部分 @theXtakeover https://t.co/yq81UOYsjx"
-    },
-    {
-      "text": "Hosting a panel with @kgee @sa_futurist @WR4NYGov @1florianschmid @JonBbC_TechGeek @theXtakeover https://t.co/uvZJEaznmi",
-      "link": "https://x.com/teslaownersSV/status/2126897674993701145",
-      "date": "Sun Nov 29 04:34:56 +0000 2026",
-      "tweet_id": "2126897674993701145",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRCKLIaYAE7BwW.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRCKLIaYAE7BwW.jpg?format=jpg&name=large",
-          "local": "2126897674993701145_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYRCKLIaYAE7BwW.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYRCKLIaYAE7BwW.jpg?format=jpg&name=large",
-          "local": "2126897674993701145_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "与 @kgee @sa_futurist @WR4NYGov @1florianschmid @JonBbC_TechGeek @theXtakeover 主持小组讨论 https://t.co/uvZJEaznmi"
-    },
-    {
-      "text": "The Russians reached orbit first, but only Americans have walked on the Moon",
-      "link": "https://x.com/elonmusk/status/2126893489006797243",
-      "date": "Sun Nov 29 04:18:18 +0000 2026",
-      "tweet_id": "2126893489006797243",
-      "quoted": {
-        "user": "BenZeisloft",
-        "text": "“Americans are the indigenous people of space”",
-        "media": [
-          {
-            "type": "animated_gif",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/tweet_video_thumb/HYPDufpXQAAhRmo.jpg",
-            "local": "2126893489006797243q_0.jpg"
-          }
-        ],
-        "text_zh": "“美国人是太空的原住民”"
-      },
-      "ctx_done": 1,
-      "text_zh": "俄罗斯人首先进入轨道，但只有美国人登上过月球"
-    },
-    {
-      "text": "RT @sa_futurist: https://t.co/0Ga90JwbhI",
-      "link": "https://x.com/teslaownersSV/status/2126892622300192896",
-      "date": "Sun Nov 29 04:14:51 +0000 2026",
-      "tweet_id": "2126892622300192896",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=large",
-          "local": "2126892622300192896_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=large",
-          "local": "2126892622300192896_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @sa_futurist：https://t.co/0Ga90JwbhI"
-    },
-    {
-      "text": "RT @isaonakamoto: X Takeover Japan 2026\n楽しい！！\nカレンダー、Tシャツ買ったり、ステンレスボトルあったり🎯\nプレミアムチケットのノベルティも豪華！\nそして見たことあるカッコいい車だと思ったら、Dさんの車(グレーのプロテクションフィルム)…",
-      "link": "https://x.com/teslaownersSV/status/2126892540012236991",
-      "date": "Sun Nov 29 04:14:31 +0000 2026",
-      "tweet_id": "2126892540012236991",
-      "ctx_done": 1,
-      "text_zh": "RT @isaonakamoto：X 接管日本 2026\n有趣！ ！\n我买了日历、T恤和不锈钢瓶🎯\n高级门票的新颖性也很豪华！\n当我觉得这是一辆我以前见过的很酷的车时，D先生的车（带有灰色保护膜）......"
-    },
-    {
-      "text": "RT @hiroshiy: 米国在住のSat氏が日本語でサイバーキャブの現状をトーク。まずは乗る人だけでなく、法律を作る人々、保険会社など、まずハンドルもブレーキもない車に乗って、慣れていくことが重要とのこと。FSDで慣れた方なら、最初は怖くても、数回乗れば本を読んだりできるよ…",
-      "link": "https://x.com/teslaownersSV/status/2126892495653179745",
-      "date": "Sun Nov 29 04:14:21 +0000 2026",
-      "tweet_id": "2126892495653179745",
-      "ctx_done": 1,
-      "text_zh": "RT @hiroshiy：居住在美国的Sat先生用日语谈论Cyber​​ Cab的现状。首先，不仅对开车的人来说，而且对法律制定者和保险公司来说，习惯乘坐没有方向盘或刹车的汽车也很重要。如果你骑惯了FSD，一开始可能会很害怕，但是骑几次之后你就能看懂书了……"
-    },
-    {
-      "text": "早くFSD v15 Tesla Reality Viewを体験したい✨ https://t.co/nxuj2oV30A",
-      "link": "https://x.com/isaonakamoto/status/2126892394448826684",
-      "date": "Sun Nov 29 04:13:57 +0000 2026",
-      "tweet_id": "2126892394448826684",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=large",
-          "local": "2126892394448826684_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ9WtbagAAAOVh.jpg?format=jpg&name=large",
-          "local": "2126892394448826684_1.jpg"
-        }
-      ],
-      "text_zh": "我想尽快体验FSD v15 Tesla Reality View✨ https://t.co/nxuj2oV30A",
-      "ctx_done": 1
-    },
-    {
-      "text": "RT @darenyoong: A left-hand-drive Cybertruck, a Tesla Model Y police cruiser and an OG yellow Roadster, all under one roof in Yokohama 🇯🇵…",
-      "link": "https://x.com/teslaownersSV/status/2126891874598388133",
-      "date": "Sun Nov 29 04:11:53 +0000 2026",
-      "tweet_id": "2126891874598388133",
-      "ctx_done": 1,
-      "text_zh": "RT @darenyoong：一辆左舵赛博卡车、一辆特斯拉 Model Y 警用巡洋舰和一辆 OG 黄色 Roadster，全部在横滨的一个屋檐下🇯🇵…"
-    },
-    {
-      "text": "X Takeover Japan(Tesla)では、JEVRA EV-GP について、トークセッションが始まりました！ https://t.co/osmuzFRBkw",
-      "link": "https://x.com/ev_miharuno/status/2126890596464029699",
-      "date": "Sun Nov 29 04:06:48 +0000 2026",
-      "tweet_id": "2126890596464029699",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=large",
-          "local": "2126890596464029699_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7s8dbgAAtUWD.jpg?format=jpg&name=large",
-          "local": "2126890596464029699_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在 X Takeover Japan（特斯拉），有关 JEVRA EV-GP 的演讲会已经开始！ https://t.co/osmuzFRBkw"
-    },
-    {
-      "text": "RT @darenyoong: A joy meeting the global Tesla owners community at X Takeover Japan! 🇯🇵 @teslaownersSV @TeslaOwners_JP @TeslaClubAT https:/…",
-      "link": "https://x.com/teslaownersSV/status/2126890417874735432",
-      "date": "Sun Nov 29 04:06:05 +0000 2026",
-      "tweet_id": "2126890417874735432",
-      "ctx_done": 1,
-      "text_zh": "RT @darenyoong：很高兴在 X Takeover Japan 上与全球特斯拉车主社区见面！ 🇯🇵 @teslaownersSV @TeslaOwners_JP @TeslaClubAT https://…"
-    },
-    {
-      "text": "A joy meeting the global Tesla owners community at X Takeover Japan! 🇯🇵 @teslaownersSV @TeslaOwners_JP @TeslaClubAT https://t.co/2BFkuKvt5u",
-      "link": "https://x.com/darenyoong/status/2126890326363406797",
-      "date": "Sun Nov 29 04:05:44 +0000 2026",
-      "tweet_id": "2126890326363406797",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRMbIAAr4vM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRMbIAAr4vM.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRNbYAA0u4x.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRNbYAA0u4x.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRFaAAA_jwh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRFaAAA_jwh.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRLa8AALH3i.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRLa8AALH3i.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRKakAEHLfY.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRKakAEHLfY.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRPaoAA_OfA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRPaoAA_OfA.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRQboAA8MSX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRQboAA8MSX.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRPbMAAEEqk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRPbMAAEEqk.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_7.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRMaQAAN1Ui.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRMaQAAN1Ui.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_8.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRMbIAAr4vM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRMbIAAr4vM.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_9.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRNbYAA0u4x.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRNbYAA0u4x.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_10.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRFaAAA_jwh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRFaAAA_jwh.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_11.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRLa8AALH3i.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRLa8AALH3i.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_12.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRKakAEHLfY.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRKakAEHLfY.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_13.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRPaoAA_OfA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRPaoAA_OfA.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_14.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRQboAA8MSX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRQboAA8MSX.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_15.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRPbMAAEEqk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRPbMAAEEqk.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_16.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ7eRMaQAAN1Ui.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ7eRMaQAAN1Ui.jpg?format=jpg&name=large",
-          "local": "2126890326363406797_17.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在 X Takeover Japan 上与全球 Tesla 车主社区见面真是令人高兴！ 🇯🇵 @teslaownersSV @TeslaOwners_JP @TeslaClubAT https://t.co/2BFkuKvt5u"
-    },
-    {
-      "text": "Andrew Huberman on @elonmusk: \"Elon is certainly among the best, if not the best, in terms of going really big.\"\n\nNeuralink just got FDA approval for LINK, the first US pivotal trial of an implantable brain-computer interface. https://t.co/uPwjNdjzlN",
-      "link": "https://x.com/teslaownersSV/status/2126889315078656300",
-      "date": "Sun Nov 29 04:01:43 +0000 2026",
-      "tweet_id": "2126889315078656300",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126889284909117440/pu/vid/avc1/1280x720/cPeAiVfPrlC6XudY.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126889284909117440/pu/img/xdpwqDXD6CxxFvbz.jpg",
-          "local": "2126889315078656300_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126889284909117440/pu/vid/avc1/1280x720/cPeAiVfPrlC6XudY.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126889284909117440/pu/img/xdpwqDXD6CxxFvbz.jpg",
-          "local": "2126889315078656300_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "安德鲁·胡伯曼 (Andrew Huberman) 在@elonmusk 上表示：“就走向真正的伟大而言，埃隆即使不是最好的，也肯定是最好的之一。”\n\nNeuralink 的 LINK 刚刚获得 FDA 批准，这是美国首个植入式脑机接口的关键试验。 https://t.co/uPwjNdjzlN"
-    },
-    {
-      "text": "米国在住のSat氏が日本語でサイバーキャブの現状をトーク。まずは乗る人だけでなく、法律を作る人々、保険会社など、まずハンドルもブレーキもない車に乗って、慣れていくことが重要とのこと。FSDで慣れた方なら、最初は怖くても、数回乗れば本を読んだりできるようになるそう。#xtakeoverjapan https://t.co/aP4Us6jYPV",
-      "link": "https://x.com/hiroshiy/status/2126888650814472412",
-      "date": "Sun Nov 29 03:59:04 +0000 2026",
-      "tweet_id": "2126888650814472412",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126888599526502400/vid/avc1/1920x1080/Be8VtJ7W6qVwMgYf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126888599526502400/img/uXL9GCq07dwdq3Oq.jpg",
-          "local": "2126888650814472412_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126888599526502400/vid/avc1/1920x1080/Be8VtJ7W6qVwMgYf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126888599526502400/img/uXL9GCq07dwdq3Oq.jpg",
-          "local": "2126888650814472412_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "居住在美国的Sat先生用日语讲述了Cyber​​ Cab的现状。首先，不仅对开车的人来说，而且对法律制定者和保险公司来说，习惯乘坐没有方向盘或刹车的汽车也很重要。如果你习惯骑FSD，一开始可能会很害怕，但骑几次后你就能看书了。 #xtakeoverjapan https://t.co/aP4Us6jYPV"
-    },
-    {
-      "text": "A left-hand-drive Cybertruck, a Tesla Model Y police cruiser and an OG yellow Roadster, all under one roof in Yokohama 🇯🇵\n\nI walked the entire floor of X Takeover Japan 2026 hosted by @TeslaOwners_JP at Pacifico Yokohama:\n\n• Tesla Japan booth: 6-seat Model Y L, Powerwall 3 and https://t.co/dDvzLl69L2",
-      "link": "https://x.com/darenyoong/status/2126883355560169974",
-      "date": "Sun Nov 29 03:38:02 +0000 2026",
-      "tweet_id": "2126883355560169974",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126875770891157504/vid/avc1/1920x1080/mGnZzDmEXZ3yOShJ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126875770891157504/img/XHg0-AE7HyAhMrfM.jpg",
-          "local": "2126883355560169974_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126875770891157504/vid/avc1/1920x1080/mGnZzDmEXZ3yOShJ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126875770891157504/img/XHg0-AE7HyAhMrfM.jpg",
-          "local": "2126883355560169974_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "一辆左舵赛博卡车、一辆特斯拉 Model Y 警用巡洋舰和一辆 OG 黄色 Roadster，全部在横滨同一个屋檐下🇯🇵\n\n我在 @TeslaOwners_JP 在 Pacifico Yokohama 主办的 X Takeover Japan 2026 的整个楼层里走完了：\n\n• Tesla 日本展位：6 座 Model Y L、Powerwall 3 和 https://t.co/dDvzLl69L2"
-    },
-    {
-      "text": "ご質問です！EV充電インフラは整っていると思いますか？？\nイエスかノーか⚡どの辺で整っていないと思うか教えてください✨😊\n#テスラ #TOCJ #EV充電 https://t.co/EA3CWXmdma",
-      "link": "https://x.com/Denkiyohoushi/status/2126883290875629693",
-      "date": "Sun Nov 29 03:37:46 +0000 2026",
-      "tweet_id": "2126883290875629693",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882900352409600/vid/avc1/1088x1440/tTW5v_RPRbqo4Atf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882900352409600/img/ASCgHVsYCWuz45eN.jpg",
-          "local": "2126883290875629693_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882900352409600/vid/avc1/1088x1440/tTW5v_RPRbqo4Atf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882900352409600/img/ASCgHVsYCWuz45eN.jpg",
-          "local": "2126883290875629693_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我有一个问题！您认为电动汽车充电基础设施到位吗？ ？\n是或不是⚡请告诉我你认为哪一部分不合时宜✨😊\n#特斯拉 #TOCJ #EV 充电 https://t.co/EA3CWXmdma"
-    },
-    {
-      "text": "ゴールドスポンサーのテスラ専門店GarageXさんのブース（XL-03）をご紹介！\n\nVossenホイールの展示に、ラッピング施工車も並んでいます。\nそして今回、会場で唯一のサイバートラック展示もGarageXさんのブースです🔥\n\n実車を間近で見られるチャンス、ぜひ足を運んでください！\n#XTakeoverJapan #TOCJ https://t.co/f7soTjjnvJ",
-      "link": "https://x.com/TeslaOwners_JP/status/2126882368023863567",
-      "date": "Sun Nov 29 03:34:06 +0000 2026",
-      "tweet_id": "2126882368023863567",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882228223524864/vid/avc1/1080x1920/HUyGkR3ynkYGqazQ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882228223524864/img/4FnYmjfCY4tdCOTg.jpg",
-          "local": "2126882368023863567_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882228185804800/vid/avc1/1080x1920/2HUbiNbsCLNaKOYG.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882228185804800/img/5hpjywvS9lbXCsBd.jpg",
-          "local": "2126882368023863567_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ0HigbYAA6_Bj.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ0HigbYAA6_Bj.jpg?format=jpg&name=large",
-          "local": "2126882368023863567_2.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882228223524864/vid/avc1/1080x1920/HUyGkR3ynkYGqazQ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882228223524864/img/4FnYmjfCY4tdCOTg.jpg",
-          "local": "2126882368023863567_3.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126882228185804800/vid/avc1/1080x1920/2HUbiNbsCLNaKOYG.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126882228185804800/img/5hpjywvS9lbXCsBd.jpg",
-          "local": "2126882368023863567_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQ0HigbYAA6_Bj.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQ0HigbYAA6_Bj.jpg?format=jpg&name=large",
-          "local": "2126882368023863567_5.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "隆重介绍金牌赞助商特斯拉专卖店GarageX的展位(XL-03)！\n\n已经包装好的车辆也排列在沃森车轮展示处。\n而这次，会场唯一的Cybertruck展品就是GarageX的展位🔥\n\n不要错过近距离观看实车的机会！\n#XTakeoverJapan #TOCJ https://t.co/f7soTjjnvJ"
-    },
-    {
-      "text": "今日はテスラのイベント「X TAKEOVER JAPAN 2026」に参加するため横浜へ！\n\n個性豊かなテスラが勢ぞろい。 同じ趣味を持つ人たちが集まるイベントは、やっぱりワクワクしますね⚡️\n\n#Tesla #テスラ #XTakeoverJapan https://t.co/69gnWAZiIa",
-      "link": "https://x.com/shugo_s/status/2126879959377756563",
-      "date": "Sun Nov 29 03:24:32 +0000 2026",
-      "tweet_id": "2126879959377756563",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4DagAA32kk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4DagAA32kk.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4JbEAI-hVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4JbEAI-hVh.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4Ga4AAeRKA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4Ga4AAeRKA.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4OacAAeOTX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4OacAAeOTX.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4DagAA32kk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4DagAA32kk.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4JbEAI-hVh.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4JbEAI-hVh.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4Ga4AAeRKA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4Ga4AAeRKA.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQyC4OacAAeOTX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQyC4OacAAeOTX.jpg?format=jpg&name=large",
-          "local": "2126879959377756563_7.jpg"
-        }
-      ],
-      "text_zh": "今天去横滨参加特斯拉的活动“X TAKEOVER JAPAN 2026”！\n\n独特的特斯拉的完整阵容。有着相同爱好的人聚集在一起的活动总是令人兴奋⚡️\n\n#特斯拉 #特斯拉 #XTakeoverJapan https://t.co/69gnWAZiIa",
-      "ctx_done": 1
-    },
-    {
-      "text": "X Takeover Japan 2026\n楽しい！！\nカレンダー、Tシャツ買ったり、ステンレスボトルあったり🎯\nプレミアムチケットのノベルティも豪華！\nそして見たことあるカッコいい車だと思ったら、Dさんの車(グレーのプロテクションフィルム)👏 https://t.co/rDkiV4WlGo",
-      "link": "https://x.com/isaonakamoto/status/2126878847375438142",
-      "date": "Sun Nov 29 03:20:07 +0000 2026",
-      "tweet_id": "2126878847375438142",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMaIAATTEV.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMaIAATTEV.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMaUAEuXxe.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMaUAEuXxe.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMakAAmxr7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMakAAmxr7.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqObQAAsnps.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqObQAAsnps.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqNa4AAxMHH.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqNa4AAxMHH.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqLakAAMYX6.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqLakAAMYX6.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMbwAA26Ou.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMbwAA26Ou.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqObEAAuPuQ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqObEAAuPuQ.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_7.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqRa8AARmrr.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqRa8AARmrr.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_8.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqPbgAAf1zX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqPbgAAf1zX.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_9.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMaIAATTEV.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMaIAATTEV.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_10.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMaUAEuXxe.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMaUAEuXxe.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_11.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMakAAmxr7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMakAAmxr7.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_12.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqObQAAsnps.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqObQAAsnps.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_13.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqNa4AAxMHH.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqNa4AAxMHH.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_14.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqLakAAMYX6.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqLakAAMYX6.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_15.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqMbwAA26Ou.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqMbwAA26Ou.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_16.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqObEAAuPuQ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqObEAAuPuQ.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_17.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqRa8AARmrr.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqRa8AARmrr.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_18.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQxBqPbgAAf1zX.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQxBqPbgAAf1zX.jpg?format=jpg&name=large",
-          "local": "2126878847375438142_19.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "X 接管日本 2026\n有趣！ ！\n我买了日历、T恤和不锈钢瓶🎯\n高级门票的新颖性也很豪华！\n当我以为这是我见过的很酷的车时，D先生的车（灰色保护膜）👏 https://t.co/rDkiV4WlGo"
-    },
-    {
-      "text": "Elon Musk on making space travel like air travel:\n\n\"This is basically the holy grail of space.\"\n\n@elonmusk at the SpaceX Starship Update (2019). Video: @SpaceX https://t.co/mCVx8PKHzu",
-      "link": "https://x.com/teslaownersSV/status/2126877655999864895",
-      "date": "Sun Nov 29 03:15:23 +0000 2026",
-      "tweet_id": "2126877655999864895",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126877616850321409/pu/vid/avc1/1280x720/OiD0gMcxh5tDMqlT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126877616850321409/pu/img/-leBzLmiTXJLNE5c.jpg",
-          "local": "2126877655999864895_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2126877616850321409/pu/vid/avc1/1280x720/OiD0gMcxh5tDMqlT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2126877616850321409/pu/img/-leBzLmiTXJLNE5c.jpg",
-          "local": "2126877655999864895_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 谈如何让太空旅行像航空旅行一样：\n\n“这基本上是太空的圣杯。”\n\n@elonmusk 在 SpaceX 星际飞船更新 (2019) 上。视频：@SpaceX https://t.co/mCVx8PKHzu"
-    },
-    {
-      "text": "【会場からリアルタイム速報⚡️】\n\nX Takeover Japan 2026 開催中！\n\nGARAGEXはゴールドスポンサーとして出展しております！\n\nさらに、1時間に1回、サイバートラックのライトショーを開催しております⚡️\n\nご来場の皆様、ぜひGARAGEXブースへお立ち寄りください！\n\n#GARAGEX #Tesla #XTakeoverJapan2026 https://t.co/Th5gIZgW6e",
-      "link": "https://x.com/garagex_tesla/status/2126863112863359082",
-      "date": "Sun Nov 29 02:17:35 +0000 2026",
-      "tweet_id": "2126863112863359082",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQisg4bMAAMxii.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQisg4bMAAMxii.jpg?format=jpg&name=large",
-          "local": "2126863112863359082_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQishGboAAOOAZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQishGboAAOOAZ.jpg?format=jpg&name=large",
-          "local": "2126863112863359082_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQisg4bMAAMxii.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQisg4bMAAMxii.jpg?format=jpg&name=large",
-          "local": "2126863112863359082_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQishGboAAOOAZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQishGboAAOOAZ.jpg?format=jpg&name=large",
-          "local": "2126863112863359082_3.jpg"
-        }
-      ],
-      "text_zh": "【会场实时消息⚡️】\n\nX Takeover Japan 2026 正在进行中！\n\nGARAGEX 作为金牌赞助商参展！\n\n另外，我们每小时举办一次Cybertruck灯光秀⚡️\n\n欢迎所有参观者莅临 GARAGEX 展位！\n\n#GARAGEX #Tesla #XTakeoverJapan2026 https://t.co/Th5gIZgW6e",
-      "quoted": {
-        "user": "TeslaOwners_JP",
-        "text": "本日開催！\nX Takeover Japan 2026\n\n当日券もあります！\n会場で皆様をお待ちしてます⚡⚡⚡⚡⚡⚡",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiU1KbEAAdlAU.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiU1KbEAAdlAU.jpg?name=orig",
-            "local": "2126863112863359082q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiViTaoAAm-xj.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiViTaoAAm-xj.jpg?name=orig",
-            "local": "2126863112863359082q_1.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiWCOacAAM7tP.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiWCOacAAM7tP.jpg?name=orig",
-            "local": "2126863112863359082q_2.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYPiWiXbEAAVG9t.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYPiWiXbEAAVG9t.jpg?name=orig",
-            "local": "2126863112863359082q_3.jpg"
-          }
-        ],
-        "text_zh": "今天举行！\nX 接管日本 2026\n\n我们还有当日票！\n我们在会场等你⚡⚡⚡⚡⚡⚡"
-      },
-      "ctx_done": 1
-    },
-    {
-      "text": "https://t.co/0Ga90JwbhI",
-      "link": "https://x.com/sa_futurist/status/2126862392818909432",
-      "date": "Sun Nov 29 02:14:44 +0000 2026",
-      "tweet_id": "2126862392818909432",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEfbAAEc41n.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEfbAAEc41n.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEgaIAAKTl5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEgaIAAKTl5.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEsawAAKCgp.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEsawAAKCgp.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEobIAAMg02.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEobIAAMg02.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEhaQAA_E3X.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEfbAAEc41n.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEfbAAEc41n.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEgaIAAKTl5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEgaIAAKTl5.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_7.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEsawAAKCgp.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEsawAAKCgp.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_8.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQiEEobIAAMg02.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQiEEobIAAMg02.jpg?format=jpg&name=large",
-          "local": "2126862392818909432_9.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "https://t.co/0Ga90JwbhI"
-    },
-    {
-      "text": "凄い盛り上がり👏👏👏 https://t.co/4Xq5CxQetH",
-      "link": "https://x.com/Ayumitsu111/status/2126845660943225333",
-      "date": "Sun Nov 29 01:08:15 +0000 2026",
-      "tweet_id": "2126845660943225333",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2n-aEAAiLEy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2n-aEAAiLEy.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oEawAAIU_p.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oEawAAIU_p.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2n9agAACAWJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2n9agAACAWJ.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oAa0AAJ_Zc.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2n-aEAAiLEy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2n-aEAAiLEy.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_5.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2oEawAAIU_p.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2oEawAAIU_p.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_6.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYQS2n9agAACAWJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYQS2n9agAACAWJ.jpg?format=jpg&name=large",
-          "local": "2126845660943225333_7.jpg"
-        }
-      ],
-      "text_zh": "太兴奋了👏👏👏 https://t.co/4Xq5CxQetH",
-      "ctx_done": 1
-    },
-    {
-      "text": "Japan 🇯🇵 Takeover hits different. Lovely people, precise organization. Great sponsors. Great job @TeslaOwners_JP https://t.co/XbTY8PHHcE",
-      "link": "https://x.com/TeslaClubAT/status/2126842221953736891",
-      "date": "Sun Nov 29 00:54:35 +0000 2026",
-      "tweet_id": "2126842221953736891",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126842015237423104/vid/avc1/2160x3840/Rgmu2ZrfixTp4SS4.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126842015237423104/img/x9cFMQaXw52bmqp-.jpg",
-          "local": "2126842221953736891_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126842015237423104/vid/avc1/2160x3840/Rgmu2ZrfixTp4SS4.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126842015237423104/img/x9cFMQaXw52bmqp-.jpg",
-          "local": "2126842221953736891_1.jpg"
-        }
-      ],
-      "text_zh": "日本🇯🇵收购遭遇不同。可爱的人们，精确的组织。很棒的赞助商。干得好@TeslaOwners_JP https://t.co/XbTY8PHHcE",
-      "ctx_done": 1
-    },
-    {
-      "text": "X Takeover Japan in Yokohama 🇯🇵\nGreat venue, super nice and fun people from @TeslaOwners_JP 🥰 https://t.co/afMx9CrYkR",
-      "link": "https://x.com/TeslaClubAT/status/2126836410640666980",
-      "date": "Sun Nov 29 00:31:29 +0000 2026",
-      "tweet_id": "2126836410640666980",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126836193640042496/vid/avc1/2160x3840/3YuqQKsPn_dCFuaR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126836193640042496/img/8nJgKk5BZWAex6jt.jpg",
-          "local": "2126836410640666980_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126836193640042496/vid/avc1/2160x3840/3YuqQKsPn_dCFuaR.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126836193640042496/img/8nJgKk5BZWAex6jt.jpg",
-          "local": "2126836410640666980_1.jpg"
-        }
-      ],
-      "text_zh": "X 在横滨接管日本🇯🇵\n很棒的场地，来自 @TeslaOwners_JP 的超级友善和有趣的人🥰 https://t.co/afMx9CrYkR",
-      "ctx_done": 1
-    },
-    {
-      "text": "Top 5 reasons the Rokid Spatial AR glasses make a great holiday gift (or a gift to yourself) 🎁\n\n🔥 Holiday Sale: $359 (regularly $549)!\n\n📅 November 27 – December 1\n\nUse code TOSV10 for an extra $10 off!\n\nShop here 👇\n\nhttps://t.co/ndB23bLnXR https://t.co/hIcjyG7Zj1",
-      "link": "https://x.com/teslaownersSV/status/2126835195370143855",
-      "date": "Sun Nov 29 00:26:39 +0000 2026",
-      "tweet_id": "2126835195370143855",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126834909176115200/vid/avc1/1440x2560/wk4xmOHuog7c8Z-x.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126834909176115200/img/KaT5xCk90ovTc3Ed.jpg",
-          "local": "2126835195370143855_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126834909176115200/vid/avc1/1440x2560/wk4xmOHuog7c8Z-x.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126834909176115200/img/KaT5xCk90ovTc3Ed.jpg",
-          "local": "2126835195370143855_1.jpg"
-        }
-      ],
-      "text_zh": "Rokid Spatial AR 眼镜成为精美节日礼物（或送给自己的礼物）的 5 大理由🎁\n\n🔥 假日促销：$359（原价$549）！\n\n📅 11 月 27 日 – 12 月 1 日\n\n使用优惠码 TOSV10 可额外立减 10 美元！\n\n在这里购物👇\n\nhttps://t.co/ndB23bLnXR https://t.co/hIcjyG7Zj1",
-      "ctx_done": 1
     }
   ]
 }

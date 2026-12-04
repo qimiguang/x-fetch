@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-03T17:14:19Z",
-  "count": 81,
+  "updated_at": "2026-12-04T09:39:11Z",
+  "count": 82,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Century City Mall, and parked in the notoriously confusing underground parking garage flawlessly. https://t.co/c7l0jqLWt5",
+      "link": "https://x.com/wholemars/status/2128550418502578524",
+      "date": "Thu Dec 03 18:02:20 +0000 2026",
+      "tweet_id": "2128550418502578524",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128461961176457216/img/v8Nv9vnXQz4XtNFo.jpg",
+          "local": "2128550418502578524_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128461961176457216/img/v8Nv9vnXQz4XtNFo.jpg",
+          "local": "2128550418502578524_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.0.2 载着我从比佛利山庄到世纪城购物中心，完美地把车停在出了名的混乱的地下停车场。 https://t.co/c7l0jqLWt5"
+    },
     {
       "text": "Tesla Self-Driving 15.0.2 drives to downtown Los Angeles flawlessly and then parks on the street https://t.co/qWVBKDPK2s",
       "link": "https://x.com/wholemars/status/2128394939482690040",
