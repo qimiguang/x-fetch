@@ -1,8 +1,349 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-05T11:48:06Z",
+  "updated_at": "2026-12-05T20:12:39Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "JUST IN: @elonmusk toured SpaceX's Colossus 1 and 2 supercomputers last night, then the Duke power plant and Colossus 2 again this morning.\n\nHe thanked the SpaceX team and contractors for \"setting world speed records bringing an incredible amount of compute online,\" and thanked",
+      "link": "https://x.com/teslaownersSV/status/2129285778807087337",
+      "date": "Sat Dec 05 18:44:24 +0000 2026",
+      "tweet_id": "2129285778807087337",
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of",
+        "text_zh": "昨晚演练了 SpaceX Colossus 1 和 Colossus 2，今天早上又演练了我们的 Duke 动力装置和 Colossus 2。他们看起来棒极了！\n \n非常感谢 SpaceX 团队和承包商，他们所做的工作令人惊叹，创造了世界速度记录，带来了令人难以置信的数量"
+      },
+      "ctx_done": 1,
+      "text_zh": "刚刚：@elonmusk 昨晚参观了 SpaceX 的 Colossus 1 和 2 超级计算机，今天早上又参观了杜克发电厂和 Colossus 2。\n\n他感谢 SpaceX 团队和承包商“创造了世界速度记录，带来了令人难以置信的在线计算量”，并感谢"
+    },
+    {
+      "text": "Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of",
+      "link": "https://x.com/elonmusk/status/2129280423226380508",
+      "date": "Sat Dec 05 18:23:07 +0000 2026",
+      "tweet_id": "2129280423226380508",
+      "ctx_done": 1,
+      "text_zh": "昨晚演练了 SpaceX Colossus 1 和 Colossus 2，今天早上又演练了我们的 Duke 动力装置和 Colossus 2。他们看起来棒极了！\n \n非常感谢 SpaceX 团队和承包商，他们所做的工作令人惊叹，创造了世界速度记录，带来了令人难以置信的数量"
+    },
+    {
+      "text": "\"He is the ultimate simplifier, number one.\"\n\nJon McNeill on @elonmusk\n\nVideo: @HarvardHBS https://t.co/W8KVHITouS",
+      "link": "https://x.com/teslaownersSV/status/2129262909905584596",
+      "date": "Sat Dec 05 17:13:32 +0000 2026",
+      "tweet_id": "2129262909905584596",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129262889840050177/pu/vid/avc1/1280x720/gHfz2gbSyBY0jhUC.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129262889840050177/pu/img/WwPwDblLyOLYX_Me.jpg",
+          "local": "2129262909905584596_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129262889840050177/pu/vid/avc1/1280x720/gHfz2gbSyBY0jhUC.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129262889840050177/pu/img/WwPwDblLyOLYX_Me.jpg",
+          "local": "2129262909905584596_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“他是终极简化者，第一。”\n\n乔恩·麦克尼尔@elonmusk\n\n视频：@HarvardHBS https://t.co/W8KVHITouS"
+    },
+    {
+      "text": "JUST IN: Elon says SpaceX wants to rent more AI compute right now for Grok inference, so all unrented Colossus 2 capacity can focus on training.\n\nHe says rental prices are rising significantly for large GPU blocks with high-quality networking, and falling for blocks under about",
+      "link": "https://x.com/teslaownersSV/status/2129249678080225788",
+      "date": "Sat Dec 05 16:20:57 +0000 2026",
+      "tweet_id": "2129249678080225788",
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
+        "text_zh": "@SemiAnalysis_ @farzyness SpaceX 发现具有高质量网络的大块 GPU 的 GPU 租赁价格大幅上涨。\n\n对于低于 5000 的小块 GPU 以及网络速度不是很重要的情况，价格正在下降。\n\n我们自己非常想租用 AI/SI 计算"
+      },
+      "ctx_done": 1,
+      "text_zh": "最新消息：Elon 表示 SpaceX 现在希望租用更多 AI 计算用于 Grok 推理，因此所有未租用的 Colossus 2 容量都可以专注于训练。\n\n他表示，具有高质量网络的大型 GPU 块的租金价格正在大幅上涨，而低于约 100 美元的块的租金价格则下降。"
+    },
+    {
+      "text": "JUST IN: SpaceX has positioned a Super Heavy booster horizontally inside the Starbase Gigabay, preparing it for transport to Florida.\n\nStarship is heading east.\n\nPhotos: @SpaceX https://t.co/BmENzXdP27",
+      "link": "https://x.com/teslaownersSV/status/2129248008025829526",
+      "date": "Sat Dec 05 16:14:19 +0000 2026",
+      "tweet_id": "2129248008025829526",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_3.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_4.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=large",
+          "local": "2129248008025829526_5.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚：SpaceX 在 Starbase Gigabay 内水平放置了一个超重型助推器，准备将其运送到佛罗里达州。\n\n星舰正在向东航行。\n\n照片：@SpaceX https://t.co/BmENzXdP27"
+    },
+    {
+      "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
+      "link": "https://x.com/elonmusk/status/2129238004443009475",
+      "date": "Sat Dec 05 15:34:34 +0000 2026",
+      "tweet_id": "2129238004443009475",
+      "reply_to": "SemiAnalysis_",
+      "ctx_done": 1,
+      "text_zh": "@SemiAnalysis_ @farzyness SpaceX 发现具有高质量网络的大块 GPU 的 GPU 租赁价格大幅上涨。\n\n对于低于 5000 的小块 GPU 以及网络速度不是很重要的情况，价格正在下降。\n\n我们自己非常想租用 AI/SI 计算"
+    },
+    {
+      "text": "“Failure is an option here. If things are not failing, you are not innovating enough.”\n\n— Elon Musk https://t.co/ekVoaV50yB",
+      "link": "https://x.com/teslaownersSV/status/2129229015349440514",
+      "date": "Sat Dec 05 14:58:51 +0000 2026",
+      "tweet_id": "2129229015349440514",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=large",
+          "local": "2129229015349440514_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=large",
+          "local": "2129229015349440514_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“失败是一种选择。如果事情没有失败，那么你的创新还不够。”\n\n— 埃隆·马斯克 https://t.co/ekVoaV50yB"
+    },
+    {
+      "text": "SpaceX has finalized a major AI hardware lease worth up to $51.3 billion with an Apollo-managed entity, expanding its original commitment of approximately $40 billion announced in October 2026.\n\n- The deal will finance the acquisition of next-generation NVIDIA Vera Rubin GPUs and https://t.co/q986qB3Xzy",
+      "link": "https://x.com/teslaownersSV/status/2129228702609506782",
+      "date": "Sat Dec 05 14:57:36 +0000 2026",
+      "tweet_id": "2129228702609506782",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=large",
+          "local": "2129228702609506782_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=large",
+          "local": "2129228702609506782_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "SpaceX 已与 Apollo 管理的实体敲定了价值高达 513 亿美元的主要人工智能硬件租赁，扩大了其 2026 年 10 月宣布的约 400 亿美元的最初承诺。\n\n- 该交易将为收购下一代 NVIDIA Vera Rubin GPU 和 https://t.co/q986qB3Xzy 提供资金"
+    },
+    {
+      "text": "Elon Musk on the shared autonomy fleet:\n\n\"Absolutely, this is what will happen. So there will be a shared autonomy fleet where you buy your car and you can choose to use that car exclusively. You could choose to have it be used only by friends and family. You can choose to share https://t.co/gEmAQ6YJ4A",
+      "link": "https://x.com/teslaownersSV/status/2129223727300616351",
+      "date": "Sat Dec 05 14:37:50 +0000 2026",
+      "tweet_id": "2129223727300616351",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129223713992134656/pu/vid/avc1/1280x720/ubZB-DgHj68FKpmK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129223713992134656/pu/img/DPkgmyX9NKVFamSE.jpg",
+          "local": "2129223727300616351_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129223713992134656/pu/vid/avc1/1280x720/ubZB-DgHj68FKpmK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129223713992134656/pu/img/DPkgmyX9NKVFamSE.jpg",
+          "local": "2129223727300616351_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 谈共享自动驾驶车队：\n\n“当然，这就是将会发生的事情。因此，将会有一个共享的自动驾驶车队，您可以在其中购买汽车，并且可以选择专门使用该汽车。您可以选择仅由朋友和家人使用它。您可以选择共享https://t.co/gEmAQ6YJ4A"
+    },
+    {
+      "text": "Elon Musk on Tesla's hardest years: \"Tesla went through some very difficult times where it was on the ragged edge of survival.\"\n\n@elonmusk at the World Government Summit, Dubai, Feb 2023. Video: World Governments Summit https://t.co/h8H2sYwmKC",
+      "link": "https://x.com/teslaownersSV/status/2129179026065359339",
+      "date": "Sat Dec 05 11:40:12 +0000 2026",
+      "tweet_id": "2129179026065359339",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129179007182589952/pu/vid/avc1/1280x720/Iv5Pts7AdlUxC4cX.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129179007182589952/pu/img/fzfPjH9oPSB6Kp1O.jpg",
+          "local": "2129179026065359339_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129179007182589952/pu/vid/avc1/1280x720/Iv5Pts7AdlUxC4cX.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129179007182589952/pu/img/fzfPjH9oPSB6Kp1O.jpg",
+          "local": "2129179026065359339_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈到特斯拉最艰难的岁月：“特斯拉经历了一些非常困难的时期，处于生存的边缘。”\n\n@elonmusk 于 2023 年 2 月在迪拜举行的世界政府峰会。视频：世界政府峰会 https://t.co/h8H2sYwmKC"
+    },
+    {
+      "text": "Elon Musk on why Optimus is so hard:\n\n\"It's quite easy to do a demo... but to actually have a robot that can work in the real world without engineers babysitting it... It's a super hard problem.\"\n\n\"Scaling manufacturing for Optimus is at least 10 times harder than designing https://t.co/LAyeKjJWUf",
+      "link": "https://x.com/teslaownersSV/status/2129133819575837102",
+      "date": "Sat Dec 05 08:40:34 +0000 2026",
+      "tweet_id": "2129133819575837102",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
+          "local": "2129133819575837102_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
+          "local": "2129133819575837102_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 解释了擎天柱为何如此困难：\n\n“做一个演示很容易……但要真正拥有一个可以在现实世界中工作而无需工程师照顾的机器人……这是一个非常困难的问题。”\n\n“扩大 Optimus 的制造规模至少比设计困难 10 倍 https://t.co/LAyeKjJWUf"
+    },
+    {
+      "text": "Grok @bot has completely changed my life.",
+      "link": "https://x.com/teslaownersSV/status/2129110130268807449",
+      "date": "Sat Dec 05 07:06:26 +0000 2026",
+      "tweet_id": "2129110130268807449",
+      "ctx_done": 1,
+      "text_zh": "Grok @bot 彻底改变了我的生活。"
+    },
+    {
+      "text": "Elon says gas cars will look quaint. When did you switch?\n\nhttps://t.co/wgnvfOfRli",
+      "link": "https://x.com/teslaownersSV/status/2129097192769990854",
+      "date": "Sat Dec 05 06:15:02 +0000 2026",
+      "tweet_id": "2129097192769990854",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Elon Musk on gas cars: \"People will look back on the internal combustion car era as a strange time.\"\n\n@elonmusk\n\nVideo: The Kilowatts https://t.co/iNA5a92Z3n",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
+            "local": "2129097192769990854q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
+            "local": "2129097192769990854q_1.jpg"
+          }
+        ],
+        "text_zh": "埃隆·马斯克 (Elon Musk) 谈汽油汽车：“人们回顾内燃机汽车时代时，会觉得这是一个奇怪的时代。”\n\n@埃隆马斯克\n\n视频：千瓦 https://t.co/iNA5a92Z3n"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆说汽油车看起来会很古怪。你什么时候换的？\n\nhttps://t.co/wgnvfOfRli"
+    },
+    {
+      "text": "Hooking up Apple Health and @eightsleep to @bot is a must. https://t.co/38q8ZlOi9x",
+      "link": "https://x.com/teslaownersSV/status/2129084694780370961",
+      "date": "Sat Dec 05 05:25:22 +0000 2026",
+      "tweet_id": "2129084694780370961",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=large",
+          "local": "2129084694780370961_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=large",
+          "local": "2129084694780370961_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "m_franceschetti",
+        "text": "Starting today, @Grok can optimize your sleep. The @eightsleep connector is live on @bot\n\nYou can ask Grok to analyze your sleep metrics, change your Pod temperature anytime, or schedule alarms directly in the chat.\n\n@elonmusk the future of personal intelligence is physical. https://t.co/YEIpm7oW2v",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
+            "local": "2129084694780370961q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
+            "local": "2129084694780370961q_1.jpg"
+          }
+        ],
+        "text_zh": "从今天开始，@Grok 可以优化您的睡眠。 @eightsleep 连接器在 @bot 上上线\n\n您可以要求 Grok 分析您的睡眠指标、随时更改 Pod 温度或直接在聊天中安排闹钟。\n\n@elonmusk 个人智力的未来是物理的。 https://t.co/YEIpm7oW2v"
+      },
+      "ctx_done": 1,
+      "text_zh": "将 Apple Health 和 @eightsleep 连接到 @bot 是必须的。 https://t.co/38q8ZlOi9x"
+    },
+    {
+      "text": "JUST IN: SpaceX fired a single engine on Starship 43 to demonstrate a deorbit burn.\n\nThe static fire tests the burn Starship needs to come back down from space.\n\nPhoto: @SpaceX https://t.co/tt3ug4fTXW",
+      "link": "https://x.com/teslaownersSV/status/2129057832582447396",
+      "date": "Sat Dec 05 03:38:37 +0000 2026",
+      "tweet_id": "2129057832582447396",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=large",
+          "local": "2129057832582447396_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=large",
+          "local": "2129057832582447396_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚：SpaceX 在 Starship 43 上点燃了一台发动机来演示脱轨燃烧。\n\n静态火焰测试星际飞船从太空返回所需的燃烧程度。\n\n照片：@SpaceX https://t.co/tt3ug4fTXW"
+    },
+    {
+      "text": "Elon, up close with a fully stacked Starship\n\nVideo: @Erdayastronaut, Starbase before Starship Flight 4, 2024 https://t.co/JORiW78ZTZ",
+      "link": "https://x.com/teslaownersSV/status/2129053419058925755",
+      "date": "Sat Dec 05 03:21:05 +0000 2026",
+      "tweet_id": "2129053419058925755",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129053398548766720/pu/vid/avc1/1280x720/ir-mTe0gPySbYbOT.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129053398548766720/pu/img/O2-9-fuDY8vtq_Fx.jpg",
+          "local": "2129053419058925755_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129053398548766720/pu/vid/avc1/1280x720/ir-mTe0gPySbYbOT.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129053398548766720/pu/img/O2-9-fuDY8vtq_Fx.jpg",
+          "local": "2129053419058925755_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆，近距离观察一艘完全堆叠的星舰\n\n视频：@Erdayastronaut，Starship Flight 4 之前的 Starbase，2024 年 https://t.co/JORiW78ZTZ"
+    },
     {
       "text": "On this day in 2024: xAI said Colossus, the Memphis supercomputer it built in a few months inside an old Electrolux factory, would grow from 100,000 GPUs to at least 1 million.\n\nBy September 2026, Colossus 1 and 2 had 780,000 GPUs, per @elonmusk. Colossus 2 alone is targeting https://t.co/BtTl9xcqIF",
       "link": "https://x.com/teslaownersSV/status/2129044257432297738",
@@ -89,6 +430,28 @@
       ],
       "ctx_done": 1,
       "text_zh": "埃隆·马斯克谈特斯拉的三大支柱：利用太阳能生产能源、利用电池储存能源、利用电力运输。\n\n特斯拉的目标是美国太阳能产量达到每年 100 吉瓦，这是 2006 年总体规划 1 中的一个想法。\n\n@埃隆马斯克\n\n视频：@Tesla https://t.co/xgKI39OIXU"
+    },
+    {
+      "text": "Starting today, @Grok can optimize your sleep. The @eightsleep connector is live on @bot\n\nYou can ask Grok to analyze your sleep metrics, change your Pod temperature anytime, or schedule alarms directly in the chat.\n\n@elonmusk the future of personal intelligence is physical. https://t.co/YEIpm7oW2v",
+      "link": "https://x.com/m_franceschetti/status/2128971119357001989",
+      "date": "Fri Dec 04 21:54:03 +0000 2026",
+      "tweet_id": "2128971119357001989",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
+          "local": "2128971119357001989_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
+          "local": "2128971119357001989_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "从今天开始，@Grok 可以优化您的睡眠。 @eightsleep 连接器在 @bot 上上线\n\n您可以要求 Grok 分析您的睡眠指标、随时更改 Pod 温度或直接在聊天中安排闹钟。\n\n@elonmusk 个人智力的未来是物理的。 https://t.co/YEIpm7oW2v"
     },
     {
       "text": "The most entertaining outcome is the most likely. https://t.co/D2ODV1EPbY",
@@ -3950,328 +4313,6 @@
       },
       "ctx_done": 1,
       "text_zh": "RT @hiroshiy：面具妈妈转发了“X Takeover Japan 2026”帖子！ ！热的"
-    },
-    {
-      "text": "And also @elonmusk 🤪\n\nElon and Kimbal Musk singing “My Little Buttercup” https://t.co/7dYrt0uZMr",
-      "link": "https://x.com/teslaownersSV/status/2127134634114986147",
-      "date": "Sun Nov 29 20:16:31 +0000 2026",
-      "tweet_id": "2127134634114986147",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127134565735223296/vid/avc1/1280x720/k79aM5KmJf-DRVQw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127134565735223296/img/aLJjGpruBPk_GdbT.jpg",
-          "local": "2127134634114986147_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127134565735223296/vid/avc1/1280x720/k79aM5KmJf-DRVQw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127134565735223296/img/aLJjGpruBPk_GdbT.jpg",
-          "local": "2127134634114986147_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@SmartNotHard1 I almost never sing",
-        "text_zh": "@SmartNotHard1 我几乎从不唱歌"
-      },
-      "ctx_done": 1,
-      "text_zh": "还有@elonmusk🤪\n\n埃隆和金巴尔·马斯克演唱《我的小毛茛》https://t.co/7dYrt0uZMr"
-    },
-    {
-      "text": "RT @TeslaOwners_JP: After X Takeover Japan 🇯🇵, we gathered for an afterparty, sharing the joy of an unforgettable day with amazing friends…",
-      "link": "https://x.com/teslaownersSV/status/2127132574879473815",
-      "date": "Sun Nov 29 20:08:20 +0000 2026",
-      "tweet_id": "2127132574879473815",
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaOwners_JP：在 X 接管日本🇯🇵之后，我们聚集在一起参加一场余兴派对，与出色的朋友们分享难忘的一天的喜悦……"
-    },
-    {
-      "text": "RT @teslaownersSV: We took @theXtakeover global @kgee https://t.co/8p1KDS3YlG",
-      "link": "https://x.com/teslaownersSV/status/2127132203046010947",
-      "date": "Sun Nov 29 20:06:52 +0000 2026",
-      "tweet_id": "2127132203046010947",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?format=jpg&name=large",
-          "local": "2127132203046010947_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYP980LagAAIbrK.jpg?format=jpg&name=large",
-          "local": "2127132203046010947_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：我们采取了@theXtakeover 全球@kgee https://t.co/8p1KDS3YlG"
-    },
-    {
-      "text": "“I really admire Elon as a technologist.”\nMarc Raibert on @elonmusk https://t.co/veMy20bznk",
-      "link": "https://x.com/teslaownersSV/status/2127130660934390240",
-      "date": "Sun Nov 29 20:00:44 +0000 2026",
-      "tweet_id": "2127130660934390240",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127130636255145984/pu/vid/avc1/1280x720/qJlKrWETNDo1Qaoa.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127130636255145984/pu/img/d0rJvE8w-f3U1y5w.jpg",
-          "local": "2127130660934390240_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127130636255145984/pu/vid/avc1/1280x720/qJlKrWETNDo1Qaoa.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127130636255145984/pu/img/d0rJvE8w-f3U1y5w.jpg",
-          "local": "2127130660934390240_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“我真的很钦佩埃隆作为一名技术专家。”\n马克·雷伯特@elonmusk https://t.co/veMy20bznk"
-    },
-    {
-      "text": "JUST IN: SpaceX is connecting Colossus 2 to the Tennessee Valley Authority (TVA) at half a megavolt, adding almost a gigawatt of power\n\n\"This will provide almost a gigawatt of additional power.\" @elonmusk\nhttps://t.co/kPRJHrB61V",
-      "link": "https://x.com/teslaownersSV/status/2127110842755776953",
-      "date": "Sun Nov 29 18:41:59 +0000 2026",
-      "tweet_id": "2127110842755776953",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
-            "local": "2127110842755776953q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
-            "local": "2127110842755776953q_1.jpg"
-          }
-        ],
-        "text_zh": "以半兆伏将 @SpaceX Colossus 2 连接到 TVA！ ⚡️\n\n这将提供近十亿瓦的额外电力。 https://t.co/vjHX5syMsp"
-      },
-      "ctx_done": 1,
-      "text_zh": "最新报道：SpaceX 正在将 Colossus 2 与田纳西河谷管理局 (TVA) 连接，电压为半兆伏，增加了近 1 吉瓦的电力\n\n“这将提供近十亿瓦的额外电力。” @埃隆马斯克\nhttps://t.co/kPRJHrB61V"
-    },
-    {
-      "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp",
-      "link": "https://x.com/elonmusk/status/2127108500866126131",
-      "date": "Sun Nov 29 18:32:41 +0000 2026",
-      "tweet_id": "2127108500866126131",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
-          "local": "2127108500866126131_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
-          "local": "2127108500866126131_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "以半兆伏将 @SpaceX Colossus 2 连接到 TVA！ ⚡️\n\n这将提供近十亿瓦的额外电力。 https://t.co/vjHX5syMsp"
-    },
-    {
-      "text": "Elon Musk says he will livestream Diablo IV with an early beta of Groktimus, and that next year Optimus will play video games in real time\n\n\"Groktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using",
-      "link": "https://x.com/teslaownersSV/status/2127103363909063086",
-      "date": "Sun Nov 29 18:12:16 +0000 2026",
-      "tweet_id": "2127103363909063086",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@rob2628 It’s probably not the overall meta, but I will try Trample. \n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw). \n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in",
-        "text_zh": "@rob2628 这可能不是整体元数据，但我会尝试 Trample。 \n\n将使用 Groktimus 的早期测试版和直播（顺便说一句，这可能会很尴尬）。 \n\nGroktimus 仅使用视频输入和键盘/鼠标输出。明年，擎天柱将能够玩电子游戏"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克表示，他将通过 Groktimus 的早期测试版直播《暗黑破坏神 IV》，明年 Optimus 将实时玩视频游戏\n\n“Groktimus 仅使用视频输入和键盘/鼠标输出。明年，Optimus 将能够实时玩视频游戏，同时使用"
-    },
-    {
-      "text": "@rob2628 It’s probably not the overall meta, but I will try Trample. \n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw). \n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in",
-      "link": "https://x.com/elonmusk/status/2127098052616016315",
-      "date": "Sun Nov 29 17:51:09 +0000 2026",
-      "tweet_id": "2127098052616016315",
-      "reply_to": "rob2628",
-      "ctx_done": 1,
-      "text_zh": "@rob2628 这可能不是整体元数据，但我会尝试 Trample。 \n\n将使用 Groktimus 的早期测试版和直播（顺便说一句，这可能会很尴尬）。 \n\nGroktimus 仅使用视频输入和键盘/鼠标输出。明年，擎天柱将能够玩电子游戏"
-    },
-    {
-      "text": "Elon Musk on why he started SpaceX: \"The cost of access to space was the fundamental issue.\"\n\n@elonmusk at VivaTech Paris, June 2023. Video: Sky News https://t.co/3gwfHRSPAI",
-      "link": "https://x.com/teslaownersSV/status/2127095704019476965",
-      "date": "Sun Nov 29 17:41:50 +0000 2026",
-      "tweet_id": "2127095704019476965",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127095684834717697/pu/vid/avc1/1280x720/j6eQ8vRHmoCS8vSU.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127095684834717697/pu/img/1C8bAzF_rAx-r7Lf.jpg",
-          "local": "2127095704019476965_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127095684834717697/pu/vid/avc1/1280x720/j6eQ8vRHmoCS8vSU.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127095684834717697/pu/img/1C8bAzF_rAx-r7Lf.jpg",
-          "local": "2127095704019476965_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 谈及创办 SpaceX 的原因时表示：“进入太空的成本是根本问题。”\n\n@elonmusk，巴黎 VivaTech，2023 年 6 月。视频：天空新闻 https://t.co/3gwfHRSPAI"
-    },
-    {
-      "text": "JUST IN: SpaceX says the Washington Post report that Iranian forces used Starlink during attacks is false\n\n\"We have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened.\"\n\nSpaceX says it told the Post weeks ago",
-      "link": "https://x.com/teslaownersSV/status/2127089400811008374",
-      "date": "Sun Nov 29 17:16:47 +0000 2026",
-      "tweet_id": "2127089400811008374",
-      "quoted": {
-        "user": "SpaceX",
-        "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. \n \nTo be clear, we have no evidence either internally or from the Pentagon that",
-        "text_zh": "这个“故事”显然是错误的。同一周，伊朗威胁 Starlink，此前曾宣布 SpaceX 和 Starlink 为军事目标，《华盛顿邮报》发表了这篇极其不准确的报道。 \n \n需要明确的是，我们内部或五角大楼没有证据表明"
-      },
-      "ctx_done": 1,
-      "text_zh": "上一篇：SpaceX 表示《华盛顿邮报》关于伊朗军队在袭击中使用星链的报道是错误的\n\n“我们内部或五角大楼都没有证据表明伊朗军队使用了星链。因为这从未发生过。”\n\nSpaceX 表示几周前就告诉《华盛顿邮报》"
-    },
-    {
-      "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. \n \nTo be clear, we have no evidence either internally or from the Pentagon that",
-      "link": "https://x.com/SpaceX/status/2127083559101853960",
-      "date": "Sun Nov 29 16:53:34 +0000 2026",
-      "tweet_id": "2127083559101853960",
-      "quoted": {
-        "user": "SeanParnellASW",
-        "text": "The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.\n\nWe informed the Washington Post of this fact, but they published anyway.",
-        "text_zh": "国防部没有任何中央司令部就此问题向战争部长办公室报告的记录。\n\n我们向《华盛顿邮报》通报了这一事实，但他们还是发表了。"
-      },
-      "ctx_done": 1,
-      "text_zh": "这个“故事”显然是错误的。同一周，伊朗威胁 Starlink，此前曾宣布 SpaceX 和 Starlink 为军事目标，《华盛顿邮报》发表了这篇极其不准确的报道。 \n \nTo be clear, we have no evidence either internally or from the Pentagon that"
-    },
-    {
-      "text": "RT @mayemusk: Cool 😎🥰",
-      "link": "https://x.com/teslaownersSV/status/2127049058565136725",
-      "date": "Sun Nov 29 14:36:28 +0000 2026",
-      "tweet_id": "2127049058565136725",
-      "quoted": {
-        "user": "TeslaClubAT",
-        "text": "The amazing X Takeover Japan Team together with the international guests 🙏🇯🇵❤️🥹🌋",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYRpFLcaQAA-Edu.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYRpFLcaQAA-Edu.jpg?name=orig",
-            "local": "2127049058565136725q_0.jpg"
-          }
-        ],
-        "text_zh": "令人惊叹的 X Takeover Japan 团队与国际嘉宾一起🙏🇯🇵❤️🥹🌋"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @mayemusk：酷😎🥰"
-    },
-    {
-      "text": "RT @mayemusk: Yum 😋 and 📕😳🤗🤗🥰🥰",
-      "link": "https://x.com/teslaownersSV/status/2127049040533782551",
-      "date": "Sun Nov 29 14:36:24 +0000 2026",
-      "tweet_id": "2127049040533782551",
-      "quoted": {
-        "user": "TeslaClubAT",
-        "text": "X Takeover lunch break. We saved you a Bento lunch box, @mayemusk",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?name=orig",
-            "local": "2127049040533782551q_0.jpg"
-          }
-        ],
-        "text_zh": "X 接管午休时间。 We saved you a Bento lunch box, @mayemusk"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @mayemusk：嗯😋而且📕😳🤗🤗🥰🥰"
-    },
-    {
-      "text": "Yum 😋 and 📕😳🤗🤗🥰🥰",
-      "link": "https://x.com/mayemusk/status/2127045705416257738",
-      "date": "Sun Nov 29 14:23:09 +0000 2026",
-      "tweet_id": "2127045705416257738",
-      "quoted": {
-        "user": "TeslaClubAT",
-        "text": "X Takeover lunch break. We saved you a Bento lunch box, @mayemusk",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYRI2FrbYAAz3ZO.jpg?name=orig",
-            "local": "2127045705416257738q_0.jpg"
-          }
-        ],
-        "text_zh": "X 接管午休时间。我们为您节省了便当午餐盒，@mayemusk"
-      },
-      "ctx_done": 1,
-      "text_zh": "嗯😋和📕😳🤗🤗🥰🥰"
-    },
-    {
-      "text": "Elon Musk on Model Y becoming the best-selling car on Earth:\n\n\"As predicted, we are highly confident that Model Y will be the number one best-selling car on Earth this year. And in fact, in Europe, the best-selling car of any kind, whatsoever.\"\n\n@elonmusk at Tesla's 2023 Annual https://t.co/0KJWTQixPE",
-      "link": "https://x.com/teslaownersSV/status/2127045485957468327",
-      "date": "Sun Nov 29 14:22:17 +0000 2026",
-      "tweet_id": "2127045485957468327",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127045458501451776/pu/vid/avc1/1280x720/hlp9tukBuAqLdI2I.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127045458501451776/pu/img/AoiFQUs5KD9Wc1RW.jpg",
-          "local": "2127045485957468327_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127045458501451776/pu/vid/avc1/1280x720/hlp9tukBuAqLdI2I.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127045458501451776/pu/img/AoiFQUs5KD9Wc1RW.jpg",
-          "local": "2127045485957468327_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Tesla Model Y is the best-selling car on Earth",
-        "text_zh": "特斯拉 Model Y 是地球上最畅销的汽车"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 谈 Model Y 成为地球上最畅销的汽车：\n\n“正如预测的那样，我们非常有信心 Model Y 将成为今年全球最畅销的汽车。事实上，在欧洲，它是所有类型中最畅销的汽车。”\n\n@elonmusk 在特斯拉 2023 年年会上 https://t.co/0KJWTQixPE"
-    },
-    {
-      "text": "Cool 😎🥰",
-      "link": "https://x.com/mayemusk/status/2127045265462894680",
-      "date": "Sun Nov 29 14:21:24 +0000 2026",
-      "tweet_id": "2127045265462894680",
-      "quoted": {
-        "user": "TeslaClubAT",
-        "text": "The amazing X Takeover Japan Team together with the international guests 🙏🇯🇵❤️🥹🌋",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYRpFLcaQAA-Edu.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYRpFLcaQAA-Edu.jpg?name=orig",
-            "local": "2127045265462894680q_0.jpg"
-          }
-        ],
-        "text_zh": "令人惊叹的 X Takeover Japan 团队与国际嘉宾一起🙏🇯🇵❤️🥹🌋"
-      },
-      "ctx_done": 1,
-      "text_zh": "酷😎🥰"
-    },
-    {
-      "text": "ままマスクが「X テイクオーバー Japan 2026」のポストをリポスト！！熱い",
-      "link": "https://x.com/hiroshiy/status/2127040169694077221",
-      "date": "Sun Nov 29 14:01:09 +0000 2026",
-      "tweet_id": "2127040169694077221",
-      "quoted": {
-        "user": "mayemusk",
-        "text": "So many familiar faces, having a great time 🎉🎉 I spy my book 😉📕🥰",
-        "text_zh": "这么多熟悉的面孔，玩得很开心🎉🎉我偷看我的书😉📕🥰"
-      },
-      "ctx_done": 1,
-      "text_zh": "面具妈妈转发“X占领日本2026”帖子！ ！热的"
     }
   ]
 }

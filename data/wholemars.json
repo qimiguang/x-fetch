@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-05T11:56:04Z",
+  "updated_at": "2026-12-05T20:12:46Z",
   "count": 82,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.0.2 https://t.co/HnuFEVk9NA",
+      "link": "https://x.com/wholemars/status/2129263245651538185",
+      "date": "Sat Dec 05 17:14:52 +0000 2026",
+      "tweet_id": "2129263245651538185",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128438342073348096/vid/avc1/3840x2160/XJJFSMbCQ3wKrNpj.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128438342073348096/img/h4g_uqKGQLTGhdUt.jpg",
+          "local": "2129263245651538185_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128438342073348096/vid/avc1/3840x2160/XJJFSMbCQ3wKrNpj.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128438342073348096/img/h4g_uqKGQLTGhdUt.jpg",
+          "local": "2129263245651538185_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.0.2 https://t.co/HnuFEVk9NA"
+    },
     {
       "text": "Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Century City Mall, and parked in the notoriously confusing underground parking garage flawlessly. https://t.co/c7l0jqLWt5",
       "link": "https://x.com/wholemars/status/2128550418502578524",
@@ -1117,14 +1139,6 @@
       },
       "ctx_done": 1,
       "text_zh": "国会多数党希望放弃美国的未来"
-    },
-    {
-      "text": "you have 3 weeks left to ship something before gta 6",
-      "link": "https://x.com/poteto/status/2118053110203707701#m",
-      "date": "Wed, 04 Nov 2026 18:49:47 GMT",
-      "tweet_id": "2118053110203707701",
-      "ctx_done": 1,
-      "text_zh": "在 GTA 6 之前你还有 3 周的时间来发货"
     }
   ]
 }
