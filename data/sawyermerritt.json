@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-04T20:37:58Z",
-  "count": 100,
+  "updated_at": "2026-12-05T02:56:13Z",
+  "count": 97,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -1093,43 +1093,6 @@
       "tweet_id": "2117824287197290870",
       "ctx_done": 1,
       "text_zh": "看好太空数据中心。"
-    },
-    {
-      "text": "Starlink is formally rolling out free dish upgrades for its earliest customers.\n\n“Eligible customers who were among the first to connect with Starlink, and who are still using a first-generation kit can receive a new Standard kit at no cost. Customers will be provided with a free mount, and they can opt in for free installation. If you are eligible for this upgrade, you will receive an invitation by email.”\n\nMore info: starlink.com/support/article…",
-      "link": "https://x.com/SawyerMerritt/status/2117745806996340890#m",
-      "date": "Tue, 03 Nov 2026 22:28:40 GMT",
-      "tweet_id": "2117745806996340890",
-      "ctx_done": 1,
-      "text_zh": "Starlink 正式为其最早的客户推出免费的碟形升级。\n\n“首批连接 Starlink 且仍在使用第一代套件的符合条件的客户可以免费获得新的标准套件。客户将获得免费安装，他们可以选择免费安装。如果您有资格获得此升级，您将通过电子邮件收到邀请。”\n\n更多信息：starlink.com/support/article..."
-    },
-    {
-      "text": "Try asking Grok @Bot to make calls!\nVideo",
-      "link": "https://x.com/elonmusk/status/2117722703738310713#m",
-      "date": "Tue, 03 Nov 2026 20:56:52 GMT",
-      "tweet_id": "2117722703738310713",
-      "quoted": {
-        "user": "SawyerMerritt",
-        "text": "Grok @Bot's new calling feature is very impressive.\n\nYou just tell it who to call and why, and it handles the conversation for you. It shows a real-time transcript of the call, and if Grok needs additional info from you, a little answer box pops up where you type/select your response, and Grok relays it to the person on the phone. Pretty incredible.\n\nHere's an example (with the call audio) of what's it's like to use:",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2117697012804071425/img/r0qPOeLOX_QcUrHq.jpg",
-            "local": "2117722703738310713q_0.jpg"
-          }
-        ],
-        "text_zh": "Grok @Bot 的新呼叫功能非常令人印象深刻。\n\n您只需告诉它要给谁打电话以及为什么，它就会为您处理对话。它会显示通话的实时记录，如果 Grok 需要您提供其他信息，则会弹出一个小答案框，您可以在其中输入/选择您的回复，然后 Grok 将其转发给电话中的人员。太不可思议了。\n\n这是一个使用示例（带有通话音频）："
-      },
-      "ctx_done": 1,
-      "text_zh": "尝试让 Grok @Bot 拨打电话！\n视频"
-    },
-    {
-      "text": "Morgan Stanley’s Adam Jonas in new @SpaceX note:\n\n“Just 4 months since our initiation, we’ve nearly doubled our 2027 revenue (to $175B) and EBIT estimates, while pulling forward FCF break-even by four years (to 2031) and cutting ~$280bn from our projected debt issuance. On fiscal year 2028, $SPCX trades cheaper than the S&P500. Interesting.\n\nOur financial forecasts have improved significantly:\n• Revenues: FY27 and FY28 revenues have been revised up 93% and 84% to $175B and $289B respectively.\n• Operating Income: Our FY28 EBIT forecast has been revised up 72% to $119B.\n• Free Cash Flow: At the time of our initiation, we had expected SPCX to be FCF negative until 2035. Today, we forecast the company to achieve positive FCF by 2031 - a 4 year pull-forward FCF break-even.\n• Expected Borrowing: At initiation, we anticipated SPCX would raise a combined $670B of external funds (IG borrowing) through the 2035 time horizon. Today, we forecast a combined $390B of borrowing through 2031.\n\nAt our new 2028 earnings (adj.) of $109B and the current market cap of $1.91T ($140 a share), SPCX would trade at 17.6x P/E, cheaper than the S&P500 2028 forward P/E of 17.7x (MSe), while growing earnings at a ~150% CAGR from 2026-2030e.”",
-      "link": "https://x.com/SawyerMerritt/status/2117722590110478489#m",
-      "date": "Tue, 03 Nov 2026 20:56:25 GMT",
-      "tweet_id": "2117722590110478489",
-      "ctx_done": 1,
-      "text_zh": "摩根士丹利的 Adam Jonas 在新的 @SpaceX 笔记中：\n\n“自启动以来仅 4 个月，我们就将 2027 年收入（至 $175B）和息税前利润预期几乎翻了一番，同时将自由现金流盈亏平衡点提前了四年（至 2031 年），并从预计的债务发行中削减了约 2800 亿美元。在 2028 财年，$SPCX 的交易价格比标准普尔 500 指数便宜。有趣。\n\n我们的财务预测已显着改善：\n• 收入：2027 财年和28 财年收入分别上调93% 和84% 至$175B 和$289B。\n• 营业收入：我们的 2028 财年息税前利润预测已上调 72% 至 $119B。\n• 自由现金流：在我们成立之初，我们预计 SPCX 在 2035 年之前 FCF 为负值。今天，我们预测该公司到 2031 年将实现正 FCF - 提前 4 年实现 FCF 盈亏平衡。\n• 预期借款：一开始，我们预计 SPCX 将在 2035 年期间筹集总计 $670B 的外部资金（IG 借款）。今天，我们预测到 2031 年借款总额将达到 390B 美元。\n\n按照我们新的 2028 年盈利（调整后）为 109B 美元和当前市值 1.91T 美元（每股 140 美元）计算，SPCX 将以 17.6 倍市盈率交易，低于标准普尔 500 指数 2028 年远期市盈率 17.7 倍（MSe），同时从 2026 年到 2030 年，盈利将以约 150% 的复合年增长率增长。”"
     }
   ]
 }
