@@ -1,6 +1,6 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-05T02:52:06Z",
+  "updated_at": "2026-12-05T11:45:20Z",
   "count": 51,
   "tweets": [
     {
@@ -24,7 +24,8 @@
       ],
       "quoted": {
         "user": "teslascope",
-        "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers."
+        "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers.",
+        "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
       },
       "ctx_done": 1,
       "text_zh": "我们平台上的所有 Tesla Semi 均于 2026 年 38 月 6 日上市。\n\n此外，我们发现早期的 Tesla Semi 包含 HW3，但“V2”包含最新的 AI4 计算机。 https://t.co/JHD7rQN8Qm"

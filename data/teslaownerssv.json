@@ -1,6 +1,6 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-05T02:55:12Z",
+  "updated_at": "2026-12-05T11:48:06Z",
   "count": 200,
   "tweets": [
     {
@@ -22,7 +22,8 @@
           "local": "2129044257432297738_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "2024 年的今天：xAI 表示，它在伊莱克斯旧工厂中花费几个月时间建造的孟菲斯超级计算机 Colossus 的 GPU 数量将从 10 万个增加到至少 100 万个。\n\n根据 @elonmusk 的说法，到 2026 年 9 月，Colossus 1 和 Colossus 2 拥有 780,000 个 GPU。仅 Colossus 2 的目标是 https://t.co/BtTl9xcqIF"
     },
     {
       "text": "Elon's test for a big idea: if it makes people giggle, you're probably onto something.\n\n\"You can tell when it gets the giggle factor, that's probably a good sign that we're onto something special.\"\n\nElon Musk, Tesla Annual Shareholder Meeting, 2025\n\n@elonmusk\n\nVideo: @Tesla https://t.co/Rfuz4X9nyx",
@@ -43,14 +44,16 @@
           "local": "2129041181149429859_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "埃隆对一个伟大想法的测试：如果它让人们咯咯笑，那么你可能正在做某件事。\n\n“你可以看出它什么时候变得咯咯笑，这可能是一个好兆头，表明我们正在做一些特别的事情。”\n\n埃隆·马斯克 (Elon Musk)，特斯拉 2025 年年度股东大会\n\n@埃隆马斯克\n\n视频：@Tesla https://t.co/Rfuz4X9nyx"
     },
     {
       "text": "Friday night question for Tesla owners.\n\nWho rides shotgun in your Tesla? Dog, cat, kid, best friend.\n\nDrop a photo of your co-pilot. Share yours.",
       "link": "https://x.com/teslaownersSV/status/2128996493352686053",
       "date": "Fri Dec 04 23:34:53 +0000 2026",
       "tweet_id": "2128996493352686053",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "周五晚上特斯拉车主的问题。\n\n谁在你的特斯拉里开猎枪？狗，猫，孩子，最好的朋友。\n\n放一张你副驾驶的照片。分享你的。"
     },
     {
       "text": "Buy a @tesla",
@@ -59,9 +62,11 @@
       "tweet_id": "2128982925941379522",
       "quoted": {
         "user": "bryanrbeal",
-        "text": "My wife just got a new @BMW . Took it into the dealership where she bought it to get the first oil change. Scheduled it online. Just an oil change. Had a confirmed appointment. Shows up to the dealer and they let her know they will need the car for THREE DAYS. For an oil change."
+        "text": "My wife just got a new @BMW . Took it into the dealership where she bought it to get the first oil change. Scheduled it online. Just an oil change. Had a confirmed appointment. Shows up to the dealer and they let her know they will need the car for THREE DAYS. For an oil change.",
+        "text_zh": "我妻子刚刚买了一辆新的@BMW。将其带到她购买的经销店进行第一次换油。网上预约了。只是换个油而已。有一个已确认的约会。出现在经销商那里，他们让她知道他们需要这辆车三天。用于换油。"
       },
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "买一辆@tesla"
     },
     {
       "text": "Elon Musk on Tesla's three pillars: solar to make the energy, batteries to store it, electric transport to use it.\n\nTesla is aiming for 100 GW a year of US solar production, an idea from Master Plan 1 in 2006.\n\n@elonmusk\n\nVideo: @Tesla https://t.co/xgKI39OIXU",
@@ -82,7 +87,8 @@
           "local": "2128978073957581282_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈特斯拉的三大支柱：利用太阳能生产能源、利用电池储存能源、利用电力运输。\n\n特斯拉的目标是美国太阳能产量达到每年 100 吉瓦，这是 2006 年总体规划 1 中的一个想法。\n\n@埃隆马斯克\n\n视频：@Tesla https://t.co/xgKI39OIXU"
     },
     {
       "text": "The most entertaining outcome is the most likely. https://t.co/D2ODV1EPbY",
@@ -105,9 +111,11 @@
       ],
       "quoted": {
         "user": "elonmusk",
-        "text": "@Jason @BillGates I’m happy to join if he does 😜"
+        "text": "@Jason @BillGates I’m happy to join if he does 😜",
+        "text_zh": "@Jason @BillGates 如果他愿意的话我很高兴加入 😜"
       },
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "最有趣的结果是最有可能的。 https://t.co/D2ODV1EPbY"
     },
     {
       "text": "JUST IN: SpaceX has signed a deal with an Apollo-managed entity to lease up to about $51.3 billion of GPU pods and related equipment for its data centers, per a new SEC filing.\n\nThe agreement, signed December 1:\n- Leases of roughly five years each, in tranches\n- About 8.28% https://t.co/egr42YCUyz",
@@ -128,7 +136,8 @@
           "local": "2128967628295123006_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "最新消息：根据美国证券交易委员会 (SEC) 的一份新文件，SpaceX 已与 Apollo 管理的一家实体签署了一项协议，为其数据中心租赁价值约 513 亿美元的 GPU 舱和相关设备。\n\n该协议于 12 月 1 日签署：\n- 分批租约，每次约五年\n- 约 8.28% https://t.co/egr42YCUyz"
     },
     {
       "text": "JUST IN: President Trump highlighted SpaceX and Tesla's $17 billion Terafab chip project in Texas at today's TSMC groundbreaking in Phoenix.\n\n\"SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That's Elon.\"\n\n@elonmusk\n\nVideo: https://t.co/RXnfO6rkjI",
@@ -149,7 +158,8 @@
           "local": "2128963690221191616_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "上一篇：今天，台积电在凤凰城举行的奠基仪式上，特朗普总统强调了 SpaceX 和特斯拉在德克萨斯州价值 170 亿美元的 Terafab 芯片项目。\n\n“SpaceX 和特斯拉正花费 170 亿美元在德克萨斯州建造一座巨大的半导体工厂。这就是埃隆。”\n\n@埃隆马斯克\n\n视频：https://t.co/RXnfO6rkjI"
     },
     {
       "text": "Roads were built for eyes and brains. That's why Tesla FSD runs on cameras and neural nets.\n\n@elonmusk in our 2022 interview: \"The streets were designed for eyes and biological neural nets. That's what the entire road system was designed for. ... Cameras and digital neural nets https://t.co/6sQIu7r2aK",
@@ -216,7 +226,8 @@
       ],
       "quoted": {
         "user": "elonmusk",
-        "text": "@wholemars One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. \n\nDoesn’t get cooler than that."
+        "text": "@wholemars One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner. \n\nDoesn’t get cooler than that.",
+        "text_zh": "@wholemars 有一天，将会出现使用 SI 和 Optimus 制造的 Cyber​​truck V2，每个车主都可以进行高度定制。 \n\n没有比这更酷的了。"
       },
       "ctx_done": 1,
       "text_zh": "伊隆·马斯克谈擎天柱和超级智能有一天如何为你打造一辆独一无二的汽车\n\n“你可以要求机器人制造任何你想要的汽车......专门为你而设计。独一无二。”\n\n@埃隆马斯克\n\n视频：@特斯拉\n\nhttps://t.co/ozDiYYL1P2 https://t.co/TRY657YRaN"
@@ -244,7 +255,8 @@
       "date": "Fri Dec 04 17:53:22 +0000 2026",
       "tweet_id": "2128910549874589937",
       "reply_to": "Jason",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "@Jason @BillGates 如果他愿意的话我很高兴加入 😜"
     },
     {
       "text": "🚨Starlink Residential is 50% OFF + a FREE Hardware Kit.\n\nPlans start at $27.50/month in select areas.\n\nUse my link and we both get a credit based on your location, up to $100. Terms apply.\n\nhttps://t.co/IYLhI1Klgl https://t.co/Okz62544JG",
@@ -1301,7 +1313,8 @@
       "link": "https://x.com/bryanrbeal/status/2128627654030929948",
       "date": "Thu Dec 03 23:09:15 +0000 2026",
       "tweet_id": "2128627654030929948",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "我妻子刚刚买了一辆新的@BMW。将其带到她购买的经销店进行第一次换油。网上预约了。只是换个油而已。有一个已确认的约会。出现在经销商那里，他们让她知道他们需要这辆车三天。用于换油。"
     },
     {
       "text": "Elon Musk on how superintelligence could cure essentially every human disease:\n\n\"Superintelligence will, I think, in any benign scenario, which is, I think, the most likely scenario, will solve essentially every human disease.\"\n\n\"There won't be a disease that can't be cured in https://t.co/7YF2bpfBYO",
