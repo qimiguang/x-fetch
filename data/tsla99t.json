@@ -1,7 +1,7 @@
 {
   "username": "Tsla99T",
-  "updated_at": "2026-12-05T20:12:43Z",
-  "count": 17,
+  "updated_at": "2026-12-06T02:16:06Z",
+  "count": 15,
   "tweets": [
     {
       "text": "希望Jensen想得开\n他的历史地位不亚于乔布斯\n华人的男神！",
@@ -177,27 +177,6 @@
       "tweet_id": "2118355967033344170",
       "ctx_done": 1,
       "text_zh": "原来昨天只是前菜"
-    },
-    {
-      "text": "No turn on red继续成功\n\nVideo",
-      "link": "https://x.com/Tsla99T/status/2118153255943540969#m",
-      "date": "Thu, 05 Nov 2026 01:27:44 GMT",
-      "tweet_id": "2118153255943540969",
-      "ctx_done": 1,
-      "text_zh": "No turn on red继续成功\n\nVideo"
-    },
-    {
-      "text": "无语",
-      "link": "https://x.com/Tsla99T/status/2118121312950632784#m",
-      "date": "Wed, 04 Nov 2026 23:20:48 GMT",
-      "tweet_id": "2118121312950632784",
-      "quoted": {
-        "user": "RepYassAnsari",
-        "text": "Top of the Democratic agenda on day 1 needs to be a pause on advanced AI development, regulation of this out of control industry, and a ban on artificial superintelligence.",
-        "text_zh": "第一天民主党议程的首要任务是暂停先进人工智能的开发、监管这个失控的行业以及禁止人工智能。"
-      },
-      "ctx_done": 1,
-      "text_zh": "无语"
     }
   ]
 }

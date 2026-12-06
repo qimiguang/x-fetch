@@ -1,8 +1,81 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-05T20:12:14Z",
-  "count": 51,
+  "updated_at": "2026-12-06T02:15:42Z",
+  "count": 48,
   "tweets": [
+    {
+      "text": "The 1.0.0 update of our iOS app is now available for all users on TestFlight, with support for the iPhone Duo and a trove of other features. 🎉\n\nWe'll continue improving the Duo experience based on your continued feedback. Thank you for your patience!",
+      "link": "https://x.com/teslascope/status/2129383522834202979",
+      "date": "Sun Dec 06 01:12:48 +0000 2026",
+      "tweet_id": "2129383522834202979",
+      "quoted": {
+        "user": "ThatsRicoculous",
+        "text": "Let’s go! @vehiclescope @teslascope  updated the app to support iPhone Duo!! It’s gorgeous 😍 https://t.co/SdW6xprunn",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=large",
+            "local": "2129383522834202979q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=large",
+            "local": "2129383522834202979q_1.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=large",
+            "local": "2129383522834202979q_2.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=large",
+            "local": "2129383522834202979q_3.jpg"
+          }
+        ],
+        "text_zh": "我们走吧！ @vehiclescope @teslascope 更新了应用程序以支持 iPhone Duo！太漂亮了😍 https://t.co/SdW6xprunn"
+      },
+      "ctx_done": 1,
+      "text_zh": "我们的 iOS 应用程序 1.0.0 更新现已可供 TestFlight 上的所有用户使用，并支持 iPhone Duo 和大量其他功能。 🎉\n\n我们将根据您的持续反馈继续改进 Duo 体验。感谢您的耐心等待！"
+    },
+    {
+      "text": "Let’s go! @vehiclescope @teslascope  updated the app to support iPhone Duo!! It’s gorgeous 😍 https://t.co/SdW6xprunn",
+      "link": "https://x.com/ThatsRicoculous/status/2129377757343744234",
+      "date": "Sun Dec 06 00:49:53 +0000 2026",
+      "tweet_id": "2129377757343744234",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=large",
+          "local": "2129377757343744234_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=large",
+          "local": "2129377757343744234_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY0RyK4XcAA5xz8.jpg?format=jpg&name=large",
+          "local": "2129377757343744234_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY0RyK3WAAI2y3-.jpg?format=jpg&name=large",
+          "local": "2129377757343744234_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我们走吧！ @vehiclescope @teslascope 更新了应用程序以支持 iPhone Duo！太漂亮了😍 https://t.co/SdW6xprunn"
+    },
     {
       "text": "All Tesla Semis on our platform are on 2026.38.6.\n\nIn addition, we've found that the earlier Tesla Semis included HW3, but the \"V2\" includes the latest AI4 computer. https://t.co/JHD7rQN8Qm",
       "link": "https://x.com/teslascope/status/2127886414281081066",
@@ -547,50 +620,6 @@
       },
       "ctx_done": 1,
       "text_zh": "根据可用的车队数据，特斯拉软件更新 2026.38.5.12 现在将在过去五分钟内向另外约 1,650 辆车辆推出。\n\n此更新包括适用于符合条件的 AI4 车辆的全自动驾驶 V14.3.13 (100%)。\n\n\nTeslascope（@teslascope）\n\n我们注意到美国明尼苏达州的 Model S Plaid (2024) 上有新的特斯拉软件更新 2026.38.5.12。请在此处查看此更新的推出：teslascope.com/software/2026...\n\n链接\n\n\n\n2026.38.5.12 Tesla 软件发行说明和统计 - Teslascope\n\nTesla 软件更新的发行说明和发布，2026.38.5.12。\nteslascope.com\n\n\n\n\n— https://nitter.kareem.one/teslascope/status/2118091660462546975#m"
-    },
-    {
-      "text": "The following feature is included: Security Improvements\n\nteslascope.com/software/2026…",
-      "link": "https://x.com/teslascope/status/2118091721888190711#m",
-      "date": "Wed, 04 Nov 2026 21:23:13 GMT",
-      "tweet_id": "2118091721888190711",
-      "reply_to": "teslascope",
-      "ctx_done": 1,
-      "text_zh": "包括以下功能： 安全性改进\n\nteslascope.com/software/2026…"
-    },
-    {
-      "text": "The following feature is included: Full Self-Driving (Supervised)\n\nteslascope.com/software/2026…",
-      "link": "https://x.com/teslascope/status/2118091709531689445#m",
-      "date": "Wed, 04 Nov 2026 21:23:10 GMT",
-      "tweet_id": "2118091709531689445",
-      "reply_to": "teslascope",
-      "ctx_done": 1,
-      "text_zh": "包括以下功能：完全自动驾驶（有人监督）\n\nteslascope.com/software/2026…"
-    },
-    {
-      "text": "The following feature is included: FSD (Supervised) v14.3.13\n\nteslascope.com/software/2026…",
-      "link": "https://x.com/teslascope/status/2118091692758688086#m",
-      "date": "Wed, 04 Nov 2026 21:23:06 GMT",
-      "tweet_id": "2118091692758688086",
-      "reply_to": "teslascope",
-      "ctx_done": 1,
-      "text_zh": "包含以下功能：FSD（受监督）v14.3.13\n\nteslascope.com/software/2026…"
-    },
-    {
-      "text": "The following feature is included: Automatic Collision Evasion\n\nteslascope.com/software/2026…",
-      "link": "https://x.com/teslascope/status/2118091677625700604#m",
-      "date": "Wed, 04 Nov 2026 21:23:02 GMT",
-      "tweet_id": "2118091677625700604",
-      "reply_to": "teslascope",
-      "ctx_done": 1,
-      "text_zh": "包括以下功能： 自动碰撞规避\n\nteslascope.com/software/2026…"
-    },
-    {
-      "text": "We noticed a new Tesla software update 2026.38.5.12 on Model S Plaid (2024) in Minnesota, United States. View the rollout of this update here: teslascope.com/software/2026…\n\nLink\n\n\n\n2026.38.5.12 Tesla software release notes and statistics - Teslascope\n\nThe release notes and rollout for the Tesla software update, 2026.38.5.12.\nteslascope.com",
-      "link": "https://x.com/teslascope/status/2118091660462546975#m",
-      "date": "Wed, 04 Nov 2026 21:22:58 GMT",
-      "tweet_id": "2118091660462546975",
-      "ctx_done": 1,
-      "text_zh": "我们注意到美国明尼苏达州的 Model S Plaid (2024) 上有新的特斯拉软件更新 2026.38.5.12。请在此处查看此更新的推出：teslascope.com/software/2026...\n\n链接\n\n\n\n2026.38.5.12 Tesla 软件发行说明和统计 - Teslascope\n\nTesla 软件更新的发行说明和发布，2026.38.5.12。\nteslascope.com"
     }
   ]
 }
