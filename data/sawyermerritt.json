@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-06T11:40:53Z",
-  "count": 91,
+  "updated_at": "2026-12-06T20:13:46Z",
+  "count": 87,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -994,56 +994,6 @@
       "tweet_id": "2118441515341013460",
       "ctx_done": 1,
       "text_zh": "NHTSA 正在启动一项新举措，以实现车辆安全召回现代化，重点关注无线 (OTA) 软件更新。\n\n信息：\n• NHTSA 承认，OTA 召回修复通常可以实现较高的完成率，因为车主无需前往经销商/服务中心。\n• 该机构正在探索更灵活的召回通知要求，包括电子通知而不是传统邮件（我一直在要求这样做！）\n• NHTSA 宣布拨款 150 万美元，帮助各州改善向车主通报未完成召回的情况。\n• NHTSA 正在研究召回要求如何适用于自动驾驶汽车和基于软件的修复。"
-    },
-    {
-      "text": "Elon Musk responds to newly elected Democratic U.S. Senator from Texas James Talarico, who called him a “great innovator” and expressed interest in working with him on technology:\n\n\nElon Musk (@elonmusk)\n\nNice of him to say that\n\n\n\n— http://nitter.meowing.monster/elonmusk/status/2118433402940772528#m",
-      "link": "https://x.com/SawyerMerritt/status/2118434503756837018#m",
-      "date": "Thu, 05 Nov 2026 20:05:18 GMT",
-      "tweet_id": "2118434503756837018",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@KGurrisi79348 Nice of him to say that",
-        "text_zh": "@KGurrisi79348 很高兴他这么说"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 回应新当选的德克萨斯州民主党美国参议员詹姆斯·塔拉里科 (James Talarico)，后者称埃隆·马斯克为“伟大的创新者”，并表示有兴趣与他在技术领域合作：\n\n\n埃隆·马斯克 (@elonmusk)\n\n他很高兴这么说\n\n\n\n— http://nitter.meowing.monster/elonmusk/status/2118433402940772528#m"
-    },
-    {
-      "text": "JUST IN: SpaceXAI is the fastest growing software company, per Ramp data",
-      "link": "https://x.com/Kalshi/status/2118428888535851428#m",
-      "date": "Thu, 05 Nov 2026 19:43:00 GMT",
-      "tweet_id": "2118428888535851428",
-      "ctx_done": 1,
-      "text_zh": "最新消息：根据 Ramp 数据，SpaceXAI 是增长最快的软件公司"
-    },
-    {
-      "text": "The governor-elect of Texas, Gina Hinojosa, has explicitly said that all currently permitted datacenters in Texas will be allowed to finish construction. This essentially covers all of the 2027 and likely well into 2028.\n\nShe is going to pass laws that ensure that all *newly* permitted datacenters going forward for delivery in 2028/2029 will pay taxes, commit to no increase in power prices for consumers, don’t impact water availability for people, be constructed with union labor and give “Texans a seat at the table.”\n\nSounds reasonable. She doesn’t want to lose a lot of good blue collar jobs and property taxes for small towns in rural Texas.\n\nDatacenter commentary starts at 6:30 in this interview.\n\nAlso attaching her official campaign position from her website in the next post.\n\nSidenote: After watching a bunch of her speeches and interviews, I do think she is a political talent and probably has a future in national politics.\n\npiped.video/D-T6H3b8ZeE?is=mEWu…\n\nLink\n\n\n\nAbbott, Paxton Visit Abilene & Hinojosa Makes Her Case for Governor I Big Country Politics\n\nTexas politics takes center stage as Governor Greg Abbott and Attor...\nyoutube.com",
-      "link": "https://x.com/GavinSBaker/status/2118420042283102604#m",
-      "date": "Thu, 05 Nov 2026 19:07:51 GMT",
-      "tweet_id": "2118420042283102604",
-      "ctx_done": 1,
-      "text_zh": "德克萨斯州当选州长吉娜·伊诺霍萨明确表示，德克萨斯州目前允许的所有数据中心都将被允许完成建设。这基本上涵盖了 2027 年的全部情况，并可能持续到 2028 年。\n\n她将通过法律，确保所有“新”允许在 2028/2029 年交付的数据中心缴纳税款，承诺不提高消费者的电价，不影响人们的用水供应，由工会劳工建造，并让“德克萨斯人在谈判桌上占有一席之地”。\n\n听起来很有道理。她不想失去德克萨斯州农村小镇的大量蓝领工作和财产税。\n\n本次采访数据中心评论于 6:30 开始。\n\n还在下一篇文章中附上她网站上的官方竞选立场。\n\n旁注：看了她的一系列演讲和采访，我确实认为她是一个政治天才，在国家政治中可能有前途。\n\nPiped.video/D-T6H3b8ZeE?is=mEWu…\n\n链接\n\n\n\n阿博特、帕克斯顿访问阿比林和伊诺霍萨为州长一事辩护 大国政治\n\n德克萨斯州政治成为焦点，州长格雷格·阿博特和检察官......\nyoutube.com"
-    },
-    {
-      "text": "Riley Trettel (Energy & Data Center Development at SpaceX) in yesterdays Cochise Data Center meeting. \nHe claims the project will deliver up to:\n- 40% off residential power bills for Sulphur Springs members, for the life of the project\n- $53 million a year to the SSVEC Foundation, for education and the community\n- $190 million a year in extra capital for Sulphur Springs, for projects or back to members\n- $200 million a year for AEPCO and its members. About $100 million of that for Sulphur Springs\n- $3.6 billion in new power lines, paid by SpaceX and given to the co-op. The co-op takes on no debt\n- $30 to $100 million a year in new property tax, and a 20% cut in everyone else's county property taxes\n- $250 million, one time, in sales tax. He said it could pay off the jail bond and fund the sheriff, fire districts, and the hospital\n- $50 billion invested in the project\n- 1,000 permanent jobs and 5,000 construction jobs\n- No industrial water. Water for staff and maintenance about equal to 20–30 homes a year\n- No gas turbines and no power plant on the site. The computers buy power from the co-op grid\n- Dark-sky lighting, pointed at the ground\n- Cooling equipment more than 1,500 feet from any neighboring property line or public road\nThis project is clearly extremely positive for the area.\nVideo",
-      "link": "https://x.com/xdNiBoR/status/2118412345789579392#m",
-      "date": "Thu, 05 Nov 2026 18:37:16 GMT",
-      "tweet_id": "2118412345789579392",
-      "quoted": {
-        "user": "xdNiBoR",
-        "text": "The next SpaceX datacenter will be in Cochise Arizona.\n\n~6 GW spread over 9 buildings. \n\n> No industrial water use.\n> No gas turbines and no on-site power generation.\n> ~3 miles away from the nearest homes",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HWYaCYCXkAAhp8U.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HWYaCYCXkAAhp8U.jpg?name=orig",
-            "local": "2118412345789579392q_0.jpg"
-          }
-        ],
-        "text_zh": "下一个 SpaceX 数据中心将位于亚利桑那州科奇斯。\n\n约 6 吉瓦分布在 9 座建筑物上。 \n\n> 不使用工业用水。\n> 没有燃气轮机，也没有现场发电。\n> 距离最近的住宅约 3 英里"
-      },
-      "ctx_done": 1,
-      "text_zh": "Riley Trettel（SpaceX 能源与数据中心开发）在昨天的 Cochise 数据中心会议上。 \n他声称该项目将实现：\n- 在项目生命周期内，Sulphur Springs 会员的住宅电费可享受 40% 的折扣\n- 每年向 SSVEC 基金会捐赠 5,300 万美元，用于教育和社区\n- 每年为Sulphur Springs提供1.9亿美元的额外资本，用于项目或返还给会员\n- 每年为 AEPCO 及其成员提供 2 亿美元。其中约 1 亿美元用于Sulphur Springs\n- 价值 36 亿美元的新电线，由 SpaceX 支付并交给合作社。合作社不承担任何债务\n- 每年征收 30 至 1 亿美元的新财产税，并将其他所有县的财产税削减 20%\n- 一次性 2.5 亿美元的销售税。他说这可以偿还监狱保证金并为治安官、消防区和医院提供资金\n- 该项目投资500亿美元\n- 1,000 个永久性工作岗位和 5,000 个建筑工作岗位\n- 没有工业用水。每年大约相当于 20-30 个家庭的工作人员用水和维护用水\n- 现场没有燃气轮机和发电厂。计算机从合作电网购买电力\n- 暗天空照明，指向地面\n- 冷却设备距离任何邻近的地产红线或公共道路超过 1,500 英尺\n该项目显然对该地区非常有利。\n视频"
     }
   ]
 }
