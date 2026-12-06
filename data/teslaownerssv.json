@@ -1,8 +1,412 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-06T02:16:04Z",
+  "updated_at": "2026-12-06T11:40:02Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Starlink is offering Tesla owners in the US and Canada a special holiday bundle through December 31, 2026.\n\nStarlink Mini V1 is available for $99 in the US or $149 CAD in Canada.\n\nThe bundle includes one free month of Roam Unlimited service, valued at $175.\n\nBuyers also receive a https://t.co/sibOv7CEy9",
+      "link": "https://x.com/teslaownersSV/status/2129537886404186550",
+      "date": "Sun Dec 06 11:26:11 +0000 2026",
+      "tweet_id": "2129537886404186550",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2jY9caIAA60vL.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2jY9caIAA60vL.jpg?format=jpg&name=large",
+          "local": "2129537886404186550_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2jY9caIAA60vL.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2jY9caIAA60vL.jpg?format=jpg&name=large",
+          "local": "2129537886404186550_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Starlink 为美国和加拿大的 Tesla 车主提供截至 2026 年 12 月 31 日的特别假期套餐。\n\nStarlink Mini V1 在美国的售价为 99 美元，在加拿大的售价为 149 加元。\n\n该捆绑包包括一个月免费的 Roam Unlimited 服务，价值 175 美元。\n\n买家还会收到 https://t.co/sibOv7CEy9"
+    },
+    {
+      "text": "Elon's SpaceX tour, 2010. Even the VPs worked in cubes.\n\nVideo: @SpaceX https://t.co/h7RSjoxIJB",
+      "link": "https://x.com/teslaownersSV/status/2129534356125348336",
+      "date": "Sun Dec 06 11:12:09 +0000 2026",
+      "tweet_id": "2129534356125348336",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129534327557894144/pu/vid/avc1/1280x720/gcC7qNC7NMkitm26.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129534327557894144/pu/img/u5PsreudV08dyuVh.jpg",
+          "local": "2129534356125348336_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129534327557894144/pu/vid/avc1/1280x720/gcC7qNC7NMkitm26.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129534327557894144/pu/img/u5PsreudV08dyuVh.jpg",
+          "local": "2129534356125348336_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Elon 的 SpaceX 之旅，2010 年。就连副总裁也在立方体中工作。\n\n视频：@SpaceX https://t.co/h7RSjoxIJB"
+    },
+    {
+      "text": "Cochise County planners have recommended conditional approval of SpaceX’s proposed 747-acre data center project in Arizona.\n\nThe recommendation includes 13 conditions covering power, fire safety, water use, wildlife protection, traffic, noise, and site management.\n\nAnnual water https://t.co/Xmu1c13V4J",
+      "link": "https://x.com/teslaownersSV/status/2129522118417420504",
+      "date": "Sun Dec 06 10:23:32 +0000 2026",
+      "tweet_id": "2129522118417420504",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2VCdEbUAAaXDu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2VCdEbUAAaXDu.jpg?format=jpg&name=large",
+          "local": "2129522118417420504_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2VCdEbUAAaXDu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2VCdEbUAAaXDu.jpg?format=jpg&name=large",
+          "local": "2129522118417420504_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "科奇斯县规划者建议有条件批准 SpaceX 在亚利桑那州拟议的 747 英亩数据中心项目。\n\n该建议包括13项条件，涵盖电力、消防安全、用水、野生动物保护、交通、噪音和场地管理等。\n\n年度用水 https://t.co/Xmu1c13V4J"
+    },
+    {
+      "text": "X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybersecurity threats.\n\nThe system uses TLS 1.3 exclusively for secure connections.\n\nIt implements X25519MLKEM768, a hybrid key exchange designed to protect data https://t.co/IP5quZZy0n",
+      "link": "https://x.com/teslaownersSV/status/2129503301704237105",
+      "date": "Sun Dec 06 09:08:46 +0000 2026",
+      "tweet_id": "2129503301704237105",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg?format=jpg&name=large",
+          "local": "2129503301704237105_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg?format=jpg&name=large",
+          "local": "2129503301704237105_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "X Money 强调其后量子安全架构，以保护金融交易免受新兴网络安全威胁。\n\n该系统专门使用 TLS 1.3 进行安全连接。\n\n它实现了 X25519MLKEM768，这是一种旨在保护数据的混合密钥交换 https://t.co/IP5quZZy0n"
+    },
+    {
+      "text": "RT @teslaownersSV: I ate Kobe Beef and Wagyu at Kobe Beef Emperor Steak at Shibuya. \n\nThe best meat I’ve ever eaten. \n\nWhat do you think? h…",
+      "link": "https://x.com/teslaownersSV/status/2129497836781985908",
+      "date": "Sun Dec 06 08:47:03 +0000 2026",
+      "tweet_id": "2129497836781985908",
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：我在涩谷的神户牛肉皇帝牛排吃了神户牛肉和和牛。 \n\n我吃过的最好的肉。 \n\n你怎么认为？嗯…"
+    },
+    {
+      "text": "Elon Musk on aliens: \"We have no evidence of alien life whatsoever. Nothing, nothing, nothing. Flat damn nothing.\"\n\n@elonmusk in my 2022 interview at Giga Texas https://t.co/ODG8DTRaZk",
+      "link": "https://x.com/teslaownersSV/status/2129495634260430914",
+      "date": "Sun Dec 06 08:38:17 +0000 2026",
+      "tweet_id": "2129495634260430914",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129495615650349056/pu/vid/avc1/1280x720/bha9B7GNxVftfjWs.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129495615650349056/pu/img/v1lXH9SSWDjL841_.jpg",
+          "local": "2129495634260430914_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129495615650349056/pu/vid/avc1/1280x720/bha9B7GNxVftfjWs.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129495615650349056/pu/img/v1lXH9SSWDjL841_.jpg",
+          "local": "2129495634260430914_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克谈外星人：“我们没有任何外星生命存在的证据。什么都没有，什么都没有。什么都没有。”\n\n@elonmusk 在我 2022 年在 Giga Texas 的采访中 https://t.co/ODG8DTRaZk"
+    },
+    {
+      "text": "Starlink nearly doubled its consumer subscriber base in the past year, reaching 13.6 million customers by the end of Q3 2026, while average revenue per user (ARPU) fell 17%.\n\nConsumer subscribers increased from 7.2 million to 13.6 million, while monthly ARPU dropped from $83 to https://t.co/HaoMLAHeaB",
+      "link": "https://x.com/teslaownersSV/status/2129490463837299002",
+      "date": "Sun Dec 06 08:17:45 +0000 2026",
+      "tweet_id": "2129490463837299002",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY14F5JawAACTG9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY14F5JawAACTG9.jpg?format=jpg&name=large",
+          "local": "2129490463837299002_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY14F5JawAACTG9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY14F5JawAACTG9.jpg?format=jpg&name=large",
+          "local": "2129490463837299002_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Starlink 的消费者用户群在过去一年几乎翻了一番，到 2026 年第三季度末达到 1360 万客户，而每用户平均收入 (ARPU) 下降了 17%。\n\n消费者订阅者从 720 万增加到 1,360 万，而每月 ARPU 从 83 美元下降到 https://t.co/HaoMLAHeaB"
+    },
+    {
+      "text": "Colossus 2 is the largest AI data center in the world.\n\n1,246 MW of IT power, ahead of Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW.\n\nSource: Epoch AI\nhttps://t.co/V2dWpy4y5P https://t.co/76SLVj0X20",
+      "link": "https://x.com/teslaownersSV/status/2129482666055434367",
+      "date": "Sun Dec 06 07:46:46 +0000 2026",
+      "tweet_id": "2129482666055434367",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1xM1dXAAA0L0f.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1xM1dXAAA0L0f.jpg?format=jpg&name=large",
+          "local": "2129482666055434367_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1xM1dXAAA0L0f.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1xM1dXAAA0L0f.jpg?format=jpg&name=large",
+          "local": "2129482666055434367_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Colossus 2 是世界上最大的人工智能数据中心。\n\nIT 电力为 1,246 兆瓦，领先于亚马逊新卡莱尔园区的 1,037 兆瓦和 OpenAI 的 Stargate Abilene 的 824 兆瓦。\n\n来源：纪元人工智能\nhttps://t.co/V2dWpy4y5P https://t.co/76SLVj0X20"
+    },
+    {
+      "text": "Driving a Tesla will forever change your life. \n\nThere is nothing like it and you won’t ever want something else.",
+      "link": "https://x.com/teslaownersSV/status/2129480928565342243",
+      "date": "Sun Dec 06 07:39:51 +0000 2026",
+      "tweet_id": "2129480928565342243",
+      "ctx_done": 1,
+      "text_zh": "驾驶特斯拉将永远改变您的生活。 \n\n没有什么比它更好的了，你永远不会想要别的东西。"
+    },
+    {
+      "text": "Gwynne Shotwell on Starlink vs the government's own network:\n\n\"It should not be used in the kill chain, and it was being misused in the kill chain.\"\n\nVideo: @RonaldReagan https://t.co/0ZHmrnwldq",
+      "link": "https://x.com/teslaownersSV/status/2129473789255631282",
+      "date": "Sun Dec 06 07:11:29 +0000 2026",
+      "tweet_id": "2129473789255631282",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129473750760292352/pu/vid/avc1/1280x720/SDhYYnc_yckLEKY6.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129473750760292352/pu/img/67vH-NN0t6S9eASP.jpg",
+          "local": "2129473789255631282_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129473750760292352/pu/vid/avc1/1280x720/SDhYYnc_yckLEKY6.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129473750760292352/pu/img/67vH-NN0t6S9eASP.jpg",
+          "local": "2129473789255631282_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "格温·肖特韦尔 (Gwynne Shotwell) 谈论星链与政府自己的网络：\n\n“它不应该在杀伤链中使用，而且它在杀伤链中被滥用了。”\n\n视频：@RonaldReagan https://t.co/0ZHmrnwldq"
+    },
+    {
+      "text": "Gwynne Shotwell on the FAA:\n\n\"We know more about rockets and trajectories and technology and even safety than the branch of the FAA that regulates us.\"\n\nVideo: @RonaldReagan https://t.co/5AheW2kzVK",
+      "link": "https://x.com/teslaownersSV/status/2129473772172230888",
+      "date": "Sun Dec 06 07:11:25 +0000 2026",
+      "tweet_id": "2129473772172230888",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129473740589187072/pu/vid/avc1/1280x720/mYkwey3hp5qzzJJB.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129473740589187072/pu/img/pbAjQwsfpW966jG6.jpg",
+          "local": "2129473772172230888_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129473740589187072/pu/vid/avc1/1280x720/mYkwey3hp5qzzJJB.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129473740589187072/pu/img/pbAjQwsfpW966jG6.jpg",
+          "local": "2129473772172230888_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "格温·肖特韦尔 (Gwynne Shotwell) 对美国联邦航空管理局 (FAA) 的评价：\n\n“我们比监管我们的美国联邦航空局部门更了解火箭、弹道、技术甚至安全。”\n\n视频：@RonaldReagan https://t.co/5AheW2kzVK"
+    },
+    {
+      "text": "Gwynne Shotwell on every \"you'll never\" SpaceX was told:\n\n\"You'll never be able to carry humans, bullshit, that was the whole reason SpaceX was started, right?\"\n\nVideo: @RonaldReagan https://t.co/Itx1KzksJz",
+      "link": "https://x.com/teslaownersSV/status/2129471734919147654",
+      "date": "Sun Dec 06 07:03:19 +0000 2026",
+      "tweet_id": "2129471734919147654",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129471693982711808/pu/vid/avc1/1280x720/IQzrTcpCrsKGnbGt.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129471693982711808/pu/img/Vykeu5REOHgAx4hd.jpg",
+          "local": "2129471734919147654_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129471693982711808/pu/vid/avc1/1280x720/IQzrTcpCrsKGnbGt.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129471693982711808/pu/img/Vykeu5REOHgAx4hd.jpg",
+          "local": "2129471734919147654_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "格温·肖特韦尔 (Gwynne Shotwell) 在谈到每一个“你永远不会”的 SpaceX 时都被告知：\n\n“你永远无法载人，废话，这就是 SpaceX 成立的全部原因，对吧？”\n\n视频：@RonaldReagan https://t.co/Itx1KzksJz"
+    },
+    {
+      "text": "What's the first job you'd give Elon's Optimus?\n\nhttps://t.co/RsqTYDIqrG",
+      "link": "https://x.com/teslaownersSV/status/2129457060362305920",
+      "date": "Sun Dec 06 06:05:01 +0000 2026",
+      "tweet_id": "2129457060362305920",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Elon Musk on why Optimus is so hard:\n\n\"It's quite easy to do a demo... but to actually have a robot that can work in the real world without engineers babysitting it... It's a super hard problem.\"\n\n\"Scaling manufacturing for Optimus is at least 10 times harder than designing https://t.co/LAyeKjJWUf",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
+            "local": "2129457060362305920q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
+            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
+            "local": "2129457060362305920q_1.jpg"
+          }
+        ],
+        "text_zh": "埃隆·马斯克 (Elon Musk) 解释了擎天柱为何如此困难：\n\n“做一个演示很容易……但要真正拥有一个可以在现实世界中工作而无需工程师照顾的机器人……这是一个非常困难的问题。”\n\n“扩大 Optimus 的制造规模至少比设计困难 10 倍 https://t.co/LAyeKjJWUf"
+      },
+      "ctx_done": 1,
+      "text_zh": "你给埃隆的擎天柱的第一份工作是什么？\n\nhttps://t.co/RsqTYDIqrG"
+    },
+    {
+      "text": "Gwynne Shotwell on @elonmusk in 2008: three failed launches, out of money, Tesla in a rough spot. Six weeks later, Falcon 1 reached orbit.\n\n\"Little companies, please keep your backbone. Develop that thick skin on your back.\"\n\nVideo: @RonaldReagan https://t.co/5Z1zfWctqL",
+      "link": "https://x.com/teslaownersSV/status/2129453758258057602",
+      "date": "Sun Dec 06 05:51:53 +0000 2026",
+      "tweet_id": "2129453758258057602",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129453710937866240/pu/vid/avc1/1280x720/f0kXrLJaqL4bn40p.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129453710937866240/pu/img/cDfupQGc35bh2pHG.jpg",
+          "local": "2129453758258057602_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129453710937866240/pu/vid/avc1/1280x720/f0kXrLJaqL4bn40p.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129453710937866240/pu/img/cDfupQGc35bh2pHG.jpg",
+          "local": "2129453758258057602_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2008 年，格温·肖特韦尔 (Gwynne Shotwell) 在 @elonmusk 上表示：三次发射失败、资金短缺，特斯拉陷入困境。六周后，猎鹰一号进入轨道。\n\n“小公司，请保持你的骨气，把你背上的厚脸皮练好。”\n\n视频：@RonaldReagan https://t.co/5Z1zfWctqL"
+    },
+    {
+      "text": "BREAKING: Jamie Dimon on SpaceX President Gwynne Shotwell \"Honored to be up on stage with a woman who runs one of the greatest companies I've ever seen.\"\n\nAt the Reagan National Defense Forum. https://t.co/myJOk23tVd",
+      "link": "https://x.com/teslaownersSV/status/2129451431782662347",
+      "date": "Sun Dec 06 05:42:39 +0000 2026",
+      "tweet_id": "2129451431782662347",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1UEjGbQAEt6DP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1UEjGbQAEt6DP.jpg?format=jpg&name=large",
+          "local": "2129451431782662347_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1UnQkacAAJkYM.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1UnQkacAAJkYM.jpg?format=jpg&name=large",
+          "local": "2129451431782662347_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1UEjGbQAEt6DP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1UEjGbQAEt6DP.jpg?format=jpg&name=large",
+          "local": "2129451431782662347_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY1UnQkacAAJkYM.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY1UnQkacAAJkYM.jpg?format=jpg&name=large",
+          "local": "2129451431782662347_3.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "muskonomy",
+        "text": "🚨BREAKING: SpaceX's Gwynne Shotwell and Jamie Dimon on Building America\n\nSpaceX President Gwynne Shotwell and JPMorgan CEO Jamie Dimon talk national security, regulation and supply chains at the Reagan National Defense Forum.\n\nChapters:\n0:00 ~ Economy and national security\n1:15 https://t.co/mWSIhmFsiT",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2129442650269085696/vid/avc1/1920x1080/CivxkhzqqJhKTOBc.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129442650269085696/img/n_EwsQazxT8c0Llf.jpg",
+            "local": "2129451431782662347q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2129442650269085696/vid/avc1/1920x1080/CivxkhzqqJhKTOBc.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129442650269085696/img/n_EwsQazxT8c0Llf.jpg",
+            "local": "2129451431782662347q_1.jpg"
+          }
+        ],
+        "text_zh": "🚨突发新闻：SpaceX 的格温·肖特韦尔 (Gwynne Shotwell) 和杰米·戴蒙 (Jamie Dimon) 谈建设美国\n\nSpaceX 总裁格温·肖特韦尔 (Gwynne Shotwell) 和摩根大通首席执行官杰米·戴蒙 (Jamie Dimon) 在里根国防论坛上讨论国家安全、监管和供应链。\n\n章节：\n0:00 ~ 经济与国家安全\n1:15 https://t.co/mWSIhmFsiT"
+      },
+      "ctx_done": 1,
+      "text_zh": "突发新闻：杰米·戴蒙 (Jamie Dimon) 谈 SpaceX 总裁格温·肖特韦尔 (Gwynne Shotwell) “很荣幸能与一位经营着我见过的最伟大公司之一的女性一起登上舞台。”\n\n在里根国防论坛上。 https://t.co/myJOk23tVd"
+    },
+    {
+      "text": "🚨BREAKING: SpaceX's Gwynne Shotwell and Jamie Dimon on Building America\n\nSpaceX President Gwynne Shotwell and JPMorgan CEO Jamie Dimon talk national security, regulation and supply chains at the Reagan National Defense Forum.\n\nChapters:\n0:00 ~ Economy and national security\n1:15 https://t.co/mWSIhmFsiT",
+      "link": "https://x.com/muskonomy/status/2129449474913341748",
+      "date": "Sun Dec 06 05:34:52 +0000 2026",
+      "tweet_id": "2129449474913341748",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129442650269085696/vid/avc1/1920x1080/CivxkhzqqJhKTOBc.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129442650269085696/img/n_EwsQazxT8c0Llf.jpg",
+          "local": "2129449474913341748_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129442650269085696/vid/avc1/1920x1080/CivxkhzqqJhKTOBc.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129442650269085696/img/n_EwsQazxT8c0Llf.jpg",
+          "local": "2129449474913341748_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🚨突发新闻：SpaceX 的格温·肖特韦尔 (Gwynne Shotwell) 和杰米·戴蒙 (Jamie Dimon) 谈建设美国\n\nSpaceX 总裁格温·肖特韦尔 (Gwynne Shotwell) 和摩根大通首席执行官杰米·戴蒙 (Jamie Dimon) 在里根国防论坛上讨论国家安全、监管和供应链。\n\n章节：\n0:00 ~ 经济与国家安全\n1:15 https://t.co/mWSIhmFsiT"
+    },
+    {
+      "text": "Mars won't just need rockets. It will need everything, from heavy industry to the corner pizza shop.\n\n\"There's going to be an explosion of entrepreneurial opportunity, because Mars will need everything from iron foundries to pizza joints.\"\n\n@elonmusk at SXSW, 2018\n\nVideo: @sxsw https://t.co/JEhK7sNZEw",
+      "link": "https://x.com/teslaownersSV/status/2129412882374758730",
+      "date": "Sun Dec 06 03:09:28 +0000 2026",
+      "tweet_id": "2129412882374758730",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129412859943583744/pu/vid/avc1/1280x720/XjchqaxiCF8kZK65.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129412859943583744/pu/img/0jcqmSMUGKzcFkUg.jpg",
+          "local": "2129412882374758730_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129412859943583744/pu/vid/avc1/1280x720/XjchqaxiCF8kZK65.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129412859943583744/pu/img/0jcqmSMUGKzcFkUg.jpg",
+          "local": "2129412882374758730_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "火星不仅仅需要火箭。它需要一切，从重工业到街角的披萨店。\n\n“创业机会将会激增，因为火星将需要从铸铁厂到披萨店的一切。”\n\n@elonmusk 在 SXSW，2018\n\n视频：@sxsw https://t.co/JEhK7sNZEw"
+    },
+    {
+      "text": "On this day in 2018: A Falcon 9 booster lost its grid fin hydraulic pump on the way home and started spinning over the ocean.\n\nThe engines stopped the spin just in time, and it landed intact in the water.\n\nToday, Falcon boosters have landed more than 680 times.\n\nVideo: @elonmusk https://t.co/WQNOLoeVw8",
+      "link": "https://x.com/teslaownersSV/status/2129407104838512967",
+      "date": "Sun Dec 06 02:46:30 +0000 2026",
+      "tweet_id": "2129407104838512967",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129407086383513600/pu/vid/avc1/1280x720/4DnXwG5wgxBsoBXu.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129407086383513600/pu/img/G8WoEMtkUQX2veig.jpg",
+          "local": "2129407104838512967_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129407086383513600/pu/vid/avc1/1280x720/4DnXwG5wgxBsoBXu.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129407086383513600/pu/img/G8WoEMtkUQX2veig.jpg",
+          "local": "2129407104838512967_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2018 年的今天：一架猎鹰 9 号助推器在返航途中失去了网格翅片液压泵，并开始在海上旋转。\n\n发动机及时停止了旋转，它完好无损地降落在水中。\n\n如今，猎鹰助推器已着陆超过 680 次。\n\n视频：@elonmusk https://t.co/WQNOLoeVw8"
+    },
     {
       "text": "RT @teslaownersSV: I ate Kobe Beef and Wagyu at Kobe Beef Emperor Steak at Shibuya. \n\nThe best meat I’ve ever eaten. \n\nWhat do you think? h…",
       "link": "https://x.com/teslaownersSV/status/2129393060673130956",
@@ -3907,413 +4311,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "我们将在接下来的 24 小时内赠送 5 份 Tesla 节日礼物，如果该帖子获得 420 次转发，那么还有 12 个人将获得一个月的 FSD。\n\n如何进入：\n1. 在 X 上关注我们。\n2. 重新发布此内容。 \n3. 回复您驾驶的车辆。\n\n截止时间为美国东部时间 12 月 1 日星期二中午 12 点。 X 周二现场抽签获胜者 https://t.co/oSmC8l6Es5"
-    },
-    {
-      "text": "One ring. \n\nTesla Key 🔑, Payments 💳, and Health 💪🏼\n\nUse code BLACK20 for 20% off 💸\n\nShop ➡️  https://t.co/eZ6lODpsWS https://t.co/rDYkhniiwk",
-      "link": "https://x.com/teslaownersSV/status/2127424779380535613",
-      "date": "Mon Nov 30 15:29:27 +0000 2026",
-      "tweet_id": "2127424779380535613",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127423953417240576/vid/avc1/1280x720/7AeQ7NEirxhFrq8T.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127423953417240576/img/nO1pbvY4zsdobgmv.jpg",
-          "local": "2127424779380535613_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127423953417240576/vid/avc1/1280x720/7AeQ7NEirxhFrq8T.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127423953417240576/img/nO1pbvY4zsdobgmv.jpg",
-          "local": "2127424779380535613_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "一环。 \n\nTesla 钥匙 🔑、支付 💳 和健康 💪🏼\n\n使用优惠码 BLACK20 可享受 20% 折扣 💸\n\n商店➡️ https://t.co/eZ6lODpsWS https://t.co/rDYkhniiwk"
-    },
-    {
-      "text": "RT @teslaownersSV: Top 5 reasons the Rokid Spatial AR glasses make a great holiday gift (or a gift to yourself) 🎁\n\n🔥 Holiday Sale: $359 (re…",
-      "link": "https://x.com/teslaownersSV/status/2127423628493127947",
-      "date": "Mon Nov 30 15:24:53 +0000 2026",
-      "tweet_id": "2127423628493127947",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：Rokid Spatial AR 眼镜成为一份很棒的节日礼物（或给自己的礼物）的 5 大理由🎁\n\n🔥 假日促销：$359（重新…"
-    },
-    {
-      "text": "RT @tesla_shonan: まだX-Takeover JAPANは終わらない🐧 https://t.co/kVskB11Tpf",
-      "link": "https://x.com/teslaownersSV/status/2127374156962668661",
-      "date": "Mon Nov 30 12:08:18 +0000 2026",
-      "tweet_id": "2127374156962668661",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=large",
-          "local": "2127374156962668661_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=large",
-          "local": "2127374156962668661_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @tesla_shonan：X-Takeover JAPAN 尚未结束 🐧 https://t.co/kVskB11Tpf"
-    },
-    {
-      "text": "The Tesla Familt is global @darenyoong @TeslaClubAT https://t.co/ogLaCQYIH0",
-      "link": "https://x.com/teslaownersSV/status/2127356343011127632",
-      "date": "Mon Nov 30 10:57:31 +0000 2026",
-      "tweet_id": "2127356343011127632",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXjTzQXIAA4G7T.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXjTzQXIAA4G7T.jpg?format=jpg&name=large",
-          "local": "2127356343011127632_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXjTzQXIAA4G7T.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXjTzQXIAA4G7T.jpg?format=jpg&name=large",
-          "local": "2127356343011127632_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉家族是全球性的 @darenyoong @TeslaClubAT https://t.co/ogLaCQYIH0"
-    },
-    {
-      "text": "Tokyo doesn’t disappoint https://t.co/82z84Ac0Pg",
-      "link": "https://x.com/teslaownersSV/status/2127356177205928069",
-      "date": "Mon Nov 30 10:56:51 +0000 2026",
-      "tweet_id": "2127356177205928069",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127356140283449344/vid/avc1/720x1280/V0Ei2jEtcWv8_73L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127356140283449344/img/ieYnXesBdT56Q2jt.jpg",
-          "local": "2127356177205928069_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127356140283449344/vid/avc1/720x1280/V0Ei2jEtcWv8_73L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127356140283449344/img/ieYnXesBdT56Q2jt.jpg",
-          "local": "2127356177205928069_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "东京不会让人失望 https://t.co/82z84Ac0Pg"
-    },
-    {
-      "text": "まだX-Takeover JAPANは終わらない🐧 https://t.co/kVskB11Tpf",
-      "link": "https://x.com/tesla_shonan/status/2127340987953664238",
-      "date": "Mon Nov 30 09:56:30 +0000 2026",
-      "tweet_id": "2127340987953664238",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=large",
-          "local": "2127340987953664238_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXVWY4boAAGVgT.jpg?format=jpg&name=large",
-          "local": "2127340987953664238_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "X-Takeover JAPAN 尚未结束🐧 https://t.co/kVskB11Tpf"
-    },
-    {
-      "text": "Senso-Ji Temple https://t.co/zyBb5SdMnD",
-      "link": "https://x.com/teslaownersSV/status/2127340375899881847",
-      "date": "Mon Nov 30 09:54:04 +0000 2026",
-      "tweet_id": "2127340375899881847",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQlWcAAqCdB.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQlWcAAqCdB.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQoWQAECUnn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQoWQAECUnn.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQsXQAAAxTP.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQsXQAAAxTP.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQlWcAAqCdB.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQlWcAAqCdB.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQoWQAECUnn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQoWQAECUnn.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXUyQsXQAAAxTP.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXUyQsXQAAAxTP.jpg?format=jpg&name=large",
-          "local": "2127340375899881847_5.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "浅草寺 https://t.co/zyBb5SdMnD"
-    },
-    {
-      "text": "Ran into @insta360 retail store in Tokyo. \n\nThey make the best camera gear hands down. https://t.co/iKgOaeG7T7",
-      "link": "https://x.com/teslaownersSV/status/2127337803789091053",
-      "date": "Mon Nov 30 09:43:51 +0000 2026",
-      "tweet_id": "2127337803789091053",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127337728333262848/vid/avc1/720x1280/gt0R_ENOMQwEcie2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127337728333262848/img/SGRL0AdEGBagMr-T.jpg",
-          "local": "2127337803789091053_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127337728333262848/vid/avc1/720x1280/gt0R_ENOMQwEcie2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127337728333262848/img/SGRL0AdEGBagMr-T.jpg",
-          "local": "2127337803789091053_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "跑进了东京的 @insta360 零售店。 \n\n他们毫无疑问地制造出最好的相机装备。 https://t.co/iKgOaeG7T7"
-    },
-    {
-      "text": "Thank you @TeslaClubAT @darenyoong for taking time out of your day to come on our Pokémon adventures. https://t.co/IGhb5i7v6Y",
-      "link": "https://x.com/teslaownersSV/status/2127324937514107051",
-      "date": "Mon Nov 30 08:52:43 +0000 2026",
-      "tweet_id": "2127324937514107051",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXGv-9XMAEzbWR.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXGv-9XMAEzbWR.jpg?format=jpg&name=large",
-          "local": "2127324937514107051_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYXGv-9XMAEzbWR.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYXGv-9XMAEzbWR.jpg?format=jpg&name=large",
-          "local": "2127324937514107051_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "感谢@TeslaClubAT @darenyoong 抽出时间来参加我们的神奇宝贝冒险。 https://t.co/IGhb5i7v6Y"
-    },
-    {
-      "text": "RT @teslaownersSV: TED's Chris Anderson on @elonmusk: \"The world's most remarkable living entrepreneur.\" https://t.co/t6btba3xJi",
-      "link": "https://x.com/teslaownersSV/status/2127294893248962806",
-      "date": "Mon Nov 30 06:53:20 +0000 2026",
-      "tweet_id": "2127294893248962806",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
-          "local": "2127294893248962806_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
-          "local": "2127294893248962806_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：TED 的 Chris Anderson 在 @elonmusk 上：“世界上最杰出的在世企业家。” https://t.co/t6btba3xJi"
-    },
-    {
-      "text": "TED's Chris Anderson on @elonmusk: \"The world's most remarkable living entrepreneur.\" https://t.co/t6btba3xJi",
-      "link": "https://x.com/teslaownersSV/status/2127251269194547346",
-      "date": "Mon Nov 30 03:59:59 +0000 2026",
-      "tweet_id": "2127251269194547346",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
-          "local": "2127251269194547346_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127251246226542592/pu/vid/avc1/1280x720/uODWW29t8Aq03rUK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127251246226542592/pu/img/8E8JVtArDavXm9Qa.jpg",
-          "local": "2127251269194547346_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "TED 的克里斯·安德森 (Chris Anderson) 在@elonmusk 上说道：“世界上最杰出的在世企业家。” https://t.co/t6btba3xJi"
-    },
-    {
-      "text": "Jensen Huang on Elon Musk:\n\n\"As far as I know, there's only one person in the world who could do that.\"\n\n@elonmusk was quoted 18 to 24 months for a 100,000 GPU cluster. His post on Sep 2, 2024: \"From start to finish, it was done in 122 days.\"\n\nVideo: @BG2Pod, @spacexai, https://t.co/AAfzRcWj6Y",
-      "link": "https://x.com/teslaownersSV/status/2127245905665413264",
-      "date": "Mon Nov 30 03:38:40 +0000 2026",
-      "tweet_id": "2127245905665413264",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127245870441660416/pu/vid/avc1/1280x720/3uqB472tUjdcJwK1.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127245870441660416/pu/img/bkl0rGzZ1vAzO4ci.jpg",
-          "local": "2127245905665413264_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127245870441660416/pu/vid/avc1/1280x720/3uqB472tUjdcJwK1.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127245870441660416/pu/img/bkl0rGzZ1vAzO4ci.jpg",
-          "local": "2127245905665413264_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "This weekend, the @xAI team brought our Colossus 100k H100 training cluster online. From start to finish, it was done in 122 days. \n\nColossus is the most powerful AI training system in the world. Moreover, it will double in size to 200k (50k H200s) in a few months. \n\nExcellent",
-        "text_zh": "本周末，@xAI 团队将我们的 Colossus 100k H100 训练集群上线。从开始到完成，历时122天。 \n\nColossus 是世界上最强大的人工智能训练系统。此外，几个月后其规模将增加一倍，达到 200k（50k H200）。 \n\n出色的"
-      },
-      "ctx_done": 1,
-      "text_zh": "黄仁勋谈埃隆·马斯克：\n\n“据我所知，世界上只有一个人能做到这一点。”\n\n@elonmusk 引用了 100,000 个 GPU 集群需要 18 到 24 个月的时间。他在 2024 年 9 月 2 日发帖称：“从开始到结束，只用了 122 天就完成了。”\n\n视频：@BG2Pod、@spacexai、https://t.co/AAfzRcWj6Y"
-    },
-    {
-      "text": "From an old Ford dealership to Giga Texas\n\n@elonmusk at Cyber Rodeo, the Giga Texas grand opening, Apr 7 2022. Video: Tesla https://t.co/4CTNjOgRyp",
-      "link": "https://x.com/teslaownersSV/status/2127236168152498537",
-      "date": "Mon Nov 30 02:59:59 +0000 2026",
-      "tweet_id": "2127236168152498537",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127236103342006272/pu/vid/avc1/1280x720/y07PGQNDSJbgeYvP.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127236103342006272/pu/img/2GIlx1HLFq_Nhwnf.jpg",
-          "local": "2127236168152498537_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127236103342006272/pu/vid/avc1/1280x720/y07PGQNDSJbgeYvP.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127236103342006272/pu/img/2GIlx1HLFq_Nhwnf.jpg",
-          "local": "2127236168152498537_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "从旧的福特经销店到德克萨斯州超级工厂\n\n@elonmusk 在 Cyber Rodeo，Giga Texas 盛大开幕式上，2022 年 4 月 7 日。视频：Tesla https://t.co/4CTNjOgRyp"
-    },
-    {
-      "text": "Holiday light show season is here.\n\nWho's putting on a Tesla Light Show this December? Driveway, cul-de-sac, a whole row of Teslas.\n\nDrop your video below. Share yours.",
-      "link": "https://x.com/teslaownersSV/status/2127228660037902342",
-      "date": "Mon Nov 30 02:30:09 +0000 2026",
-      "tweet_id": "2127228660037902342",
-      "ctx_done": 1,
-      "text_zh": "假日灯光秀季节到了。\n\n今年 12 月谁将举办特斯拉灯光秀？车道、死胡同、一整排特斯拉。\n\n将您的视频放在下面。分享你的。"
-    },
-    {
-      "text": "What does a Typical Tesla store in Japan look like? https://t.co/wfi6IhZJp9",
-      "link": "https://x.com/teslaownersSV/status/2127224238759428344",
-      "date": "Mon Nov 30 02:12:35 +0000 2026",
-      "tweet_id": "2127224238759428344",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127223066325307392/vid/avc1/720x1280/Sj1nOwgBDsshwzL8.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127223066325307392/img/oE4iplwpZR8TP-1w.jpg",
-          "local": "2127224238759428344_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127223066325307392/vid/avc1/720x1280/Sj1nOwgBDsshwzL8.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127223066325307392/img/oE4iplwpZR8TP-1w.jpg",
-          "local": "2127224238759428344_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Visiting the Tesla Store in Yokohama https://t.co/FHXc937HTY",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
-            "local": "2127224238759428344q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HYVp7jSWEAAQx9_.jpg?format=jpg&name=large",
-            "local": "2127224238759428344q_1.jpg"
-          }
-        ],
-        "text_zh": "参观横滨特斯拉专卖店 https://t.co/FHXc937HTY"
-      },
-      "ctx_done": 1,
-      "text_zh": "日本典型的特斯拉商店是什么样的？ https://t.co/wfi6IhZJp9"
-    },
-    {
-      "text": "RT @darenyoong: What does the future of X Takeover—and the broader Muskonomy—look like from the inside? ⚡🚀\n\nRight after X Takeover Japan 20…",
-      "link": "https://x.com/teslaownersSV/status/2127223343426502842",
-      "date": "Mon Nov 30 02:09:01 +0000 2026",
-      "tweet_id": "2127223343426502842",
-      "ctx_done": 1,
-      "text_zh": "RT @darenyoong：从内部来看，X Takeover 以及更广泛的 Muskonomy 的未来是什么样的？ ⚡🚀\n\nX Takeover Japan 20 之后……"
-    },
-    {
-      "text": "What does the future of X Takeover—and the broader Muskonomy—look like from the inside? ⚡🚀\n\nRight after X Takeover Japan 2026 in Yokohama, I sat down with @teslaownersSV Founder &amp; President John Stringer and VP Kelvin Gee—the builders behind the world's largest Tesla community https://t.co/DuOButdmAt",
-      "link": "https://x.com/darenyoong/status/2127223263231357386",
-      "date": "Mon Nov 30 02:08:42 +0000 2026",
-      "tweet_id": "2127223263231357386",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127221056650027008/vid/avc1/1920x1080/vvUG9rx1C62j9qHL.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127221056650027008/img/anxQIUuEY0XX7U99.jpg",
-          "local": "2127223263231357386_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127221056650027008/vid/avc1/1920x1080/vvUG9rx1C62j9qHL.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127221056650027008/img/anxQIUuEY0XX7U99.jpg",
-          "local": "2127223263231357386_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "从内部来看，X Takeover 以及更广泛的 Muskonomy 的未来是什么样的？ ⚡🚀\n\n在横滨举行的 2026 年 X Takeover Japan 会议结束后，我与 @teslaownersSV 创始人兼总裁 John Stringer 和副总裁 Kelvin Gee 坐下来，他们是世界上最大的 Tesla 社区背后的建设者 https://t.co/DuOButdmAt"
-    },
-    {
-      "text": "Elon Musk on combining SpaceX and Tesla:\n\n\"But I do think there's a lot of merit to combining the companies.\"\n\n@elonmusk on the SpaceX Q3 2026 earnings call.\n\nhttps://t.co/NSjJNPQgh3 https://t.co/F9k1EXH3LE",
-      "link": "https://x.com/teslaownersSV/status/2127223050672218185",
-      "date": "Mon Nov 30 02:07:51 +0000 2026",
-      "tweet_id": "2127223050672218185",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127223023669272576/pu/vid/avc1/1280x720/pVyydK9dOUTzVYoD.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127223023669272576/pu/img/KxJGY_GVFeoqy3I3.jpg",
-          "local": "2127223050672218185_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127223023669272576/pu/vid/avc1/1280x720/pVyydK9dOUTzVYoD.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127223023669272576/pu/img/KxJGY_GVFeoqy3I3.jpg",
-          "local": "2127223050672218185_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "JUST IN: SpaceX and Tesla are closing in on a merger that would be the biggest deal ever, and it could come before the end of the year, WSJ reports.\n\nIndependent committees at both companies are negotiating. @elonmusk has said he can't be in the discussions because he leads both.",
-        "text_zh": "据《华尔街日报》报道，SpaceX 和特斯拉即将完成合并，这将是有史以来最大的交易，可能会在今年年底前完成。\n\n两家公司的独立委员会正在进行谈判。 @elonmusk 表示他不能参加讨论，因为他领导着这两项讨论。"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克谈 SpaceX 和特斯拉的合并：\n\n“但我确实认为合并这些公司有很多好处。”\n\n@elonmusk 在 SpaceX 2026 年第三季度财报电话会议上。\n\nhttps://t.co/NSjJNPQgh3 https://t.co/F9k1EXH3LE"
     }
   ]
 }
