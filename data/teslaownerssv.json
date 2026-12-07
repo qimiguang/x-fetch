@@ -1,8 +1,176 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-06T20:12:42Z",
+  "updated_at": "2026-12-07T02:26:09Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "RT @TheCaptainEli: I get to talk about The company we all love and to explain about TAD/FSD in Europe in national TV in Israel, live, no ce…",
+      "link": "https://x.com/teslaownersSV/status/2129762924772380958",
+      "date": "Mon Dec 07 02:20:25 +0000 2026",
+      "tweet_id": "2129762924772380958",
+      "ctx_done": 1,
+      "text_zh": "RT @TheCaptainEli：我开始谈论我们都喜欢的公司，并在以色列国家电视台现场解释欧洲的 TAD/FSD，现场直播，没有…"
+    },
+    {
+      "text": "Stay curious. Every day I’m setting up something new with Grok @bot, and it’s helping me in ways I couldn’t imagine.\n\nToday I set up my messages and phone number. I can’t wait to become more efficient and flexible.",
+      "link": "https://x.com/teslaownersSV/status/2129761012912205880",
+      "date": "Mon Dec 07 02:12:49 +0000 2026",
+      "tweet_id": "2129761012912205880",
+      "ctx_done": 1,
+      "text_zh": "保持好奇心。每天我都在用 Grok @bot 设置一些新的东西，它以我无法想象的方式帮助我。\n\n今天我设置了我的消息和电话号码。我迫不及待地想变得更加高效和灵活。"
+    },
+    {
+      "text": "Ride along inside the new Tesla Roadster.\n\n0-60, the kickflip and the ramp, filmed by the car's own cameras. https://t.co/0ghumHwjvq",
+      "link": "https://x.com/teslaownersSV/status/2129753983766147332",
+      "date": "Mon Dec 07 01:44:53 +0000 2026",
+      "tweet_id": "2129753983766147332",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129753925280755712/vid/avc1/1920x1080/t84aEmBFHWke1rlA.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129753925280755712/img/kdU6VTLOkm60w1WK.jpg",
+          "local": "2129753983766147332_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129753925280755712/vid/avc1/1920x1080/t84aEmBFHWke1rlA.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129753925280755712/img/kdU6VTLOkm60w1WK.jpg",
+          "local": "2129753983766147332_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "乘坐新款 Tesla Roadster。\n\n0-60，kickflip 和坡道，由汽车自己的摄像机拍摄。 https://t.co/0ghumHwjvq"
+    },
+    {
+      "text": "I’ve tried all the AIs. \n\nGrok @bot is by far the best and most truthful/ resourceful.",
+      "link": "https://x.com/teslaownersSV/status/2129749856323530906",
+      "date": "Mon Dec 07 01:28:29 +0000 2026",
+      "tweet_id": "2129749856323530906",
+      "ctx_done": 1,
+      "text_zh": "我已经尝试了所有的AI。 \n\nGrok @bot 是迄今为止最好、最真实/足智多谋的。"
+    },
+    {
+      "text": "RT @teslaownersSV: I visited the redesigned Tesla Santana Row showroom in San Jose and filmed what is inside: the ribbon, the gold Cybercab…",
+      "link": "https://x.com/teslaownersSV/status/2129745539583688829",
+      "date": "Mon Dec 07 01:11:20 +0000 2026",
+      "tweet_id": "2129745539583688829",
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：我参观了位于圣何塞重新设计的 Tesla Santana Row 展厅，并拍摄了里面的东西：丝带、金色 Cyber​​cab……"
+    },
+    {
+      "text": "RT @teslaownersSV: New photos of the Santana Row Concept store with FSD simulator and Tesla assist booth. https://t.co/ss98qMKkN7",
+      "link": "https://x.com/teslaownersSV/status/2129720219136585860",
+      "date": "Sun Dec 06 23:30:43 +0000 2026",
+      "tweet_id": "2129720219136585860",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY4NO95aUAEIgTA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY4NO95aUAEIgTA.jpg?format=jpg&name=large",
+          "local": "2129720219136585860_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HY4NO95aUAEIgTA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HY4NO95aUAEIgTA.jpg?format=jpg&name=large",
+          "local": "2129720219136585860_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "I visited the redesigned Tesla Santana Row showroom in San Jose and filmed what is inside: the ribbon, the gold Cybercab, Tesla Assist, and the FSD (Supervised) simulator with Reality View. \n\n0:00 Inside Tesla's redesigned Santana Row store\n0:38 The ribbon and the gold Cybercab\n2:19 Tesla Assist, the self-serve pod\n5:26 The FSD simulator and Reality View\n8:28 What this means for Tesla stores\n\n@elonmusk @aelluswamy @TeslaSI @robotaxi",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129625057043615745/img/SEL8XigS_N7RCsGW.jpg",
+            "local": "2129720219136585860q_0.jpg"
+          }
+        ],
+        "text_zh": "我参观了位于圣何塞重新设计的 Tesla Santana Row 展厅，并拍摄了里面的东西：丝带、金色 Cyber​​cab、Tesla Assist 和具有现实视图的 FSD（监督）模拟器。 \n\n0:00 特斯拉重新设计的 Santana Row 商店内部\n0:38 丝带和金色 Cybercab\n2:19 Tesla Assist，自助服务舱\n5:26 FSD 模拟器和现实视图\n8:28 这对特斯拉商店意味着什么\n\n@elonmusk @aelluswamy @TeslaSI @robotaxi"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：Santana Row 概念店的新照片，配有 FSD 模拟器和特斯拉辅助展位。 https://t.co/ss98qMKkN7"
+    },
+    {
+      "text": "My 2026 X wrapped by @grok",
+      "link": "https://x.com/teslaownersSV/status/2129710121932763464",
+      "date": "Sun Dec 06 22:50:35 +0000 2026",
+      "tweet_id": "2129710121932763464",
+      "quoted": {
+        "user": "mike_rosinsky",
+        "text": "My 2026 X wrapped by @grok",
+        "text_zh": "我的 2026 X 由 @grok 包裹"
+      },
+      "ctx_done": 1,
+      "text_zh": "我的 2026 X 由 @grok 包裹"
+    },
+    {
+      "text": "In August 2020 Bill Gates wrote that electric vehicles will probably never be a practical solution for 18-wheelers.\n\n@elonmusk's reply: \"He has no clue.\"\n\nToday the Tesla Semi is in high-volume production, in a factory built for 50,000 a year.\n\nVideo: @Tesla_Semi https://t.co/CHOiU7o2kU",
+      "link": "https://x.com/teslaownersSV/status/2129688556750672376",
+      "date": "Sun Dec 06 21:24:54 +0000 2026",
+      "tweet_id": "2129688556750672376",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129688526010675201/pu/vid/avc1/1280x720/gr1v8snNQ9D8L3Sw.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129688526010675201/pu/img/I7RovK_bJudHiwiT.jpg",
+          "local": "2129688556750672376_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2129688526010675201/pu/vid/avc1/1280x720/gr1v8snNQ9D8L3Sw.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129688526010675201/pu/img/I7RovK_bJudHiwiT.jpg",
+          "local": "2129688556750672376_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2020 年 8 月，比尔·盖茨 (Bill Gates) 写道，电动汽车可能永远不会成为 18 轮汽车的实用解决方案。\n\n@elonmusk 的回复：“他不知道。”\n\n如今，Tesla Semi 已在一家年产能 50,000 辆的工厂进行大批量生产。\n\n视频：@Tesla_Semi https://t.co/CHOiU7o2kU"
+    },
+    {
+      "text": "Tesla Roadster arrives at Starbase  https://t.co/k952mZwMbf",
+      "link": "https://x.com/teslaownersSV/status/2129684636578283587",
+      "date": "Sun Dec 06 21:09:19 +0000 2026",
+      "tweet_id": "2129684636578283587",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129677012771966976/vid/avc1/1280x720/4Mvzw9u433FFG9XD.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129677012771966976/img/N47RB2O7izCknD1v.jpg",
+          "local": "2129684636578283587_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129677012771966976/vid/avc1/1280x720/4Mvzw9u433FFG9XD.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129677012771966976/img/N47RB2O7izCknD1v.jpg",
+          "local": "2129684636578283587_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla Roadster 抵达 Starbase https://t.co/k952mZwMbf"
+    },
+    {
+      "text": "Starship will get us to Mars \n\nEngineering is magic. https://t.co/vsqbZbUPRt",
+      "link": "https://x.com/teslaownersSV/status/2129679094354981231",
+      "date": "Sun Dec 06 20:47:18 +0000 2026",
+      "tweet_id": "2129679094354981231",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129678984891990016/vid/avc1/1920x1080/HITcMoXYcijmtTdN.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129678984891990016/img/QJNWKxQox_gmVla0.jpg",
+          "local": "2129679094354981231_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129678984891990016/vid/avc1/1920x1080/HITcMoXYcijmtTdN.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129678984891990016/img/QJNWKxQox_gmVla0.jpg",
+          "local": "2129679094354981231_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰将带我们前往火星 \n\n工程是魔法。 https://t.co/vsqbZbUPRt"
+    },
     {
       "text": "After Bill Gates flipped on climate, @elonmusk gave the answer he has given for years. Not denial, not panic.\n\n\"We've got at least 50 years before it's a serious issue... It's not five years.\"\n\nVideo: @theallinpod https://t.co/EOPlXNSO6F",
       "link": "https://x.com/teslaownersSV/status/2129657293432127961",
@@ -203,6 +371,19 @@
       "tweet_id": "2129598282196517240",
       "ctx_done": 1,
       "text_zh": "RT @muskonomy：🚨突发新闻：SpaceX 的格温·肖特韦尔 (Gwynne Shotwell) 和杰米·戴蒙 (Jamie Dimon) 谈建设美国\n\nSpaceX 总裁 Gwynne Shotwell 和摩根大通首席执行官 J…"
+    },
+    {
+      "text": "My 2026 X wrapped by @grok",
+      "link": "https://x.com/mike_rosinsky/status/2129586171319910906",
+      "date": "Sun Dec 06 14:38:03 +0000 2026",
+      "tweet_id": "2129586171319910906",
+      "quoted": {
+        "user": "vcoolish",
+        "text": "My 2026 X wrapped by @grok",
+        "text_zh": "我的 2026 X 由 @grok 包裹"
+      },
+      "ctx_done": 1,
+      "text_zh": "我的 2026 X 由 @grok 包裹"
     },
     {
       "text": "SpaceX says its Colossus operations are bringing major economic and community benefits to Memphis and Southaven.\n\nThe company highlights more than $30 billion in investments and 7,500+ jobs.\n\nCommunity initiatives include school renovations, STEM scholarships, food bank support, https://t.co/Oj1e3gwCeo",
@@ -461,6 +642,28 @@
       ],
       "ctx_done": 1,
       "text_zh": "格温·肖特韦尔 (Gwynne Shotwell) 在谈到每一个“你永远不会”的 SpaceX 时都被告知：\n\n“你永远无法载人，废话，这就是 SpaceX 成立的全部原因，对吧？”\n\n视频：@RonaldReagan https://t.co/Itx1KzksJz"
+    },
+    {
+      "text": "I get to talk about The company we all love and to explain about TAD/FSD in Europe in national TV in Israel, live, no censorship or editing my  own voice. https://t.co/2BHs8UAyTj",
+      "link": "https://x.com/TheCaptainEli/status/2129470452452245997",
+      "date": "Sun Dec 06 06:58:14 +0000 2026",
+      "tweet_id": "2129470452452245997",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129470331828011008/vid/avc1/816x464/q3W3sYClNtJEnJP3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129470331828011008/img/ssAp2GLC5hpX8Jq0.jpg",
+          "local": "2129470452452245997_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129470331828011008/vid/avc1/816x464/q3W3sYClNtJEnJP3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129470331828011008/img/ssAp2GLC5hpX8Jq0.jpg",
+          "local": "2129470452452245997_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我可以在以色列国家电视台现场谈论我们都喜爱的公司，并解释欧洲的 TAD/FSD，现场直播，没有审查制度，也没有编辑我自己的声音。 https://t.co/2BHs8UAyTj"
     },
     {
       "text": "What's the first job you'd give Elon's Optimus?\n\nhttps://t.co/RsqTYDIqrG",
@@ -4008,290 +4211,6 @@
       },
       "ctx_done": 1,
       "text_zh": "🤯🤯涩谷十字路口 https://t.co/CTGVGj8ffS"
-    },
-    {
-      "text": "TOSV eats series starting soon 🤪 https://t.co/5xSyunbkx2",
-      "link": "https://x.com/teslaownersSV/status/2127704179481149802",
-      "date": "Tue Dec 01 09:59:41 +0000 2026",
-      "tweet_id": "2127704179481149802",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127704127786438656/vid/avc1/720x1280/_H3qxHiQkNAFWenw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127704127786438656/img/eZ6QtPzvaLLSZh5t.jpg",
-          "local": "2127704179481149802_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127704127786438656/vid/avc1/720x1280/_H3qxHiQkNAFWenw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127704127786438656/img/eZ6QtPzvaLLSZh5t.jpg",
-          "local": "2127704179481149802_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Heaven is real. @peta https://t.co/V9k5ajKddN",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127690099177496576/vid/avc1/720x1280/2Q2cLFlWSRzSvElo.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127690099177496576/img/2kqyuv-CsvLsKCNZ.jpg",
-            "local": "2127704179481149802q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127690099177496576/vid/avc1/720x1280/2Q2cLFlWSRzSvElo.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127690099177496576/img/2kqyuv-CsvLsKCNZ.jpg",
-            "local": "2127704179481149802q_1.jpg"
-          }
-        ],
-        "text_zh": "天堂是真实的。 @peta https://t.co/V9k5ajKddN"
-      },
-      "ctx_done": 1,
-      "text_zh": "TOSV吃系列即将开始🤪 https://t.co/5xSyunbkx2"
-    },
-    {
-      "text": "RT @darenyoong: @teslaownersSV is cooking! 🔥 https://t.co/gyzg4kH8Ws",
-      "link": "https://x.com/teslaownersSV/status/2127702731670294735",
-      "date": "Tue Dec 01 09:53:56 +0000 2026",
-      "tweet_id": "2127702731670294735",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127698746855268352/vid/avc1/2160x3840/M1Y-bGjcK9luIX8L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127698746855268352/img/416mL0x4Ci8-rnJW.jpg",
-          "local": "2127702731670294735_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127698746855268352/vid/avc1/2160x3840/M1Y-bGjcK9luIX8L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127698746855268352/img/416mL0x4Ci8-rnJW.jpg",
-          "local": "2127702731670294735_1.jpg"
-        }
-      ],
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "RT @darenyoong：@teslaownersSV 正在做饭！ 🔥 https://t.co/gyzg4kH8Ws"
-    },
-    {
-      "text": "@teslaownersSV is cooking! 🔥 https://t.co/gyzg4kH8Ws",
-      "link": "https://x.com/darenyoong/status/2127699002003173563",
-      "date": "Tue Dec 01 09:39:07 +0000 2026",
-      "tweet_id": "2127699002003173563",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127698746855268352/vid/avc1/2160x3840/M1Y-bGjcK9luIX8L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127698746855268352/img/416mL0x4Ci8-rnJW.jpg",
-          "local": "2127699002003173563_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127698746855268352/vid/avc1/2160x3840/M1Y-bGjcK9luIX8L.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127698746855268352/img/416mL0x4Ci8-rnJW.jpg",
-          "local": "2127699002003173563_1.jpg"
-        }
-      ],
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "@teslaownersSV 正在做饭！ 🔥 https://t.co/gyzg4kH8Ws"
-    },
-    {
-      "text": "Heaven is real. @peta https://t.co/V9k5ajKddN",
-      "link": "https://x.com/teslaownersSV/status/2127690644789273048",
-      "date": "Tue Dec 01 09:05:54 +0000 2026",
-      "tweet_id": "2127690644789273048",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127690099177496576/vid/avc1/720x1280/2Q2cLFlWSRzSvElo.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127690099177496576/img/2kqyuv-CsvLsKCNZ.jpg",
-          "local": "2127690644789273048_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127690099177496576/vid/avc1/720x1280/2Q2cLFlWSRzSvElo.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127690099177496576/img/2kqyuv-CsvLsKCNZ.jpg",
-          "local": "2127690644789273048_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "I’m in heaven \n\nKobe Beef.",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?name=orig",
-            "local": "2127690644789273048q_0.jpg"
-          }
-        ],
-        "text_zh": "我在天堂 \n\n神户牛肉。"
-      },
-      "ctx_done": 1,
-      "text_zh": "天堂是真实的。 @peta https://t.co/V9k5ajKddN"
-    },
-    {
-      "text": "I’m in heaven \n\nKobe Beef. https://t.co/02kdQBcYPT",
-      "link": "https://x.com/teslaownersSV/status/2127686926324916251",
-      "date": "Tue Dec 01 08:51:08 +0000 2026",
-      "tweet_id": "2127686926324916251",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?format=jpg&name=large",
-          "local": "2127686926324916251_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYcP-agW0AEl74L.jpg?format=jpg&name=large",
-          "local": "2127686926324916251_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我在天堂 \n\n神户牛肉。 https://t.co/02kdQBcYPT"
-    },
-    {
-      "text": "The world’s busiest cross walk. Shibuya Crossing in Tokyo. https://t.co/7h7sf0O2v6",
-      "link": "https://x.com/teslaownersSV/status/2127676470286066167",
-      "date": "Tue Dec 01 08:09:35 +0000 2026",
-      "tweet_id": "2127676470286066167",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127675952008470528/vid/avc1/720x1280/tZURqgs4qL65XMc9.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127675952008470528/img/mpO1ZXewcxW2CGfa.jpg",
-          "local": "2127676470286066167_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127675952008470528/vid/avc1/720x1280/tZURqgs4qL65XMc9.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127675952008470528/img/mpO1ZXewcxW2CGfa.jpg",
-          "local": "2127676470286066167_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "世界上最繁忙的人行横道。东京涩谷十字路口。 https://t.co/7h7sf0O2v6"
-    },
-    {
-      "text": "Last week, we announced LINK, the first FDA approved pivotal trial for an implantable brain-computer interface in the US. Today, we’re looking for 20 participants with ALS to enroll in this trial for device control. If you or anyone you know may be interested, submit a short https://t.co/8K9lohOCeR",
-      "link": "https://x.com/neuralink/status/2127548997392826786",
-      "date": "Mon Nov 30 23:43:03 +0000 2026",
-      "tweet_id": "2127548997392826786",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127540333609197568/vid/avc1/1920x1080/hcUNnmGbuUM-q6a9.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127540333609197568/img/CoUYmNqlbU8QlBVz.jpg",
-          "local": "2127548997392826786_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127540333609197568/vid/avc1/1920x1080/hcUNnmGbuUM-q6a9.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127540333609197568/img/CoUYmNqlbU8QlBVz.jpg",
-          "local": "2127548997392826786_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "上周，我们宣布了 LINK，这是美国 FDA 批准的第一个植入式脑机接口的关键试验。今天，我们正在寻找 20 名患有 ALS 的参与者来参加这项设备控制试验。如果您或您认识的任何人可能感兴趣，请提交简短的 https://t.co/8K9lohOCeR"
-    },
-    {
-      "text": "Elon Musk on God and AI.\n\nOut tomorrow. Only in Tablet. https://t.co/Zdajgv7JgP",
-      "link": "https://x.com/tabletmag/status/2127546804564627466",
-      "date": "Mon Nov 30 23:34:20 +0000 2026",
-      "tweet_id": "2127546804564627466",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127546527870484480/vid/avc1/3840x2160/wgETbD7ceD4LZN1w.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127546527870484480/img/pvgQYCsEZfJhEb2u.jpg",
-          "local": "2127546804564627466_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127546527870484480/vid/avc1/3840x2160/wgETbD7ceD4LZN1w.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127546527870484480/img/pvgQYCsEZfJhEb2u.jpg",
-          "local": "2127546804564627466_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克谈上帝和人工智能。\n\n明天出去。仅在平板电脑中。 https://t.co/Zdajgv7JgP"
-    },
-    {
-      "text": "RT @diywrapclub: We're giving away 5 Tesla holiday gifts in the next 24 hours, and if this post hits 420 reposts, 12 more of you get a mont…",
-      "link": "https://x.com/teslaownersSV/status/2127526896724591058",
-      "date": "Mon Nov 30 22:15:14 +0000 2026",
-      "tweet_id": "2127526896724591058",
-      "ctx_done": 1,
-      "text_zh": "RT @diywrapclub：我们将在接下来的 24 小时内赠送 5 份 Tesla 节日礼物，如果这篇文章获得 420 次转发，那么另外 12 个人将获得 1 个月的奖励。"
-    },
-    {
-      "text": "We made it to 𝕏 Takeover Japan in Yokohama on 11.29.2026, and Tesla Owners Japan went all out with the Japan vibe. Lanterns, the red carpet, the whole hall decorated. @theXtakeover @TeslaOwners_JP \n\nKelvin Gee and I kick it off at the event backdrop, then I take you on a full https://t.co/m1YEHFB621",
-      "link": "https://x.com/teslaownersSV/status/2127525569932009539",
-      "date": "Mon Nov 30 22:09:58 +0000 2026",
-      "tweet_id": "2127525569932009539",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127374087144235008/vid/avc1/1920x1080/5q1zRdM15dM2S9d6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127374087144235008/img/is5m0GiSTKL6ue6L.jpg",
-          "local": "2127525569932009539_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127374087144235008/vid/avc1/1920x1080/5q1zRdM15dM2S9d6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127374087144235008/img/is5m0GiSTKL6ue6L.jpg",
-          "local": "2127525569932009539_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我们于 2026 年 11 月 29 日在横滨参加了𝕏 Takeover Japan，Tesla Owners Japan 全力以赴展现日本氛围。灯笼，红地毯，整个大厅张灯结彩。 @theXtakeover @TeslaOwners_JP \n\nKelvin Gee 和我在活动背景下拉开帷幕，然后我带您完整了解 https://t.co/m1YEHFB621"
-    },
-    {
-      "text": "Elon Musk on Starship:\n\n\"Full and rapid reusability, which is really the holy grail of rocketry.\"\n\n@elonmusk with Mathias Doepfner, 2022. Video: WELT https://t.co/4iUqzztQfJ",
-      "link": "https://x.com/teslaownersSV/status/2127513319208517896",
-      "date": "Mon Nov 30 21:21:17 +0000 2026",
-      "tweet_id": "2127513319208517896",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127513294202105858/pu/vid/avc1/1280x720/w8ruWKcz4E0sMSuQ.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127513294202105858/pu/img/zwAj5MHHu8lbMrbe.jpg",
-          "local": "2127513319208517896_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127513294202105858/pu/vid/avc1/1280x720/w8ruWKcz4E0sMSuQ.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127513294202105858/pu/img/zwAj5MHHu8lbMrbe.jpg",
-          "local": "2127513319208517896_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克在星舰上：\n\n“充分、快速的可重用性，这确实是火箭技术的圣杯。”\n\n@elonmusk 和 Mathias Doepfner，2022。视频：WELT https://t.co/4iUqzztQfJ"
-    },
-    {
-      "text": "\"Elon, one of his strengths, I think, is to just instantly see through fallacy from authority.\"\n\nMatthew MacDougall on @elonmusk https://t.co/VyJqb2A19A",
-      "link": "https://x.com/teslaownersSV/status/2127497020050939952",
-      "date": "Mon Nov 30 20:16:31 +0000 2026",
-      "tweet_id": "2127497020050939952",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127497000530661376/pu/vid/avc1/1280x720/njKO8UhGvOJJb-C-.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127497000530661376/pu/img/resYSkGd1QbQFW8X.jpg",
-          "local": "2127497020050939952_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2127497000530661376/pu/vid/avc1/1280x720/njKO8UhGvOJJb-C-.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2127497000530661376/pu/img/resYSkGd1QbQFW8X.jpg",
-          "local": "2127497020050939952_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“我认为埃隆的优势之一就是能够立即看穿权威的谬误。”\n\n马修·麦克杜格尔@elonmusk https://t.co/VyJqb2A19A"
     }
   ]
 }

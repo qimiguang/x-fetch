@@ -1,7 +1,7 @@
 {
   "username": "Tsla99T",
-  "updated_at": "2026-12-06T20:13:09Z",
-  "count": 14,
+  "updated_at": "2026-12-07T02:26:11Z",
+  "count": 13,
   "tweets": [
     {
       "text": "希望Jensen想得开\n他的历史地位不亚于乔布斯\n华人的男神！",
@@ -148,27 +148,6 @@
       "tweet_id": "2118672148218737044",
       "ctx_done": 1,
       "text_zh": "Cybercab和Optimus生产线将分别霸占Austin和Fremont工厂\n但是不会如马斯克说的那么早"
-    },
-    {
-      "text": "确实是很有魅力的政治明星\nVideo",
-      "link": "https://x.com/Tsla99T/status/2118489596606423237#m",
-      "date": "Thu, 05 Nov 2026 23:44:14 GMT",
-      "tweet_id": "2118489596606423237",
-      "quoted": {
-        "user": "pitdesi",
-        "text": "Talarico extending olive branches is great:\n\n“I’m a big fan of SpaceX and Tesla. He is a great business leader and entrepreneur and innovator. I want him to stick to those things… I will work with him when it comes to technology and innovation.”\n",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2118127002234359808/img/N6NYfpdXQWGDDym7.jpg",
-            "local": "2118489596606423237q_0.jpg"
-          }
-        ],
-        "text_zh": "塔拉里科伸出橄榄枝很棒：\n\n“我是 SpaceX 和特斯拉的忠实粉丝。他是一位伟大的商业领袖、企业家和创新者。我希望他坚持这些事情……在技术和创新方面我将与他合作。”"
-      },
-      "ctx_done": 1,
-      "text_zh": "确实是很有魅力的政治明星\nVideo"
     }
   ]
 }
