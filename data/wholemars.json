@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-07T13:00:16Z",
-  "count": 63,
+  "updated_at": "2026-12-08T04:17:00Z",
+  "count": 60,
   "tweets": [
+    {
+      "text": "Here's my first impressions of Tesla Self-Driving 15.0.3, which started rolling out late last night. https://t.co/SzizTGX0W7",
+      "link": "https://x.com/wholemars/status/2130090343815340368",
+      "date": "Tue Dec 08 00:01:27 +0000 2026",
+      "tweet_id": "2130090343815340368",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130089715827404800/vid/avc1/3840x2160/cMh-4c8aguHzlzeX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130089715827404800/img/5DgP4-I5KUQ8FgAG.jpg",
+          "local": "2130090343815340368_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130089715827404800/vid/avc1/3840x2160/cMh-4c8aguHzlzeX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130089715827404800/img/5DgP4-I5KUQ8FgAG.jpg",
+          "local": "2130090343815340368_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "这是我对特斯拉自动驾驶 15.0.3 的第一印象，该版本于昨晚深夜开始推出。 https://t.co/SzizTGX0W7"
+    },
     {
       "text": "Tesla Self-Driving 15.0.2 https://t.co/HnuFEVk9NA",
       "link": "https://x.com/wholemars/status/2129263245651538185",
@@ -853,52 +875,6 @@
       "tweet_id": "2118931126597414921",
       "ctx_done": 1,
       "text_zh": "RT @nikitabier：我需要做什么才能获得 PS5 Pro？我已经尝试购买一个两周了。没有一个地方有库存。是…"
-    },
-    {
-      "text": "In the coming years, @Neuralink will enable people to walk and use their hands again\nVideo",
-      "link": "https://x.com/elonmusk/status/2118884500201787770#m",
-      "date": "Sat, 07 Nov 2026 01:53:26 GMT",
-      "tweet_id": "2118884500201787770",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Neuralink gave Noland Arbaugh something to wake up for.\n\n“I didn’t have anything to wake up for in the morning, and this has changed that for me.”\n\n@elonmusk  says he’s fairly confident Neuralink could restore full-body functionality at some point in the future—not a capability achieved today.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2118881638407135232/img/JImkC5uj1WABmbn2.jpg",
-            "local": "2118884500201787770q_0.jpg"
-          }
-        ],
-        "text_zh": "Neuralink 给了诺兰·阿博一些值得醒来的东西。\n\n“早上我没有什么可做的，这改变了我的情况。”\n\n@elonmusk 表示，他相当有信心 Neuralink 可以在未来某个时候恢复全身功能，而不是今天实现的功能。"
-      },
-      "ctx_done": 1,
-      "text_zh": "未来几年，@Neuralink 将使人们能够再次行走并使用双手\n视频"
-    },
-    {
-      "text": "😭\n\nVideo",
-      "link": "https://x.com/TitaniumTomP/status/2118833750092214348#m",
-      "date": "Fri, 06 Nov 2026 22:31:46 GMT",
-      "tweet_id": "2118833750092214348",
-      "ctx_done": 1,
-      "text_zh": "??\n\n视频"
-    },
-    {
-      "text": "I’ll be live on @WOLF_Financial in 20 minutes to talk about the Anthropic IPO! \n\nhttps://t.co/CznRmIwHM5",
-      "link": "https://x.com/wholemars/status/2118806049570635826",
-      "date": "Fri Nov 06 20:41:42 +0000 2026",
-      "tweet_id": "2118806049570635826",
-      "ctx_done": 1,
-      "text_zh": "20 分钟后我将在@WOLF_Financial 上直播谈论 Anthropic IPO！ \n\nhttps://t.co/CznRmIwHM5"
-    },
-    {
-      "text": "𝕏 today feels a bit like attending my own funeral\n\nAppreciate all the love and wholesome posts",
-      "link": "https://x.com/cybertruck/status/2118751153831948711#m",
-      "date": "Fri, 06 Nov 2026 17:03:34 GMT",
-      "tweet_id": "2118751153831948711",
-      "reply_to": "techiedani",
-      "ctx_done": 1,
-      "text_zh": "𝕏 今天感觉有点像参加自己的葬礼\n\n感谢所有的爱和健康的帖子"
     }
   ]
 }
