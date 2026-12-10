@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-09T20:23:58Z",
-  "count": 74,
+  "updated_at": "2026-12-10T09:27:03Z",
+  "count": 73,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -830,28 +830,6 @@
       "tweet_id": "2120471661954638169",
       "ctx_done": 1,
       "text_zh": "刚刚：芬兰批准特斯拉 FSD 系统"
-    },
-    {
-      "text": "Tesla's Unsupervised Robotaxi service is now available in 8 cities as of Nov 9th. The expansion into San Antonio today marks @Tesla's largest-ever Robotaxi service area at launch.\n\nUpdated geofence sizes (in square miles):\n• San Antonio: ~275 (launch on Nov 9)\n• Austin: 272\n• https://t.co/rrybN6owbJ",
-      "link": "https://x.com/SawyerMerritt/status/2119684122440302957",
-      "date": "Mon Nov 09 06:50:51 +0000 2026",
-      "tweet_id": "2119684122440302957",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWqg5MXXsAA6uRi.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HWqg5MXXsAA6uRi.jpg?format=jpg&name=large",
-          "local": "2119684122440302957_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWqg5MXXsAA6uRi.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HWqg5MXXsAA6uRi.jpg?format=jpg&name=large",
-          "local": "2119684122440302957_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "截至 11 月 9 日，特斯拉无人监督的 Robotaxi 服务现已在 8 个城市推出。今天向圣安东尼奥的扩张标志着特斯拉有史以来最大的 Robotaxi 服务区的启动。\n\n更新的地理围栏大小（以平方英里为单位）：\n• 圣安东尼奥：~275（11 月 9 日发布）\n•奥斯汀：272\n• https://t.co/rrybN6owbJ"
     }
   ]
 }

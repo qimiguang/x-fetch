@@ -1,8 +1,57 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-09T20:23:47Z",
-  "count": 45,
+  "updated_at": "2026-12-10T09:27:01Z",
+  "count": 47,
   "tweets": [
+    {
+      "text": "Rafael got Cybercab early access 👀",
+      "link": "https://x.com/wholemars/status/2130898861136961876",
+      "date": "Thu Dec 10 05:34:13 +0000 2026",
+      "tweet_id": "2130898861136961876",
+      "quoted": {
+        "user": "TesLatino",
+        "text": "We tested the Miami @RoboTaxi Cybercab ahead of the public release, all over the city. I can confidently say, Miami will no longer be the same with the golden nuggets roaming around.\n\nCheck it out! https://t.co/M2bPAxmnaM",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2130844886232354816/vid/avc1/1920x1080/Qy4jPRDcb_cUzCzE.mp4",
+            "thumb": "https://pbs.twimg.com/media/HZJJK2-WQAADFNE.jpg",
+            "local": "2130898861136961876q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2130844886232354816/vid/avc1/1920x1080/Qy4jPRDcb_cUzCzE.mp4",
+            "thumb": "https://pbs.twimg.com/media/HZJJK2-WQAADFNE.jpg",
+            "local": "2130898861136961876q_1.jpg"
+          }
+        ],
+        "text_zh": "在公开发布之前，我们在全市范围内测试了迈阿密 @RoboTaxi Cyber​​cab。我可以自信地说，迈阿密将不再像金块一样四处游荡。\n\n一探究竟！ https://t.co/M2bPAxmnaM"
+      },
+      "ctx_done": 1,
+      "text_zh": "Rafael 获得了 Cyber​​cab 的抢先体验 👀"
+    },
+    {
+      "text": "We tested the Miami @RoboTaxi Cybercab ahead of the public release, all over the city. I can confidently say, Miami will no longer be the same with the golden nuggets roaming around.\n\nCheck it out! https://t.co/M2bPAxmnaM",
+      "link": "https://x.com/TesLatino/status/2130897979959640279",
+      "date": "Thu Dec 10 05:30:43 +0000 2026",
+      "tweet_id": "2130897979959640279",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130844886232354816/vid/avc1/1920x1080/Qy4jPRDcb_cUzCzE.mp4",
+          "thumb": "https://pbs.twimg.com/media/HZJJK2-WQAADFNE.jpg",
+          "local": "2130897979959640279_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130844886232354816/vid/avc1/1920x1080/Qy4jPRDcb_cUzCzE.mp4",
+          "thumb": "https://pbs.twimg.com/media/HZJJK2-WQAADFNE.jpg",
+          "local": "2130897979959640279_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "在公开发布之前，我们在全市范围内测试了迈阿密 @RoboTaxi Cyber​​cab。我可以自信地说，迈阿密将不再像金块一样四处游荡。\n\n一探究竟！ https://t.co/M2bPAxmnaM"
+    },
     {
       "text": "Here's my first impressions of Tesla Self-Driving 15.0.3, which started rolling out late last night. https://t.co/SzizTGX0W7",
       "link": "https://x.com/wholemars/status/2130090343815340368",
