@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-10T09:27:01Z",
-  "count": 47,
+  "updated_at": "2026-12-11T05:41:38Z",
+  "count": 48,
   "tweets": [
+    {
+      "text": "One of my favorite things about FSD 15 is how it makes self-driving in rough weather feel as safe and comfortable as a sunny day. https://t.co/q4xl9NG2rc",
+      "link": "https://x.com/wholemars/status/2131135317747056981",
+      "date": "Thu Dec 10 21:13:48 +0000 2026",
+      "tweet_id": "2131135317747056981",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130343173839024128/vid/avc1/3840x2160/kX8z4MHPOVToe9ka.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130343173839024128/img/2KMW72y1OuRP8J3X.jpg",
+          "local": "2131135317747056981_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2130343173839024128/vid/avc1/3840x2160/kX8z4MHPOVToe9ka.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130343173839024128/img/2KMW72y1OuRP8J3X.jpg",
+          "local": "2131135317747056981_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "FSD 15 我最喜欢的事情之一是它如何让恶劣天气下的自动驾驶感觉像晴天一样安全舒适。 https://t.co/q4xl9NG2rc"
+    },
     {
       "text": "Rafael got Cybercab early access 👀",
       "link": "https://x.com/wholemars/status/2130898861136961876",
