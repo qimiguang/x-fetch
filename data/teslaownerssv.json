@@ -1,8 +1,566 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-11T05:40:53Z",
+  "updated_at": "2026-12-11T23:12:00Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Tomorrow we are dropping our annual recap video for TOSV",
+      "link": "https://x.com/teslaownersSV/status/2131524505600430151",
+      "date": "Fri Dec 11 23:00:18 +0000 2026",
+      "tweet_id": "2131524505600430151",
+      "ctx_done": 1,
+      "text_zh": "明天我们将发布 TOSV 年度回顾视频"
+    },
+    {
+      "text": "Elon Musk on why AI agents will need 1,000x more bandwidth than today\n\n\"In three to five years there's probably a demand for a thousand times more bandwidth than there is currently. Because AI agents will, on a per agent basis, use far more bandwidth than a person, and there will https://t.co/hueb0UttXG",
+      "link": "https://x.com/teslaownersSV/status/2131505019065381310",
+      "date": "Fri Dec 11 21:42:52 +0000 2026",
+      "tweet_id": "2131505019065381310",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131504870842892288/vid/avc1/3840x2160/Ell3RSv8ifoa5HUC.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131504870842892288/img/0IVSjhEOLc7v33my.jpg",
+          "local": "2131505019065381310_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131504870842892288/vid/avc1/3840x2160/Ell3RSv8ifoa5HUC.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131504870842892288/img/0IVSjhEOLc7v33my.jpg",
+          "local": "2131505019065381310_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Agents will use 1000X more tokens than humans within 2 to 3 years",
+        "text_zh": "2 到 3 年内，代理使用的代币将比人类多 1000 倍"
+      },
+      "ctx_done": 1,
+      "text_zh": "Elon Musk 阐述为何 AI 代理需要比现在多 1,000 倍的带宽\n\n“三到五年内，对带宽的需求可能是目前的一千倍。因为人工智能代理在每个代理的基础上使用的带宽将远远超过一个人，并且将会有 https://t.co/hueb0UttXG"
+    },
+    {
+      "text": "Starship launching from Florida changes everything for Starlink.\n\nOne Starship flight from the Space Coast will deliver up to 20x the Starlink bandwidth to orbit of a single Falcon 9 launch, per SpaceX VP of Launch Kiko Dontchev.\n\nThe first V3 mission was already 10x. Next month, https://t.co/nQo4LK1ifr",
+      "link": "https://x.com/teslaownersSV/status/2131496315616190664",
+      "date": "Fri Dec 11 21:08:17 +0000 2026",
+      "tweet_id": "2131496315616190664",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=large",
+          "local": "2131496315616190664_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=large",
+          "local": "2131496315616190664_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Starship launches from Cape Canaveral for the first time next month",
+        "text_zh": "星舰下个月从卡纳维拉尔角首次发射"
+      },
+      "ctx_done": 1,
+      "text_zh": "从佛罗里达州发射的星舰改变了星链的一切。\n\n根据 SpaceX 发射副总裁 Kiko Dontchev 的说法，从太空海岸起飞的一次 Starship 飞行将为猎鹰 9 号单次发射的轨道提供高达 20 倍的 Starlink 带宽。\n\n第一个 V3 任务已经是 10 倍了。下个月，https://t.co/nQo4LK1ifr"
+    },
+    {
+      "text": "RT @teslaownersSV: Bill Gates told CNBC today that \"a lot more kids\" in Africa will die because of the USAID cuts. Bloomberg asked @elonmus…",
+      "link": "https://x.com/teslaownersSV/status/2131494982142030106",
+      "date": "Fri Dec 11 21:02:59 +0000 2026",
+      "tweet_id": "2131494982142030106",
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@cb_doge Gates is such an evil liar. \n\nHis “foundation” has offices throughout Africa and he has enough money to fund the alleged “USAID donations” to Africa for 20+ years!",
+        "text_zh": "@cb_doge 盖茨真是个邪恶的骗子。 \n\n他的“基金会”在非洲各地设有办事处，他有足够的钱来资助所谓的“美国国际开发署”向非洲捐款20多年！"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：比尔·盖茨今天告诉 CNBC，非洲“更多的孩子”将因美国国际开发署的削减而死亡。彭博社询问@elonmus..."
+    },
+    {
+      "text": "Grok @bot gives you endless possibilities. \n\nIt’s changed my life. Highly recommend you trying it.",
+      "link": "https://x.com/teslaownersSV/status/2131485757600878802",
+      "date": "Fri Dec 11 20:26:20 +0000 2026",
+      "tweet_id": "2131485757600878802",
+      "ctx_done": 1,
+      "text_zh": "Grok @bot 为您提供无限的可能性。 \n\n它改变了我的生活。强烈推荐你尝试一下。"
+    },
+    {
+      "text": "New Tesla Semi is hauling Teslas. \n\nIt was the older version before. https://t.co/2xkvCG4uK6",
+      "link": "https://x.com/teslaownersSV/status/2131484234540052701",
+      "date": "Fri Dec 11 20:20:17 +0000 2026",
+      "tweet_id": "2131484234540052701",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131483978096103424/vid/avc1/2160x3840/23KLsKjKRvy4jCmD.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131483978096103424/img/yizKTO25nPU_Hsox.jpg",
+          "local": "2131484234540052701_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131483978096103424/vid/avc1/2160x3840/23KLsKjKRvy4jCmD.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131483978096103424/img/yizKTO25nPU_Hsox.jpg",
+          "local": "2131484234540052701_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新特斯拉半挂车正在牵引特斯拉。 \n\n之前是旧版本。 https://t.co/2xkvCG4uK6"
+    },
+    {
+      "text": "Agents will use 1000X more tokens than humans within 2 to 3 years",
+      "link": "https://x.com/elonmusk/status/2131482624455745896",
+      "date": "Fri Dec 11 20:13:53 +0000 2026",
+      "tweet_id": "2131482624455745896",
+      "quoted": {
+        "user": "a16z",
+        "text": "Agents surpassed humans as AI's biggest users in February, and now burn close to 10x more tokens\n\nWeekly tokens on OpenRouter:\n- Agents: 203T\n- Humans: 24T\n- Mixed: 23T\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZR1EL-aIAApA9w.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HZR1EL-aIAApA9w.jpg?name=orig",
+            "local": "2131482624455745896q_0.jpg"
+          }
+        ],
+        "text_zh": "2 月份，特工超越人类成为 AI 最大用户，现在燃烧的代币数量增加了近 10 倍\n\nOpenRouter 上的每周代币：\n- 代理：203T\n- 人类：24T\n- 混合：23T\n\n本周图表：https://www.a16z.news/p/charts-of-the-week-agents-take-cache"
+      },
+      "ctx_done": 1,
+      "text_zh": "2 到 3 年内，代理使用的代币将比人类多 1000 倍"
+    },
+    {
+      "text": "Always let people show you who they are. Don’t take their words. Actions always show.\n\nWe’re fam until your true colors come out.\nThe light always comes out.",
+      "link": "https://x.com/teslaownersSV/status/2131469437635383483",
+      "date": "Fri Dec 11 19:21:29 +0000 2026",
+      "tweet_id": "2131469437635383483",
+      "ctx_done": 1,
+      "text_zh": "总是让人们向你展示他们是谁。不要相信他们的话。行动总是表现出来的。\n\n在你的真面目显现之前我们都很熟悉。\n光总是会出来。"
+    },
+    {
+      "text": "Protect Nicki at all costs. https://t.co/92tfggiqc7",
+      "link": "https://x.com/teslaownersSV/status/2131468913154384052",
+      "date": "Fri Dec 11 19:19:24 +0000 2026",
+      "tweet_id": "2131468913154384052",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZR_raobcAAYJao.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZR_raobcAAYJao.jpg?format=jpg&name=large",
+          "local": "2131468913154384052_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZR_raobcAAYJao.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZR_raobcAAYJao.jpg?format=jpg&name=large",
+          "local": "2131468913154384052_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "FeelTheBass86",
+        "text": "Thank you God\n\nI cannot even begin to express how proud I am of everyone who has been part of this journey. We have put in so much time, effort, and dedication collecting information, digging through old clips, revisiting years of history, connecting the dots, and standing up for https://t.co/5WXcyEmxIs",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=large",
+            "local": "2131468913154384052q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=large",
+            "local": "2131468913154384052q_1.jpg"
+          }
+        ],
+        "text_zh": "谢谢上帝\n\n我什至无法表达我为参与这段旅程的每个人感到多么自豪。我们投入了大量的时间、精力和奉献精神来收集信息、挖掘旧剪辑、重温多年的历史、连接各个点并支持 https://t.co/5WXcyEmxIs"
+      },
+      "ctx_done": 1,
+      "text_zh": "不惜一切代价保护尼基。 https://t.co/92tfggiqc7"
+    },
+    {
+      "text": "Hey @_CharlesBarkley, @SHAQ has a message for you. https://t.co/BxGGRyfbLd",
+      "link": "https://x.com/teslaownersSV/status/2131467320006738283",
+      "date": "Fri Dec 11 19:13:04 +0000 2026",
+      "tweet_id": "2131467320006738283",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131467214205382656/vid/avc1/2160x3840/vyRhH1iok30rOFlu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131467214205382656/img/wZgw_VL-1lRgWgo8.jpg",
+          "local": "2131467320006738283_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131467214205382656/vid/avc1/2160x3840/vyRhH1iok30rOFlu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131467214205382656/img/wZgw_VL-1lRgWgo8.jpg",
+          "local": "2131467320006738283_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "嘿@_CharlesBarkley，@SHAQ 有一条消息给你。 https://t.co/BxGGRyfbLd"
+    },
+    {
+      "text": "Tesla's new FSD v15 Reality View shows what the car sees and what it plans to do, live on the screen. \n\n\"It pretty much looks like Grand Theft Auto.\" https://t.co/d5KsMCFO5C",
+      "link": "https://x.com/teslaownersSV/status/2131458467915497944",
+      "date": "Fri Dec 11 18:37:53 +0000 2026",
+      "tweet_id": "2131458467915497944",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131458279553515521/vid/avc1/1920x1080/97Sd02tq6JeiTiIq.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131458279553515521/img/8AZPe3hgoTUYiyR_.jpg",
+          "local": "2131458467915497944_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131458279553515521/vid/avc1/1920x1080/97Sd02tq6JeiTiIq.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131458279553515521/img/8AZPe3hgoTUYiyR_.jpg",
+          "local": "2131458467915497944_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "It’s awesome",
+        "text_zh": "太棒了"
+      },
+      "ctx_done": 1,
+      "text_zh": "特斯拉的新款 FSD v15 Reality View 在屏幕上实时显示汽车所看到的内容以及计划执行的操作。 \n\n“它看起来很像侠盗猎车手。” https://t.co/d5KsMCFO5C"
+    },
+    {
+      "text": "Bill Gates told CNBC today that \"a lot more kids\" in Africa will die because of the USAID cuts. Bloomberg asked @elonmusk the same question in 2025.\n\n@elonmusk: \"I'd like him to show us any evidence whatsoever that that is true. It's false... when we asked for any evidence https://t.co/Ua80uvlRvf",
+      "link": "https://x.com/teslaownersSV/status/2131458435224916355",
+      "date": "Fri Dec 11 18:37:46 +0000 2026",
+      "tweet_id": "2131458435224916355",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2131458417319411713/pu/vid/avc1/1280x720/jsg8eXgAFuXNcw2k.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2131458417319411713/pu/img/uAIvcq0ouRIKyMP9.jpg",
+          "local": "2131458435224916355_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2131458417319411713/pu/vid/avc1/1280x720/jsg8eXgAFuXNcw2k.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2131458417319411713/pu/img/uAIvcq0ouRIKyMP9.jpg",
+          "local": "2131458435224916355_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@cb_doge Gates is such an evil liar. \n\nHis “foundation” has offices throughout Africa and he has enough money to fund the alleged “USAID donations” to Africa for 20+ years!",
+        "text_zh": "@cb_doge 盖茨真是个邪恶的骗子。 \n\n他的“基金会”在非洲各地设有办事处，他有足够的钱来资助所谓的“美国国际开发署”向非洲捐款20多年！"
+      },
+      "ctx_done": 1,
+      "text_zh": "比尔·盖茨今天告诉 CNBC，非洲“更多的孩子”将因美国国际开发署的削减而死亡。彭博社在 2025 年向@elonmusk 提出了同样的问题。\n\n@elonmusk：“我希望他向我们展示任何证据证明这是真的。这是假的……当我们要求提供任何证据时 https://t.co/Ua80uvlRvf"
+    },
+    {
+      "text": "Starship flipping upright and lighting its engines for a soft splashdown in the Indian Ocean.\n\nEngineering really is magic. https://t.co/0dOmAwYZoS",
+      "link": "https://x.com/teslaownersSV/status/2131457471332188188",
+      "date": "Fri Dec 11 18:33:56 +0000 2026",
+      "tweet_id": "2131457471332188188",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131457326054072320/vid/avc1/1080x1920/RwgQ-tJdBcs9COGu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131457326054072320/img/dts8Nu8t5Gg65BBq.jpg",
+          "local": "2131457471332188188_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131457326054072320/vid/avc1/1080x1920/RwgQ-tJdBcs9COGu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131457326054072320/img/dts8Nu8t5Gg65BBq.jpg",
+          "local": "2131457471332188188_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰垂直翻转并点燃引擎，在印度洋轻轻溅落。\n\n工程确实很神奇。 https://t.co/0dOmAwYZoS"
+    },
+    {
+      "text": "Thank you God\n\nI cannot even begin to express how proud I am of everyone who has been part of this journey. We have put in so much time, effort, and dedication collecting information, digging through old clips, revisiting years of history, connecting the dots, and standing up for https://t.co/5WXcyEmxIs",
+      "link": "https://x.com/FeelTheBass86/status/2131454506915320117",
+      "date": "Fri Dec 11 18:22:09 +0000 2026",
+      "tweet_id": "2131454506915320117",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=large",
+          "local": "2131454506915320117_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZRyk3MWIAAW5MC.jpg?format=jpg&name=large",
+          "local": "2131454506915320117_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "谢谢上帝\n\n我什至无法表达我为参与这段旅程的每个人感到多么自豪。我们投入了大量的时间、精力和奉献精神来收集信息、挖掘旧剪辑、重温多年的历史、连接各个点并支持 https://t.co/5WXcyEmxIs"
+    },
+    {
+      "text": "JUST IN: Elon Musk calls a New York Post report on why the SpaceX-Tesla merger talks fell apart \"fake news\"\n\nThe Post column, citing one unnamed shareholder, claimed Elon pushed for a large premium for Tesla and a discount for SpaceX. Tesla and SpaceX ended merger talks on",
+      "link": "https://x.com/teslaownersSV/status/2131451501767758123",
+      "date": "Fri Dec 11 18:10:13 +0000 2026",
+      "tweet_id": "2131451501767758123",
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@ryanwang Fake news",
+        "text_zh": "@ryanwang 假新闻"
+      },
+      "ctx_done": 1,
+      "text_zh": "上一篇：埃隆·马斯克 (Elon Musk) 称《纽约邮报》关于 SpaceX 与特斯拉合并谈判为何破裂的报道是“假新闻”\n\n《华盛顿邮报》专栏援引一位未透露姓名的股东的话称，埃隆推动特斯拉大幅溢价，并为 SpaceX 打折。特斯拉和 SpaceX 结束合并谈判"
+    },
+    {
+      "text": "@ryanwang Fake news",
+      "link": "https://x.com/elonmusk/status/2131450210367017159",
+      "date": "Fri Dec 11 18:05:05 +0000 2026",
+      "tweet_id": "2131450210367017159",
+      "reply_to": "ryanwang",
+      "ctx_done": 1,
+      "text_zh": "@ryanwang 假新闻"
+    },
+    {
+      "text": "Nicki Minaj on @elonmusk: \n\n\"What I don't think people realize is how drastically different things would be if Elon didn't buy the platform. He could just focus on his companies if he wanted to. He doesn't have to do that. But him buying a platform to make sure we can say what we https://t.co/PWu1R3knGH",
+      "link": "https://x.com/teslaownersSV/status/2131434400005116177",
+      "date": "Fri Dec 11 17:02:15 +0000 2026",
+      "tweet_id": "2131434400005116177",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131434305423581184/vid/avc1/1920x1080/-tkwnOx6BdMFurxu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131434305423581184/img/KJJsnG-jNoElk5W1.jpg",
+          "local": "2131434400005116177_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131434305423581184/vid/avc1/1920x1080/-tkwnOx6BdMFurxu.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131434305423581184/img/KJJsnG-jNoElk5W1.jpg",
+          "local": "2131434400005116177_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "妮琪·米娜 (Nicki Minaj) 在@elonmusk 上： \n\n“我认为人们没有意识到，如果埃隆不购买这个平台，事情将会有多么大的不同。如果他愿意，他可以只专注于他的公司。他不必这样做。但他购买一个平台是为了确保我们可以说我们想要的 https://t.co/PWu1R3knGH"
+    },
+    {
+      "text": "NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic tools in just one week, a task that would normally take one engineer about a month.\n\nThe Grok Build agent analyzed logs and wrote most of the code within 2–3 days.\n\nThe tool created a background dashboard to monitor GPU https://t.co/Kb5U7hePOP",
+      "link": "https://x.com/teslaownersSV/status/2131426808570765746",
+      "date": "Fri Dec 11 16:32:05 +0000 2026",
+      "tweet_id": "2131426808570765746",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZRZAidbIAE7CDY.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZRZAidbIAE7CDY.jpg?format=jpg&name=large",
+          "local": "2131426808570765746_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZRZAidbIAE7CDY.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZRZAidbIAE7CDY.jpg?format=jpg&name=large",
+          "local": "2131426808570765746_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：AMD 使用 xAI 的 Grok Build 在短短一周内开发了 GPU 诊断工具，这项任务通常需要一名工程师大约一个月的时间。\n\nGrok Build 代理分析日志并在 2-3 天内编写了大部分代码。\n\n该工具创建了一个后台仪表板来监控 GPU https://t.co/Kb5U7hePOP"
+    },
+    {
+      "text": "RT @MatthewDR: POD UP! Tesla Beat covering failed SpaceX merger, Cybercab Miami, Shareholder meeting +++\n\n$TSLA $SPCX",
+      "link": "https://x.com/teslaownersSV/status/2131420737412169948",
+      "date": "Fri Dec 11 16:07:58 +0000 2026",
+      "tweet_id": "2131420737412169948",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Merger Off, Flying Roadster & Cybercab Miami: Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://x.com/i/broadcasts/2evXpMbQgXjnZn",
+        "text_zh": "合并关闭，飞行跑车和 Cyber​​cab 迈阿密：Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://x.com/i/broadcasts/2evXpMbQgXjnZn"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @MatthewDR：POD UP！ Tesla Beat 报道 SpaceX 合并失败、Cybercab 迈阿密、股东大会 +++\n\n$TSLA $SPCX"
+    },
+    {
+      "text": "POD UP! Tesla Beat covering failed SpaceX merger, Cybercab Miami, Shareholder meeting +++\n\n$TSLA $SPCX",
+      "link": "https://x.com/MatthewDR/status/2131420576388637022",
+      "date": "Fri Dec 11 16:07:19 +0000 2026",
+      "tweet_id": "2131420576388637022",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Merger Off, Flying Roadster & Cybercab Miami: Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://x.com/i/broadcasts/2evXpMbQgXjnZn",
+        "text_zh": "合并关闭，飞行跑车和 Cyber​​cab 迈阿密：Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://x.com/i/broadcasts/2evXpMbQgXjnZn"
+      },
+      "ctx_done": 1,
+      "text_zh": "吊舱起来！ Tesla Beat 报道 SpaceX 合并失败、Cybercab 迈阿密、股东大会 +++\n\n$TSLA $SPCX"
+    },
+    {
+      "text": "Merger Off, Flying Roadster &amp; Cybercab Miami: Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://t.co/1nBDvalU1w",
+      "link": "https://x.com/teslaownersSV/status/2131419539128623389",
+      "date": "Fri Dec 11 16:03:12 +0000 2026",
+      "tweet_id": "2131419539128623389",
+      "ctx_done": 1,
+      "text_zh": "合并，Flying Roadster 和 Cyber​​cab 迈阿密：Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://t.co/1nBDvalU1w"
+    },
+    {
+      "text": "@cb_doge Gates is such an evil liar. \n\nHis “foundation” has offices throughout Africa and he has enough money to fund the alleged “USAID donations” to Africa for 20+ years!",
+      "link": "https://x.com/elonmusk/status/2131419293325865078",
+      "date": "Fri Dec 11 16:02:14 +0000 2026",
+      "tweet_id": "2131419293325865078",
+      "reply_to": "cb_doge",
+      "ctx_done": 1,
+      "text_zh": "@cb_doge 盖茨真是个邪恶的骗子。 \n\n他的“基金会”在非洲各地设有办事处，他有足够的钱来资助所谓的“美国国际开发署”向非洲捐款20多年！"
+    },
+    {
+      "text": "RT @elonmusk: Tesla has superhuman vision",
+      "link": "https://x.com/teslaownersSV/status/2131417306215702793",
+      "date": "Fri Dec 11 15:54:20 +0000 2026",
+      "tweet_id": "2131417306215702793",
+      "quoted": {
+        "user": "TeslaAiGirl",
+        "text": "FSD 15.0.3 in thick fog. I can barely make out the car in front of me, but FSD’s Vision sees every lane line, every vehicle, every shadow. I’m not driving in this weather. \nI actually never drive.  \nThankfully, I’m only supervising. ❤️🫡",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130909266114686976/img/guOdBdnuHZ3iC3vp.jpg",
+            "local": "2131417306215702793q_0.jpg"
+          }
+        ],
+        "text_zh": "浓雾中的 FSD 15.0.3。我几乎看不清前面的汽车，但 FSD 的 Vision 可以看到每条车道线、每辆车、每一个阴影。我不会在这种天气下开车。 \n其实我从来不开车。  \n谢天谢地，我只是监督。 ❤️🫡"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @elonmusk：特斯拉拥有超人的视力"
+    },
+    {
+      "text": "RT @sa_futurist: The New Tesla app update today that enabled cooler features such as rotating your vehicle also gave me:\nthe CYBERCAB  upda…",
+      "link": "https://x.com/teslaownersSV/status/2131409007386694026",
+      "date": "Fri Dec 11 15:21:21 +0000 2026",
+      "tweet_id": "2131409007386694026",
+      "ctx_done": 1,
+      "text_zh": "RT @sa_futurist：今天新的 Tesla 应用程序更新启用了更酷的功能，例如旋转车辆，还给了我：\nCYBERCAB 更新…"
+    },
+    {
+      "text": "Cybercab deliveries starting soon",
+      "link": "https://x.com/teslaownersSV/status/2131402405468422522",
+      "date": "Fri Dec 11 14:55:07 +0000 2026",
+      "tweet_id": "2131402405468422522",
+      "quoted": {
+        "user": "MattHolm3",
+        "text": "Woke up to see the Cybercab finally popped up in my Tesla app. I think I smell delivery in the air! https://t.co/1isDJuMUtp",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
+            "local": "2131402405468422522q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
+            "local": "2131402405468422522q_1.jpg"
+          }
+        ],
+        "text_zh": "醒来时看到 Cyber​​cab 终于出现在我的 Tesla 应用程序中。我想我在空气中闻到了送货的味道！ https://t.co/1isDJuMUtp"
+      },
+      "ctx_done": 1,
+      "text_zh": "Cyber​​cab 交付即将开始"
+    },
+    {
+      "text": "Woke up to see the Cybercab finally popped up in my Tesla app. I think I smell delivery in the air! https://t.co/1isDJuMUtp",
+      "link": "https://x.com/MattHolm3/status/2131387501663473675",
+      "date": "Fri Dec 11 13:55:54 +0000 2026",
+      "tweet_id": "2131387501663473675",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
+          "local": "2131387501663473675_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
+          "local": "2131387501663473675_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "醒来时看到 Cyber​​cab 终于出现在我的 Tesla 应用程序中。我想我在空气中闻到了送货的味道！ https://t.co/1isDJuMUtp"
+    },
+    {
+      "text": "Tesla has superhuman vision",
+      "link": "https://x.com/elonmusk/status/2131301200020848782",
+      "date": "Fri Dec 11 08:12:58 +0000 2026",
+      "tweet_id": "2131301200020848782",
+      "quoted": {
+        "user": "TeslaAiGirl",
+        "text": "FSD 15.0.3 in thick fog. I can barely make out the car in front of me, but FSD’s Vision sees every lane line, every vehicle, every shadow. I’m not driving in this weather. \nI actually never drive.  \nThankfully, I’m only supervising. ❤️🫡",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130909266114686976/img/guOdBdnuHZ3iC3vp.jpg",
+            "local": "2131301200020848782q_0.jpg"
+          }
+        ],
+        "text_zh": "浓雾中的 FSD 15.0.3。我几乎看不清前面的汽车，但 FSD 的 Vision 可以看到每条车道线、每辆车、每一个阴影。我不会在这种天气下开车。 \n其实我从来不开车。  \n谢天谢地，我只是监督。 ❤️🫡"
+      },
+      "ctx_done": 1,
+      "text_zh": "特斯拉拥有超人的视力"
+    },
+    {
+      "text": "The New Tesla app update today that enabled cooler features such as rotating your vehicle also gave me:\nthe CYBERCAB  update!!  \n\nThe Cybercab now shows up in my Tesla app on the very top!  This is so exciting and I look forward to it! https://t.co/xJGhDaYvhQ",
+      "link": "https://x.com/sa_futurist/status/2131299671272574995",
+      "date": "Fri Dec 11 08:06:53 +0000 2026",
+      "tweet_id": "2131299671272574995",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=large",
+          "local": "2131299671272574995_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=large",
+          "local": "2131299671272574995_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=large",
+          "local": "2131299671272574995_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=large",
+          "local": "2131299671272574995_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "今天新的特斯拉应用程序更新启用了更酷的功能，例如旋转车辆，还给了我：\nCYBERCAB 更新！！  \n\nCyber​​cab 现在显示在我的 Tesla 应用程序的最顶部！  这太令人兴奋了，我很期待！ https://t.co/xJGhDaYvhQ"
+    },
+    {
+      "text": "It’s awesome",
+      "link": "https://x.com/elonmusk/status/2131276493699657847",
+      "date": "Fri Dec 11 06:34:47 +0000 2026",
+      "tweet_id": "2131276493699657847",
+      "quoted": {
+        "user": "ATabarrok",
+        "text": "Tesla's new Reality view on FSD is stunning.\n\nIn my lifetime, I have never experienced a product that got so much better after I bought it.",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZMtzAWXMAA-NWN.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HZMtzAWXMAA-NWN.jpg?name=orig",
+            "local": "2131276493699657847q_0.jpg"
+          }
+        ],
+        "text_zh": "特斯拉对 FSD 的新现实观点令人惊叹。\n\n在我的一生中，我从来没有经历过一个产品在我购买后变得如此好。"
+      },
+      "ctx_done": 1,
+      "text_zh": "太棒了"
+    },
     {
       "text": "“The best thing I’ve ever bought was my Tesla” https://t.co/Yyaho1xJlR",
       "link": "https://x.com/teslaownersSV/status/2131262306143408593",
@@ -2186,6 +2744,75 @@
       "text_zh": "新闻：史蒂夫·尤尔维森 (Steve Jurvetson) 表示，与打赌错误相比，埃隆·马斯克 (Elon Musk) 在时间表上迟到只是一个小错误 \n\n他说，更大的错误是认为某件事是不可能的，并因此失去了生意。\n\n他指出了 SpaceX 的竞争对手，称他们没有产品 https://t.co/xMwnfNfmcH"
     },
     {
+      "text": "Starship launches from Cape Canaveral for the first time next month",
+      "link": "https://x.com/elonmusk/status/2130100684318290370",
+      "date": "Tue Dec 08 00:42:33 +0000 2026",
+      "tweet_id": "2130100684318290370",
+      "quoted": {
+        "user": "SpaceX",
+        "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://spacex.com/updates#starship-to-florida",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92YGlXMAABBJj.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92YGlXMAABBJj.jpg?name=orig",
+            "local": "2130100684318290370q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92Z_3XAAAlNbe.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92Z_3XAAAlNbe.jpg?name=orig",
+            "local": "2130100684318290370q_1.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92boKWwAAp_l6.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92boKWwAAp_l6.jpg?name=orig",
+            "local": "2130100684318290370q_2.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92dA0W0AAPYRE.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92dA0W0AAPYRE.jpg?name=orig",
+            "local": "2130100684318290370q_3.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92elgXYAAx_eh.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92elgXYAAx_eh.jpg?name=orig",
+            "local": "2130100684318290370q_4.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92gfZXYAAvJsl.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92gfZXYAAvJsl.jpg?name=orig",
+            "local": "2130100684318290370q_5.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92jgxW8AESvlK.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92jgxW8AESvlK.jpg?name=orig",
+            "local": "2130100684318290370q_6.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92jg5XMAA06jM.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92jg5XMAA06jM.jpg?name=orig",
+            "local": "2130100684318290370q_7.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HY92jg8WQAAiRj1.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HY92jg8WQAAiRj1.jpg?name=orig",
+            "local": "2130100684318290370q_8.jpg"
+          }
+        ],
+        "text_zh": "星际飞船的运营即将抵达佛罗里达州，第一艘超重型助推器将前往太空海岸 → https://spacex.com/updates#starship-to-florida"
+      },
+      "ctx_done": 1,
+      "text_zh": "星舰下个月从卡纳维拉尔角首次发射"
+    },
+    {
       "text": "Tesla recorded 246 vehicle sales in Slovenia in November, capturing 5.1% of the country's auto market.\n\nMarket share reached 5.1%, compared with a 3-month trailing average of 3.6%.\nTesla ranked as the 6th best-selling automotive brand, with Model 3 accounting for 89% of sales and https://t.co/ktdiYKpdwn",
       "link": "https://x.com/teslaownersSV/status/2129900146523828399",
       "date": "Mon Dec 07 11:25:41 +0000 2026",
@@ -3390,611 +4017,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "今天早上看到一辆出租车 https://t.co/Exfpf48ARn"
-    },
-    {
-      "text": "Starship is going bicoastal.\n\n@elonmusk at Starbase: \"That's our Gigabay. ... That is a truly enormous structure. ... I think by some measures, the biggest structure in the world. And it's designed for a thousand Starships a year. We're also building a Gigabay in Florida ... so https://t.co/U5ZC1j2wfN",
-      "link": "https://x.com/teslaownersSV/status/2129307944353169833",
-      "date": "Sat Dec 05 20:12:29 +0000 2026",
-      "tweet_id": "2129307944353169833",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129307912476540928/pu/vid/avc1/720x1280/wkOVvmA6W1DZ-fbh.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129307912476540928/pu/img/eAyv0m7ePMVFfKY5.jpg",
-          "local": "2129307944353169833_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129307912476540928/pu/vid/avc1/720x1280/wkOVvmA6W1DZ-fbh.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129307912476540928/pu/img/eAyv0m7ePMVFfKY5.jpg",
-          "local": "2129307944353169833_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "星舰正在向两岸航行。\n\nStarbase 的 @elonmusk：“那是我们的 Gigabay...这是一个真正巨大的结构...我认为从某些标准来看，这是世界上最大的结构。它是为每年一千艘星际飞船而设计的。我们还在佛罗里达州建造了一个 Gigabay...所以 https://t.co/U5ZC1j2wfN"
-    },
-    {
-      "text": "@Airstream_Inc @Tesla Let’s talk!",
-      "link": "https://x.com/woodhaus2/status/2129303570134573219",
-      "date": "Sat Dec 05 19:55:06 +0000 2026",
-      "tweet_id": "2129303570134573219",
-      "reply_to": "Airstream_Inc",
-      "ctx_done": 1,
-      "text_zh": "@Airstream_Inc @Tesla 我们来谈谈吧！"
-    },
-    {
-      "text": "@SERobinsonJr 39A is complete and ready for launch.",
-      "link": "https://x.com/TurkeyBeaver/status/2129290845404762350",
-      "date": "Sat Dec 05 19:04:32 +0000 2026",
-      "tweet_id": "2129290845404762350",
-      "reply_to": "SERobinsonJr",
-      "ctx_done": 1,
-      "text_zh": "@SERobinsonJr 39A 已完成并准备发布。"
-    },
-    {
-      "text": "JUST IN: @elonmusk toured SpaceX's Colossus 1 and 2 supercomputers last night, then the Duke power plant and Colossus 2 again this morning.\n\nHe thanked the SpaceX team and contractors for \"setting world speed records bringing an incredible amount of compute online,\" and thanked",
-      "link": "https://x.com/teslaownersSV/status/2129285778807087337",
-      "date": "Sat Dec 05 18:44:24 +0000 2026",
-      "tweet_id": "2129285778807087337",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of",
-        "text_zh": "昨晚演练了 SpaceX Colossus 1 和 Colossus 2，今天早上又演练了我们的 Duke 动力装置和 Colossus 2。他们看起来棒极了！\n \n非常感谢 SpaceX 团队和承包商，他们所做的工作令人惊叹，创造了世界速度记录，带来了令人难以置信的数量"
-      },
-      "ctx_done": 1,
-      "text_zh": "刚刚：@elonmusk 昨晚参观了 SpaceX 的 Colossus 1 和 2 超级计算机，今天早上又参观了杜克发电厂和 Colossus 2。\n\n他感谢 SpaceX 团队和承包商“创造了世界速度记录，带来了令人难以置信的在线计算量”，并感谢"
-    },
-    {
-      "text": "Did a walkthrough of SpaceX Colossus 1 &amp; 2 last night and then our Duke powerplant &amp; Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of",
-      "link": "https://x.com/elonmusk/status/2129280423226380508",
-      "date": "Sat Dec 05 18:23:07 +0000 2026",
-      "tweet_id": "2129280423226380508",
-      "ctx_done": 1,
-      "text_zh": "昨晚演练了 SpaceX Colossus 1 和 Colossus 2，今天早上又演练了我们的 Duke 动力装置和 Colossus 2。他们看起来棒极了！\n \n非常感谢 SpaceX 团队和承包商，他们所做的工作令人惊叹，创造了世界速度记录，带来了令人难以置信的数量"
-    },
-    {
-      "text": "\"He is the ultimate simplifier, number one.\"\n\nJon McNeill on @elonmusk\n\nVideo: @HarvardHBS https://t.co/W8KVHITouS",
-      "link": "https://x.com/teslaownersSV/status/2129262909905584596",
-      "date": "Sat Dec 05 17:13:32 +0000 2026",
-      "tweet_id": "2129262909905584596",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129262889840050177/pu/vid/avc1/1280x720/gHfz2gbSyBY0jhUC.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129262889840050177/pu/img/WwPwDblLyOLYX_Me.jpg",
-          "local": "2129262909905584596_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129262889840050177/pu/vid/avc1/1280x720/gHfz2gbSyBY0jhUC.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129262889840050177/pu/img/WwPwDblLyOLYX_Me.jpg",
-          "local": "2129262909905584596_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“他是终极简化者，第一。”\n\n乔恩·麦克尼尔@elonmusk\n\n视频：@HarvardHBS https://t.co/W8KVHITouS"
-    },
-    {
-      "text": "JUST IN: Elon says SpaceX wants to rent more AI compute right now for Grok inference, so all unrented Colossus 2 capacity can focus on training.\n\nHe says rental prices are rising significantly for large GPU blocks with high-quality networking, and falling for blocks under about",
-      "link": "https://x.com/teslaownersSV/status/2129249678080225788",
-      "date": "Sat Dec 05 16:20:57 +0000 2026",
-      "tweet_id": "2129249678080225788",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
-        "text_zh": "@SemiAnalysis_ @farzyness SpaceX 发现具有高质量网络的大块 GPU 的 GPU 租赁价格大幅上涨。\n\n对于低于 5000 的小块 GPU 以及网络速度不是很重要的情况，价格正在下降。\n\n我们自己非常想租用 AI/SI 计算"
-      },
-      "ctx_done": 1,
-      "text_zh": "最新消息：Elon 表示 SpaceX 现在希望租用更多 AI 计算用于 Grok 推理，因此所有未租用的 Colossus 2 容量都可以专注于训练。\n\n他表示，具有高质量网络的大型 GPU 块的租金价格正在大幅上涨，而低于约 100 美元的块的租金价格则下降。"
-    },
-    {
-      "text": "JUST IN: SpaceX has positioned a Super Heavy booster horizontally inside the Starbase Gigabay, preparing it for transport to Florida.\n\nStarship is heading east.\n\nPhotos: @SpaceX https://t.co/BmENzXdP27",
-      "link": "https://x.com/teslaownersSV/status/2129248008025829526",
-      "date": "Sat Dec 05 16:14:19 +0000 2026",
-      "tweet_id": "2129248008025829526",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxrUXAAAL3yJ.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_3.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxrpXEAAbQ_O.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_4.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYybxryXwAAzn71.jpg?format=jpg&name=large",
-          "local": "2129248008025829526_5.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：SpaceX 在 Starbase Gigabay 内水平放置了一个超重型助推器，准备将其运送到佛罗里达州。\n\n星舰正在向东航行。\n\n照片：@SpaceX https://t.co/BmENzXdP27"
-    },
-    {
-      "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
-      "link": "https://x.com/elonmusk/status/2129238004443009475",
-      "date": "Sat Dec 05 15:34:34 +0000 2026",
-      "tweet_id": "2129238004443009475",
-      "reply_to": "SemiAnalysis_",
-      "ctx_done": 1,
-      "text_zh": "@SemiAnalysis_ @farzyness SpaceX 发现具有高质量网络的大块 GPU 的 GPU 租赁价格大幅上涨。\n\n对于低于 5000 的小块 GPU 以及网络速度不是很重要的情况，价格正在下降。\n\n我们自己非常想租用 AI/SI 计算"
-    },
-    {
-      "text": "“Failure is an option here. If things are not failing, you are not innovating enough.”\n\n— Elon Musk https://t.co/ekVoaV50yB",
-      "link": "https://x.com/teslaownersSV/status/2129229015349440514",
-      "date": "Sat Dec 05 14:58:51 +0000 2026",
-      "tweet_id": "2129229015349440514",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=large",
-          "local": "2129229015349440514_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYyKgXPagAAWQTd.jpg?format=jpg&name=large",
-          "local": "2129229015349440514_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“失败是一种选择。如果事情没有失败，那么你的创新还不够。”\n\n— 埃隆·马斯克 https://t.co/ekVoaV50yB"
-    },
-    {
-      "text": "SpaceX has finalized a major AI hardware lease worth up to $51.3 billion with an Apollo-managed entity, expanding its original commitment of approximately $40 billion announced in October 2026.\n\n- The deal will finance the acquisition of next-generation NVIDIA Vera Rubin GPUs and https://t.co/q986qB3Xzy",
-      "link": "https://x.com/teslaownersSV/status/2129228702609506782",
-      "date": "Sat Dec 05 14:57:36 +0000 2026",
-      "tweet_id": "2129228702609506782",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=large",
-          "local": "2129228702609506782_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYyKOEIaAAAHFvY.jpg?format=jpg&name=large",
-          "local": "2129228702609506782_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "SpaceX 已与 Apollo 管理的实体敲定了价值高达 513 亿美元的主要人工智能硬件租赁，扩大了其 2026 年 10 月宣布的约 400 亿美元的最初承诺。\n\n- 该交易将为收购下一代 NVIDIA Vera Rubin GPU 和 https://t.co/q986qB3Xzy 提供资金"
-    },
-    {
-      "text": "Elon Musk on the shared autonomy fleet:\n\n\"Absolutely, this is what will happen. So there will be a shared autonomy fleet where you buy your car and you can choose to use that car exclusively. You could choose to have it be used only by friends and family. You can choose to share https://t.co/gEmAQ6YJ4A",
-      "link": "https://x.com/teslaownersSV/status/2129223727300616351",
-      "date": "Sat Dec 05 14:37:50 +0000 2026",
-      "tweet_id": "2129223727300616351",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129223713992134656/pu/vid/avc1/1280x720/ubZB-DgHj68FKpmK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129223713992134656/pu/img/DPkgmyX9NKVFamSE.jpg",
-          "local": "2129223727300616351_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129223713992134656/pu/vid/avc1/1280x720/ubZB-DgHj68FKpmK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129223713992134656/pu/img/DPkgmyX9NKVFamSE.jpg",
-          "local": "2129223727300616351_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 谈共享自动驾驶车队：\n\n“当然，这就是将会发生的事情。因此，将会有一个共享的自动驾驶车队，您可以在其中购买汽车，并且可以选择专门使用该汽车。您可以选择仅由朋友和家人使用它。您可以选择共享https://t.co/gEmAQ6YJ4A"
-    },
-    {
-      "text": "Elon Musk on Tesla's hardest years: \"Tesla went through some very difficult times where it was on the ragged edge of survival.\"\n\n@elonmusk at the World Government Summit, Dubai, Feb 2023. Video: World Governments Summit https://t.co/h8H2sYwmKC",
-      "link": "https://x.com/teslaownersSV/status/2129179026065359339",
-      "date": "Sat Dec 05 11:40:12 +0000 2026",
-      "tweet_id": "2129179026065359339",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129179007182589952/pu/vid/avc1/1280x720/Iv5Pts7AdlUxC4cX.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129179007182589952/pu/img/fzfPjH9oPSB6Kp1O.jpg",
-          "local": "2129179026065359339_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129179007182589952/pu/vid/avc1/1280x720/Iv5Pts7AdlUxC4cX.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129179007182589952/pu/img/fzfPjH9oPSB6Kp1O.jpg",
-          "local": "2129179026065359339_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克谈到特斯拉最艰难的岁月：“特斯拉经历了一些非常困难的时期，处于生存的边缘。”\n\n@elonmusk 于 2023 年 2 月在迪拜举行的世界政府峰会。视频：世界政府峰会 https://t.co/h8H2sYwmKC"
-    },
-    {
-      "text": "Elon Musk on why Optimus is so hard:\n\n\"It's quite easy to do a demo... but to actually have a robot that can work in the real world without engineers babysitting it... It's a super hard problem.\"\n\n\"Scaling manufacturing for Optimus is at least 10 times harder than designing https://t.co/LAyeKjJWUf",
-      "link": "https://x.com/teslaownersSV/status/2129133819575837102",
-      "date": "Sat Dec 05 08:40:34 +0000 2026",
-      "tweet_id": "2129133819575837102",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
-          "local": "2129133819575837102_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129133798474354688/pu/vid/avc1/1280x720/FiNOOlAzDfovuSrG.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129133798474354688/pu/img/kENny4bbTAQzhES9.jpg",
-          "local": "2129133819575837102_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 解释了擎天柱为何如此困难：\n\n“做一个演示很容易……但要真正拥有一个可以在现实世界中工作而无需工程师照顾的机器人……这是一个非常困难的问题。”\n\n“扩大 Optimus 的制造规模至少比设计困难 10 倍 https://t.co/LAyeKjJWUf"
-    },
-    {
-      "text": "Grok @bot has completely changed my life.",
-      "link": "https://x.com/teslaownersSV/status/2129110130268807449",
-      "date": "Sat Dec 05 07:06:26 +0000 2026",
-      "tweet_id": "2129110130268807449",
-      "ctx_done": 1,
-      "text_zh": "Grok @bot 彻底改变了我的生活。"
-    },
-    {
-      "text": "Elon says gas cars will look quaint. When did you switch?\n\nhttps://t.co/wgnvfOfRli",
-      "link": "https://x.com/teslaownersSV/status/2129097192769990854",
-      "date": "Sat Dec 05 06:15:02 +0000 2026",
-      "tweet_id": "2129097192769990854",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Elon Musk on gas cars: \"People will look back on the internal combustion car era as a strange time.\"\n\n@elonmusk\n\nVideo: The Kilowatts https://t.co/iNA5a92Z3n",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
-            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
-            "local": "2129097192769990854q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
-            "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
-            "local": "2129097192769990854q_1.jpg"
-          }
-        ],
-        "text_zh": "埃隆·马斯克 (Elon Musk) 谈汽油汽车：“人们回顾内燃机汽车时代时，会觉得这是一个奇怪的时代。”\n\n@埃隆马斯克\n\n视频：千瓦 https://t.co/iNA5a92Z3n"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆说汽油车看起来会很古怪。你什么时候换的？\n\nhttps://t.co/wgnvfOfRli"
-    },
-    {
-      "text": "Hooking up Apple Health and @eightsleep to @bot is a must. https://t.co/38q8ZlOi9x",
-      "link": "https://x.com/teslaownersSV/status/2129084694780370961",
-      "date": "Sat Dec 05 05:25:22 +0000 2026",
-      "tweet_id": "2129084694780370961",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=large",
-          "local": "2129084694780370961_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYwHPzhbEAA7CRI.jpg?format=jpg&name=large",
-          "local": "2129084694780370961_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "m_franceschetti",
-        "text": "Starting today, @Grok can optimize your sleep. The @eightsleep connector is live on @bot\n\nYou can ask Grok to analyze your sleep metrics, change your Pod temperature anytime, or schedule alarms directly in the chat.\n\n@elonmusk the future of personal intelligence is physical. https://t.co/YEIpm7oW2v",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
-            "local": "2129084694780370961q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
-            "local": "2129084694780370961q_1.jpg"
-          }
-        ],
-        "text_zh": "从今天开始，@Grok 可以优化您的睡眠。 @eightsleep 连接器在 @bot 上上线\n\n您可以要求 Grok 分析您的睡眠指标、随时更改 Pod 温度或直接在聊天中安排闹钟。\n\n@elonmusk 个人智力的未来是物理的。 https://t.co/YEIpm7oW2v"
-      },
-      "ctx_done": 1,
-      "text_zh": "将 Apple Health 和 @eightsleep 连接到 @bot 是必须的。 https://t.co/38q8ZlOi9x"
-    },
-    {
-      "text": "JUST IN: SpaceX fired a single engine on Starship 43 to demonstrate a deorbit burn.\n\nThe static fire tests the burn Starship needs to come back down from space.\n\nPhoto: @SpaceX https://t.co/tt3ug4fTXW",
-      "link": "https://x.com/teslaownersSV/status/2129057832582447396",
-      "date": "Sat Dec 05 03:38:37 +0000 2026",
-      "tweet_id": "2129057832582447396",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=large",
-          "local": "2129057832582447396_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYvu0IXWgAEtzp5.jpg?format=jpg&name=large",
-          "local": "2129057832582447396_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：SpaceX 在 Starship 43 上点燃了一台发动机来演示脱轨燃烧。\n\n静态火焰测试星际飞船从太空返回所需的燃烧程度。\n\n照片：@SpaceX https://t.co/tt3ug4fTXW"
-    },
-    {
-      "text": "Elon, up close with a fully stacked Starship\n\nVideo: @Erdayastronaut, Starbase before Starship Flight 4, 2024 https://t.co/JORiW78ZTZ",
-      "link": "https://x.com/teslaownersSV/status/2129053419058925755",
-      "date": "Sat Dec 05 03:21:05 +0000 2026",
-      "tweet_id": "2129053419058925755",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129053398548766720/pu/vid/avc1/1280x720/ir-mTe0gPySbYbOT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129053398548766720/pu/img/O2-9-fuDY8vtq_Fx.jpg",
-          "local": "2129053419058925755_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129053398548766720/pu/vid/avc1/1280x720/ir-mTe0gPySbYbOT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129053398548766720/pu/img/O2-9-fuDY8vtq_Fx.jpg",
-          "local": "2129053419058925755_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆，近距离观察一艘完全堆叠的星舰\n\n视频：@Erdayastronaut，Starship Flight 4 之前的 Starbase，2024 年 https://t.co/JORiW78ZTZ"
-    },
-    {
-      "text": "On this day in 2024: xAI said Colossus, the Memphis supercomputer it built in a few months inside an old Electrolux factory, would grow from 100,000 GPUs to at least 1 million.\n\nBy September 2026, Colossus 1 and 2 had 780,000 GPUs, per @elonmusk. Colossus 2 alone is targeting https://t.co/BtTl9xcqIF",
-      "link": "https://x.com/teslaownersSV/status/2129044257432297738",
-      "date": "Sat Dec 05 02:44:41 +0000 2026",
-      "tweet_id": "2129044257432297738",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYvieErWEAARUdH.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYvieErWEAARUdH.jpg?format=jpg&name=large",
-          "local": "2129044257432297738_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYvieErWEAARUdH.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYvieErWEAARUdH.jpg?format=jpg&name=large",
-          "local": "2129044257432297738_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2024 年的今天：xAI 表示，它在伊莱克斯旧工厂中花费几个月时间建造的孟菲斯超级计算机 Colossus 的 GPU 数量将从 10 万个增加到至少 100 万个。\n\n根据 @elonmusk 的说法，到 2026 年 9 月，Colossus 1 和 Colossus 2 拥有 780,000 个 GPU。仅 Colossus 2 的目标是 https://t.co/BtTl9xcqIF"
-    },
-    {
-      "text": "Elon's test for a big idea: if it makes people giggle, you're probably onto something.\n\n\"You can tell when it gets the giggle factor, that's probably a good sign that we're onto something special.\"\n\nElon Musk, Tesla Annual Shareholder Meeting, 2025\n\n@elonmusk\n\nVideo: @Tesla https://t.co/Rfuz4X9nyx",
-      "link": "https://x.com/teslaownersSV/status/2129041181149429859",
-      "date": "Sat Dec 05 02:32:27 +0000 2026",
-      "tweet_id": "2129041181149429859",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129041164024049664/pu/vid/avc1/1280x720/iPmitfwQnB4h4GDG.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129041164024049664/pu/img/ftdYnvfIo3QcFcnY.jpg",
-          "local": "2129041181149429859_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2129041164024049664/pu/vid/avc1/1280x720/iPmitfwQnB4h4GDG.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2129041164024049664/pu/img/ftdYnvfIo3QcFcnY.jpg",
-          "local": "2129041181149429859_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆对一个伟大想法的测试：如果它让人们咯咯笑，那么你可能正在做某件事。\n\n“你可以看出它什么时候变得咯咯笑，这可能是一个好兆头，表明我们正在做一些特别的事情。”\n\n埃隆·马斯克 (Elon Musk)，特斯拉 2025 年年度股东大会\n\n@埃隆马斯克\n\n视频：@Tesla https://t.co/Rfuz4X9nyx"
-    },
-    {
-      "text": "Friday night question for Tesla owners.\n\nWho rides shotgun in your Tesla? Dog, cat, kid, best friend.\n\nDrop a photo of your co-pilot. Share yours.",
-      "link": "https://x.com/teslaownersSV/status/2128996493352686053",
-      "date": "Fri Dec 04 23:34:53 +0000 2026",
-      "tweet_id": "2128996493352686053",
-      "ctx_done": 1,
-      "text_zh": "周五晚上特斯拉车主的问题。\n\n谁在你的特斯拉里开猎枪？狗，猫，孩子，最好的朋友。\n\n放一张你副驾驶的照片。分享你的。"
-    },
-    {
-      "text": "Buy a @tesla",
-      "link": "https://x.com/teslaownersSV/status/2128982925941379522",
-      "date": "Fri Dec 04 22:40:58 +0000 2026",
-      "tweet_id": "2128982925941379522",
-      "quoted": {
-        "user": "bryanrbeal",
-        "text": "My wife just got a new @BMW . Took it into the dealership where she bought it to get the first oil change. Scheduled it online. Just an oil change. Had a confirmed appointment. Shows up to the dealer and they let her know they will need the car for THREE DAYS. For an oil change.",
-        "text_zh": "我妻子刚刚买了一辆新的@BMW。将其带到她购买的经销店进行第一次换油。网上预约了。只是换个油而已。有一个已确认的约会。出现在经销商那里，他们让她知道他们需要这辆车三天。用于换油。"
-      },
-      "ctx_done": 1,
-      "text_zh": "买一辆@tesla"
-    },
-    {
-      "text": "Elon Musk on Tesla's three pillars: solar to make the energy, batteries to store it, electric transport to use it.\n\nTesla is aiming for 100 GW a year of US solar production, an idea from Master Plan 1 in 2006.\n\n@elonmusk\n\nVideo: @Tesla https://t.co/xgKI39OIXU",
-      "link": "https://x.com/teslaownersSV/status/2128978073957581282",
-      "date": "Fri Dec 04 22:21:41 +0000 2026",
-      "tweet_id": "2128978073957581282",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128978046149332994/pu/vid/avc1/1280x720/0QxZyWp57OT1T_0k.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128978046149332994/pu/img/RKyl20iAM3jJLAyZ.jpg",
-          "local": "2128978073957581282_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128978046149332994/pu/vid/avc1/1280x720/0QxZyWp57OT1T_0k.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128978046149332994/pu/img/RKyl20iAM3jJLAyZ.jpg",
-          "local": "2128978073957581282_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克谈特斯拉的三大支柱：利用太阳能生产能源、利用电池储存能源、利用电力运输。\n\n特斯拉的目标是美国太阳能产量达到每年 100 吉瓦，这是 2006 年总体规划 1 中的一个想法。\n\n@埃隆马斯克\n\n视频：@Tesla https://t.co/xgKI39OIXU"
-    },
-    {
-      "text": "Starting today, @Grok can optimize your sleep. The @eightsleep connector is live on @bot\n\nYou can ask Grok to analyze your sleep metrics, change your Pod temperature anytime, or schedule alarms directly in the chat.\n\n@elonmusk the future of personal intelligence is physical. https://t.co/YEIpm7oW2v",
-      "link": "https://x.com/m_franceschetti/status/2128971119357001989",
-      "date": "Fri Dec 04 21:54:03 +0000 2026",
-      "tweet_id": "2128971119357001989",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
-          "local": "2128971119357001989_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2128970451443458048/vid/avc1/1080x1920/0oZMfzf6cSYtfUMX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128970451443458048/img/Im_GDS5m-NjhosCG.jpg",
-          "local": "2128971119357001989_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "从今天开始，@Grok 可以优化您的睡眠。 @eightsleep 连接器在 @bot 上上线\n\n您可以要求 Grok 分析您的睡眠指标、随时更改 Pod 温度或直接在聊天中安排闹钟。\n\n@elonmusk 个人智力的未来是物理的。 https://t.co/YEIpm7oW2v"
-    },
-    {
-      "text": "The most entertaining outcome is the most likely. https://t.co/D2ODV1EPbY",
-      "link": "https://x.com/teslaownersSV/status/2128970313212026958",
-      "date": "Fri Dec 04 21:50:51 +0000 2026",
-      "tweet_id": "2128970313212026958",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYufJs0aUAAmb_p.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYufJs0aUAAmb_p.jpg?format=jpg&name=large",
-          "local": "2128970313212026958_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYufJs0aUAAmb_p.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYufJs0aUAAmb_p.jpg?format=jpg&name=large",
-          "local": "2128970313212026958_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@Jason @BillGates I’m happy to join if he does 😜",
-        "text_zh": "@Jason @BillGates 如果他愿意的话我很高兴加入 😜"
-      },
-      "ctx_done": 1,
-      "text_zh": "最有趣的结果是最有可能的。 https://t.co/D2ODV1EPbY"
-    },
-    {
-      "text": "JUST IN: SpaceX has signed a deal with an Apollo-managed entity to lease up to about $51.3 billion of GPU pods and related equipment for its data centers, per a new SEC filing.\n\nThe agreement, signed December 1:\n- Leases of roughly five years each, in tranches\n- About 8.28% https://t.co/egr42YCUyz",
-      "link": "https://x.com/teslaownersSV/status/2128967628295123006",
-      "date": "Fri Dec 04 21:40:11 +0000 2026",
-      "tweet_id": "2128967628295123006",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYucxpNXcAAvBTa.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYucxpNXcAAvBTa.jpg?format=jpg&name=large",
-          "local": "2128967628295123006_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYucxpNXcAAvBTa.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYucxpNXcAAvBTa.jpg?format=jpg&name=large",
-          "local": "2128967628295123006_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "最新消息：根据美国证券交易委员会 (SEC) 的一份新文件，SpaceX 已与 Apollo 管理的一家实体签署了一项协议，为其数据中心租赁价值约 513 亿美元的 GPU 舱和相关设备。\n\n该协议于 12 月 1 日签署：\n- 分批租约，每次约五年\n- 约 8.28% https://t.co/egr42YCUyz"
-    },
-    {
-      "text": "JUST IN: President Trump highlighted SpaceX and Tesla's $17 billion Terafab chip project in Texas at today's TSMC groundbreaking in Phoenix.\n\n\"SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That's Elon.\"\n\n@elonmusk\n\nVideo: https://t.co/RXnfO6rkjI",
-      "link": "https://x.com/teslaownersSV/status/2128963690221191616",
-      "date": "Fri Dec 04 21:24:32 +0000 2026",
-      "tweet_id": "2128963690221191616",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128963675004256256/pu/vid/avc1/1280x720/1qpIiENStxJyWp9M.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128963675004256256/pu/img/694_QI02T-eqtRza.jpg",
-          "local": "2128963690221191616_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128963675004256256/pu/vid/avc1/1280x720/1qpIiENStxJyWp9M.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128963675004256256/pu/img/694_QI02T-eqtRza.jpg",
-          "local": "2128963690221191616_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "上一篇：今天，台积电在凤凰城举行的奠基仪式上，特朗普总统强调了 SpaceX 和特斯拉在德克萨斯州价值 170 亿美元的 Terafab 芯片项目。\n\n“SpaceX 和特斯拉正花费 170 亿美元在德克萨斯州建造一座巨大的半导体工厂。这就是埃隆。”\n\n@埃隆马斯克\n\n视频：https://t.co/RXnfO6rkjI"
-    },
-    {
-      "text": "Roads were built for eyes and brains. That's why Tesla FSD runs on cameras and neural nets.\n\n@elonmusk in our 2022 interview: \"The streets were designed for eyes and biological neural nets. That's what the entire road system was designed for. ... Cameras and digital neural nets https://t.co/6sQIu7r2aK",
-      "link": "https://x.com/teslaownersSV/status/2128945501831577870",
-      "date": "Fri Dec 04 20:12:16 +0000 2026",
-      "tweet_id": "2128945501831577870",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128945475155857410/pu/vid/avc1/1280x720/70Ake-Dlkg_fcdDz.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128945475155857410/pu/img/rplrAHkhWCwo66yB.jpg",
-          "local": "2128945501831577870_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128945475155857410/pu/vid/avc1/1280x720/70Ake-Dlkg_fcdDz.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128945475155857410/pu/img/rplrAHkhWCwo66yB.jpg",
-          "local": "2128945501831577870_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "道路是为眼睛和大脑而建的。这就是 Tesla FSD 在摄像头和神经网络上运行的原因。\n\n@elonmusk 在我们 2022 年的采访中：“街道是为眼睛和生物神经网络而设计的。这就是整个道路系统的设计目的......相机和数字神经网络 https://t.co/6sQIu7r2aK"
-    },
-    {
-      "text": "Elon Musk on gas cars: \"People will look back on the internal combustion car era as a strange time.\"\n\n@elonmusk\n\nVideo: The Kilowatts https://t.co/iNA5a92Z3n",
-      "link": "https://x.com/teslaownersSV/status/2128936537391829411",
-      "date": "Fri Dec 04 19:36:38 +0000 2026",
-      "tweet_id": "2128936537391829411",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
-          "local": "2128936537391829411_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2128936515526934528/pu/vid/avc1/1280x720/aKnc0XON85XSRHW0.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128936515526934528/pu/img/o8LegMhTdkzuzF0s.jpg",
-          "local": "2128936537391829411_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 谈汽油汽车：“人们回顾内燃机汽车时代时，会觉得这是一个奇怪的时代。”\n\n@埃隆马斯克\n\n视频：千瓦 https://t.co/iNA5a92Z3n"
     }
   ]
 }

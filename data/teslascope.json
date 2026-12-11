@@ -1,8 +1,30 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-11T05:38:58Z",
-  "count": 46,
+  "updated_at": "2026-12-11T23:11:27Z",
+  "count": 45,
   "tweets": [
+    {
+      "text": "Throughout this year, we received over a hundred requests for a wave placement detection feature. Ask and you shall receive.\n\nOn our web platform (&amp; coming soon to our iOS app), you can now see how far into a wave you typically receive an update.\n\nAvailable to everyone, for free. https://t.co/5Xo8qSiauV",
+      "link": "https://x.com/teslascope/status/2131501222633086979",
+      "date": "Fri Dec 11 21:27:47 +0000 2026",
+      "tweet_id": "2131501222633086979",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZSbsmqa8AAp72S.png?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZSbsmqa8AAp72S.png?format=jpg&name=large",
+          "local": "2131501222633086979_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZSbsmqa8AAp72S.png?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZSbsmqa8AAp72S.png?format=jpg&name=large",
+          "local": "2131501222633086979_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "今年全年，我们收到了一百多个关于波位置检测功能的请求。询问，你就会收到。\n\n在我们的网络平台（以及即将推出的 iOS 应用程序）上，您现在可以看到您通常收到更新的波次。\n\n所有人都可以免费使用。 https://t.co/5Xo8qSiauV"
+    },
     {
       "text": "The 1.0.0 update of our iOS app is now available for all users on TestFlight, with support for the iPhone Duo and a trove of other features. 🎉\n\nWe'll continue improving the Duo experience based on your continued feedback. Thank you for your patience!",
       "link": "https://x.com/teslascope/status/2129383522834202979",
@@ -573,27 +595,6 @@
       "tweet_id": "2120554168079286769",
       "ctx_done": 1,
       "text_zh": "我们注意到荷兰格尔德兰的 Model X AWD (2023) 上有新的特斯拉软件更新 2026.39.100。请在此处查看此更新的推出：teslascope.com/software/2026...\n\n这要么是工厂更新（最近交付的车辆），要么是针对欧洲的新全自动驾驶版本。\n\n链接\n\n\n\n2026.39.100 Tesla 软件发布说明和统计 - Teslascope\n\nTesla 软件更新的发行说明和发布，2026.39.100。\nteslascope.com"
-    },
-    {
-      "text": "Throughout the years, we've spoken to some incredible teams in the EV and Tesla space and few are as exemplary as Unplugged Performance / @UnpluggedTesla.\n\nIf anyone could execute on this offer and properly handle a Cybertruck line, it would be their team.\n\nWe fully support this.",
-      "link": "https://x.com/teslascope/status/2120291055937659109",
-      "date": "Tue Nov 10 23:02:35 +0000 2026",
-      "tweet_id": "2120291055937659109",
-      "quoted": {
-        "user": "UnpluggedTesla",
-        "text": "An open offer to Tesla: We fully support putting Cybercab first, and we’d be glad to take the Cybertruck line off your hands.\nWe’d fund it with a consortium of investors and run it at no cost to Tesla’s floor space, headcount, or focus. All of that goes to Cybercab. Cybercab gets",
-        "text_zh": "向特斯拉提出的公开报价：我们完全支持将 Cyber​​cab 放在首位，并且我们很高兴将 Cyber​​truck 产品线从您手中夺走。\n我们将与投资者财团一起为其提供资金，并在不影响特斯拉占地面积、员工数量或重点的情况下运行它。所有这些都归Cyber​​cab所有。网络出租车得到"
-      },
-      "ctx_done": 1,
-      "text_zh": "多年来，我们与电动汽车和特斯拉领域的一些令人难以置信的团队进行了交谈，其中很少有像 Unplugged Performance / @UnpluggedTesla 这样的典范。\n\n如果有人能够执行此提议并正确处理 Cyber​​truck 生产线，那一定是他们的团队。\n\n我们完全支持这一点。"
-    },
-    {
-      "text": "An open offer to Tesla: We fully support putting Cybercab first, and we’d be glad to take the Cybertruck line off your hands.\nWe’d fund it with a consortium of investors and run it at no cost to Tesla’s floor space, headcount, or focus. All of that goes to Cybercab. Cybercab gets",
-      "link": "https://x.com/UnpluggedTesla/status/2120260506904846421",
-      "date": "Tue Nov 10 21:01:12 +0000 2026",
-      "tweet_id": "2120260506904846421",
-      "ctx_done": 1,
-      "text_zh": "向特斯拉提出的公开报价：我们完全支持将 Cyber​​cab 放在首位，并且我们很高兴将 Cyber​​truck 产品线从您手中夺走。\n我们将与投资者财团一起为其提供资金，并在不影响特斯拉占地面积、员工数量或重点的情况下运行它。所有这些都归Cyber​​cab所有。网络出租车得到"
     }
   ]
 }
