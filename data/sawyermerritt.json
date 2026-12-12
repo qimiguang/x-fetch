@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-11T23:12:09Z",
-  "count": 73,
+  "updated_at": "2026-12-12T14:24:01Z",
+  "count": 72,
   "tweets": [
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
@@ -822,14 +822,6 @@
       "tweet_id": "2120557301559910797",
       "ctx_done": 1,
       "text_zh": "新款 Starlink Mini 2 已订购！"
-    },
-    {
-      "text": "JUST IN: Finland approves Tesla FSD system",
-      "link": "https://x.com/Kalshi/status/2120471661954638169#m",
-      "date": "Wed, 11 Nov 2026 11:00:15 GMT",
-      "tweet_id": "2120471661954638169",
-      "ctx_done": 1,
-      "text_zh": "刚刚：芬兰批准特斯拉 FSD 系统"
     }
   ]
 }
