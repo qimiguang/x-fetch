@@ -1,8 +1,30 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-13T21:13:17Z",
-  "count": 50,
+  "updated_at": "2026-12-14T13:27:56Z",
+  "count": 48,
   "tweets": [
+    {
+      "text": "Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc.\n\nOverall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr",
+      "link": "https://x.com/SawyerMerritt/status/2132305805550506361",
+      "date": "Mon Dec 14 02:44:55 +0000 2026",
+      "tweet_id": "2132305805550506361",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132302850642374656/vid/avc1/3840x2160/GsjXlPcvfzxrO6OH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132302850642374656/img/CF9ZHC8trKDtsrJr.jpg",
+          "local": "2132305805550506361_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132302850642374656/vid/avc1/3840x2160/GsjXlPcvfzxrO6OH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132302850642374656/img/CF9ZHC8trKDtsrJr.jpg",
+          "local": "2132305805550506361_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "这是我今晚在 @Tesla FSD V15.1.1 上的第一次 16 分钟驾驶。我回顾了 2026 年假期更新中的一些新功能，包括 Grok Bot、圣诞老人模式、新的后视摄像头功能、弹出地图等。\n\n总的来说，V15.1.1 在我的初次驾驶中给人一种优雅和自信的感觉。 https://t.co/Ztbsbo1xDr"
+    },
     {
       "text": "Tesla has started sending out invites to their 2026 annual shareholder meeting at Giga Texas on Dec 3rd.",
       "link": "https://x.com/SawyerMerritt/status/2123949300145144276#m",
@@ -515,30 +537,6 @@
       "tweet_id": "2121248130620346584",
       "ctx_done": 1,
       "text_zh": "联合航空首席执行官在 @Starlink Wi-Fi 的新采访中：\n\n“Wi-Fi 是人们选择航空公司航班的首要原因。我认为这是我们在美联航 100 年历史中所拥有的最大的近期竞争优势。这确实是促使客户尝试美联航的原因，因为他们想要星链。顺便说一句，当我们[很快]开通肯尼迪国际机场时，所有肯尼迪航班 100% 将在星链上运行。”"
-    },
-    {
-      "text": "Tesla has removed the $41,990 Model Y AWD trim from the U.S. order page.\n\nAlso, all Model Y Premium trims are now sold out for 2026, with estimated delivery dates for new orders now showing Jan 2027-March 2027 (from Dec 2026-Jan 2027).\n\nModel Y L estimated delivery dates for new orders have also changed to Feb-April 2027 (from Jan-March 2027).",
-      "link": "https://x.com/SawyerMerritt/status/2121106496528216535#m",
-      "date": "Fri, 13 Nov 2026 05:02:51 GMT",
-      "tweet_id": "2121106496528216535",
-      "ctx_done": 1,
-      "text_zh": "特斯拉已从美国订单页面删除了价值 41,999 美元的 Model Y AWD 内饰。\n\n此外，2026 年的所有 Model Y Premium 车型现已售罄，新订单的预计交付日期目前显示为 2027 年 1 月至 2027 年 3 月（从 2026 年 12 月至 2027 年 1 月）。\n\nModel Y L 新订单的预计交付日期也更改为 2027 年 2 月至 4 月（原为 2027 年 1 月至 3 月）。"
-    },
-    {
-      "text": "Ship 42 moves to the Starbase pad ahead of launch",
-      "link": "https://x.com/SpaceX/status/2121044579470233638#m",
-      "date": "Fri, 13 Nov 2026 00:56:49 GMT",
-      "tweet_id": "2121044579470233638",
-      "ctx_done": 1,
-      "text_zh": "42 号船在发射前移至 Starbase 发射台"
-    },
-    {
-      "text": "Morgan Stanley’s Adam Jonas in new @SpaceX note on flight 15:\n\n“We do not believe the stock market fully appreciates the significance. A successful catch of both the booster and the ship is likely to be a material positive for the stock, and an even bigger positive for the business, de-risking the greater TAMs across each major segment of the company.\n\nStarship is a key scale enabler for SpaceX. The \"Space\" segment represents just $8 of our $300 price target, but we believe Starship is the #1 TAM expansion opportunity for both the Connectivity & Enterprise AI businesses (95% of PT) - enabling orders of magnitude more bandwidth per launch and opening the doors to orbital compute and the much wider space-related TAM (lunar infrastructure, orbital manufacturing, resource extraction, etc.).”",
-      "link": "https://x.com/SawyerMerritt/status/2121022747375530158#m",
-      "date": "Thu, 12 Nov 2026 23:30:04 GMT",
-      "tweet_id": "2121022747375530158",
-      "ctx_done": 1,
-      "text_zh": "摩根士丹利 (Morgan Stanley) 的亚当·乔纳斯 (Adam Jonas) 在 @SpaceX 关于 15 号航班的新说明中写道：\n\n“我们认为股市并未充分认识到这一重要性。成功捕获助推器和船只可能会对股票产生重大利好，对业务来说甚至会产生更大的利好，从而降低公司每个主要部门更大的 TAM 风险。\n\nStarship 是 SpaceX 规模化的关键推动者。 “太空”部分仅占我们 300 美元目标价格中的 8 美元，但我们相信 Starship 是连接和企业人工智能业务（占 PT 的 95%）的第一大 TAM 扩展机会 - 每次发射的带宽增加了几个数量级，并为轨道计算和更广泛的太空相关 TAM（月球基础设施、轨道制造、资源开采等）打开了大门。”"
     }
   ]
 }

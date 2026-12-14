@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-13T21:13:07Z",
-  "count": 48,
+  "updated_at": "2026-12-14T13:27:38Z",
+  "count": 49,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.1 drives down the 101 to Koreatown https://t.co/EROS6cssvA",
+      "link": "https://x.com/wholemars/status/2132399705082716530",
+      "date": "Mon Dec 14 08:58:02 +0000 2026",
+      "tweet_id": "2132399705082716530",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132397898168197120/vid/avc1/3840x2160/OjFmbXS8i-EYg--0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132397898168197120/img/qYFEx7plAe9_rbZj.jpg",
+          "local": "2132399705082716530_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132397898168197120/vid/avc1/3840x2160/OjFmbXS8i-EYg--0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132397898168197120/img/qYFEx7plAe9_rbZj.jpg",
+          "local": "2132399705082716530_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.1.1 沿着 101 路行驶至韩国城 https://t.co/EROS6cssvA"
+    },
     {
       "text": "One of my favorite things about FSD 15 is how it makes self-driving in rough weather feel as safe and comfortable as a sunny day. https://t.co/q4xl9NG2rc",
       "link": "https://x.com/wholemars/status/2131135317747056981",

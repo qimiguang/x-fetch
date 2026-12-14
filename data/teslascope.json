@@ -1,8 +1,42 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-13T21:11:52Z",
-  "count": 39,
+  "updated_at": "2026-12-14T13:25:43Z",
+  "count": 41,
   "tweets": [
+    {
+      "text": "This initial deployment of Full Self-Driving V15.1.1 + the Holiday Update is only available on Model Y in North America at this time. All other models remain excluded as with prior V15 builds.\n\nSo why don't we include this information in the initial update detection?\n\nWhen Tesla",
+      "link": "https://x.com/teslascope/status/2132278976915882463",
+      "date": "Mon Dec 14 00:58:18 +0000 2026",
+      "tweet_id": "2132278976915882463",
+      "quoted": {
+        "user": "teslascope",
+        "text": "Full Self-Driving V15.1.1 is now rolling out for the first time, alongside the Tesla Holiday Update.",
+        "text_zh": "全自动驾驶 V15.1.1 现已与特斯拉假期更新一起首次推出。"
+      },
+      "ctx_done": 1,
+      "text_zh": "全自动驾驶 V15.1.1 + 假期更新的初始部署目前仅适用于北美的 Model Y。与之前的 V15 版本一样，所有其他型号仍被排除在外。\n\n那么为什么我们不将这些信息包含在初始更新检测中呢？\n\n当特斯拉"
+    },
+    {
+      "text": "Full Self-Driving V15.1.1 is now rolling out for the first time, alongside the Tesla Holiday Update.",
+      "link": "https://x.com/teslascope/status/2132252939809165684",
+      "date": "Sun Dec 13 23:14:50 +0000 2026",
+      "tweet_id": "2132252939809165684",
+      "quoted": {
+        "user": "teslascope",
+        "text": "The following feature is included: FSD (Supervised) v15.1.1\n\nhttps://teslascope.com/software/2026.44.25.6#release-note-feature-3708",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZdIcNjXgAElTzm.png?name=orig",
+            "full": "https://pbs.twimg.com/media/HZdIcNjXgAElTzm.png?name=orig",
+            "local": "2132252939809165684q_0.jpg"
+          }
+        ],
+        "text_zh": "包含以下功能：FSD（受监督）v15.1.1\n\nhttps://teslascope.com/software/2026.44.25.6#release-note-feature-3708"
+      },
+      "ctx_done": 1,
+      "text_zh": "全自动驾驶 V15.1.1 现已与特斯拉假期更新一起首次推出。"
+    },
     {
       "text": "Throughout this year, we received over a hundred requests for a wave placement detection feature. Ask and you shall receive.\n\nOn our web platform (&amp; coming soon to our iOS app), you can now see how far into a wave you typically receive an update.\n\nAvailable to everyone, for free. https://t.co/5Xo8qSiauV",
       "link": "https://x.com/teslascope/status/2131501222633086979",
