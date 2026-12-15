@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-14T13:27:38Z",
-  "count": 49,
+  "updated_at": "2026-12-15T12:02:03Z",
+  "count": 50,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.2 feels like Robotaxi software on your personal Tesla https://t.co/6GH7JIIPOB",
+      "link": "https://x.com/wholemars/status/2132735384153112651",
+      "date": "Tue Dec 15 07:11:54 +0000 2026",
+      "tweet_id": "2132735384153112651",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132731576421433344/vid/avc1/3840x2160/WNOGFVAtnJEb_RoR.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132731576421433344/img/WorjJBtb5vTRr6uX.jpg",
+          "local": "2132735384153112651_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132731576421433344/vid/avc1/3840x2160/WNOGFVAtnJEb_RoR.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132731576421433344/img/WorjJBtb5vTRr6uX.jpg",
+          "local": "2132735384153112651_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla 自动驾驶 15.1.2 感觉就像您个人 Tesla 上的 Robotaxi 软件 https://t.co/6GH7JIIPOB"
+    },
     {
       "text": "Tesla Self-Driving 15.1.1 drives down the 101 to Koreatown https://t.co/EROS6cssvA",
       "link": "https://x.com/wholemars/status/2132399705082716530",
