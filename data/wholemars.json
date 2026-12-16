@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-15T12:02:03Z",
-  "count": 50,
+  "updated_at": "2026-12-16T05:49:28Z",
+  "count": 51,
   "tweets": [
+    {
+      "text": "It's crazy that Europe will be starting their FSD journey in the era of V15.\n\nHere's Tesla Self-Driving 15.1.2 driving me from Beverly Hills to Santa Monica. https://t.co/gJM3tE0wZZ",
+      "link": "https://x.com/wholemars/status/2132877013019222518",
+      "date": "Tue Dec 15 16:34:41 +0000 2026",
+      "tweet_id": "2132877013019222518",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132763723970531328/vid/avc1/3840x2160/esRSex11tIo6k7YO.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132763723970531328/img/e4R-o4pNPNsPx_SS.jpg",
+          "local": "2132877013019222518_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132763723970531328/vid/avc1/3840x2160/esRSex11tIo6k7YO.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132763723970531328/img/e4R-o4pNPNsPx_SS.jpg",
+          "local": "2132877013019222518_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "欧洲将在V15时代开始他们的FSD之旅，这真是太疯狂了。\n\n这是特斯拉自动驾驶 15.1.2 载我从比佛利山庄到圣莫尼卡。 https://t.co/gJM3tE0wZZ"
+    },
     {
       "text": "Tesla Self-Driving 15.1.2 feels like Robotaxi software on your personal Tesla https://t.co/6GH7JIIPOB",
       "link": "https://x.com/wholemars/status/2132735384153112651",
