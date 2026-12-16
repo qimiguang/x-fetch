@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-16T05:49:28Z",
-  "count": 51,
+  "updated_at": "2026-12-16T07:27:23Z",
+  "count": 52,
   "tweets": [
+    {
+      "text": "My first test of Tesla Self-Driving 15.1.2 in the daytime https://t.co/tw69m6HdLg",
+      "link": "https://x.com/wholemars/status/2133078039458361464",
+      "date": "Wed Dec 16 05:53:29 +0000 2026",
+      "tweet_id": "2133078039458361464",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133068698957361154/vid/avc1/3840x2160/Sbkoyo6z5UJzXjbt.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133068698957361154/img/jYAb0s8pApWXGCVi.jpg",
+          "local": "2133078039458361464_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133068698957361154/vid/avc1/3840x2160/Sbkoyo6z5UJzXjbt.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133068698957361154/img/jYAb0s8pApWXGCVi.jpg",
+          "local": "2133078039458361464_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我在白天第一次测试 Tesla 自动驾驶 15.1.2 https://t.co/tw69m6HdLg"
+    },
     {
       "text": "It's crazy that Europe will be starting their FSD journey in the era of V15.\n\nHere's Tesla Self-Driving 15.1.2 driving me from Beverly Hills to Santa Monica. https://t.co/gJM3tE0wZZ",
       "link": "https://x.com/wholemars/status/2132877013019222518",
