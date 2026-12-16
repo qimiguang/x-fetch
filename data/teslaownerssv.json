@@ -1,8 +1,138 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-16T16:59:18Z",
+  "updated_at": "2026-12-16T23:53:34Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Officially on Spotify @tslabeatpodcast \n\nhttps://t.co/ef5afC5ron https://t.co/IIUqXpn5n5",
+      "link": "https://x.com/teslaownersSV/status/2133331095416709533",
+      "date": "Wed Dec 16 22:39:03 +0000 2026",
+      "tweet_id": "2133331095416709533",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZsdU1TaMAAWoJu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZsdU1TaMAAWoJu.jpg?format=jpg&name=large",
+          "local": "2133331095416709533_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZsdU1TaMAAWoJu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZsdU1TaMAAWoJu.jpg?format=jpg&name=large",
+          "local": "2133331095416709533_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "正式在 Spotify 上@tslabeatpodcast \n\nhttps://t.co/ef5afC5ron https://t.co/IIUqXpn5n5"
+    },
+    {
+      "text": "Roundabout is super clear on FSD v15 with Reality View. https://t.co/6Q6oEDTwY8",
+      "link": "https://x.com/teslaownersSV/status/2133290536740295097",
+      "date": "Wed Dec 16 19:57:53 +0000 2026",
+      "tweet_id": "2133290536740295097",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133290295764848640/vid/avc1/2160x3840/SIU7SEZ31Ax3EVzF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133290295764848640/img/BpQ7NCbl8lHXTFHD.jpg",
+          "local": "2133290536740295097_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133290295764848640/vid/avc1/2160x3840/SIU7SEZ31Ax3EVzF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133290295764848640/img/BpQ7NCbl8lHXTFHD.jpg",
+          "local": "2133290536740295097_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "环岛在具有现实视图的 FSD v15 上非常清晰。 https://t.co/6Q6oEDTwY8"
+    },
+    {
+      "text": "RT @m_franceschetti: Let’s settle who slept best this year.\n\nYour 2026 Year in Sleep is live in the app now. Update to the latest version t…",
+      "link": "https://x.com/teslaownersSV/status/2133268078477869113",
+      "date": "Wed Dec 16 18:28:38 +0000 2026",
+      "tweet_id": "2133268078477869113",
+      "ctx_done": 1,
+      "text_zh": "RT @m_franceschetti：让我们来看看今年谁睡得最好。\n\n您的 2026 年睡眠年现已在应用程序中上线。更新到最新版本..."
+    },
+    {
+      "text": "Let’s settle who slept best this year.\n\nYour 2026 Year in Sleep is live in the app now. Update to the latest version to access it.\n\nReply here with a screenshot of your score to get added to the public leaderboard automatically, or join straight from the app. https://t.co/QigEGPucWV",
+      "link": "https://x.com/m_franceschetti/status/2133260556035354960",
+      "date": "Wed Dec 16 17:58:45 +0000 2026",
+      "tweet_id": "2133260556035354960",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZrcZ9cXAAA3ZhA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZrcZ9cXAAA3ZhA.jpg?format=jpg&name=large",
+          "local": "2133260556035354960_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZrc76wW0AEXnmP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZrc76wW0AEXnmP.jpg?format=jpg&name=large",
+          "local": "2133260556035354960_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZrcZ9cXAAA3ZhA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZrcZ9cXAAA3ZhA.jpg?format=jpg&name=large",
+          "local": "2133260556035354960_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZrc76wW0AEXnmP.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZrc76wW0AEXnmP.jpg?format=jpg&name=large",
+          "local": "2133260556035354960_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "让我们来看看今年谁睡得最好。\n\n您的 2026 年睡眠年现已在应用程序中上线。更新到最新版本即可访问它。\n\n在此处回复并附上您的分数屏幕截图，即可自动添加到公共排行榜，或直接从应用程序加入。 https://t.co/QigEGPucWV"
+    },
+    {
+      "text": "NEWS: Microsoft is expanding Grok AI access across its Copilot ecosystem, bringing it to more business tools beyond the Frontier program.\n\nStarting December 15, 2026, businesses can use Grok through Copilot Chat, Cowork, Studio, Word, Excel, and PowerPoint.\nThe integration https://t.co/rcWdIhkOWa",
+      "link": "https://x.com/teslaownersSV/status/2133258321142632912",
+      "date": "Wed Dec 16 17:49:52 +0000 2026",
+      "tweet_id": "2133258321142632912",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZra-e9bsAAS4Am.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZra-e9bsAAS4Am.jpg?format=jpg&name=large",
+          "local": "2133258321142632912_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZra-e9bsAAS4Am.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZra-e9bsAAS4Am.jpg?format=jpg&name=large",
+          "local": "2133258321142632912_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：微软正在其 Copilot 生态系统中扩展 Grok AI 访问权限，将其引入 Frontier 计划之外的更多业务工具。\n\n从 2026 年 12 月 15 日开始，企业可以通过 Copilot Chat、Cowork、Studio、Word、Excel 和 PowerPoint 使用 Grok。\n集成 https://t.co/rcWdIhkOWa"
+    },
+    {
+      "text": "Starship coming down on its engines and settling right into the tower's arms.\n\nOne month since the first Starship catch, and it still looks impossible. \n\nEngineering really is magic. https://t.co/lc0IQrCzQ7",
+      "link": "https://x.com/teslaownersSV/status/2133254885927997547",
+      "date": "Wed Dec 16 17:36:13 +0000 2026",
+      "tweet_id": "2133254885927997547",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133254264860606464/vid/avc1/1080x1920/DtRPjKn5kiwJWudx.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133254264860606464/img/LP7xSjkKLVDI8jmK.jpg",
+          "local": "2133254885927997547_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133254264860606464/vid/avc1/1080x1920/DtRPjKn5kiwJWudx.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133254264860606464/img/LP7xSjkKLVDI8jmK.jpg",
+          "local": "2133254885927997547_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰发动引擎坠落，落入塔的怀抱中。\n\n距离第一次捕获星舰已有一个月了，这看起来仍然是不可能的。 \n\n工程确实很神奇。 https://t.co/lc0IQrCzQ7"
+    },
     {
       "text": "BREAKING: Tesla has applied for a permit to test fully driverless vehicles on California's public roads.\n\nBloomberg reports the application, and the California DMV says it is under review. https://t.co/jBNlZy5b5o",
       "link": "https://x.com/teslaownersSV/status/2133241397289300401",
@@ -4047,132 +4177,6 @@
       "tweet_id": "2131103882117795953",
       "ctx_done": 1,
       "text_zh": "RT @teslaownersSV：冬天来了❄️\n\n冬季汽车套件的 5 件必需品：\n\n- 温暖的毯子 \n- 冬季手套 \n- 急救箱\n- 轮胎充气…"
-    },
-    {
-      "text": "RT @FeelTheBass86: If you care about Nicki Minaj’s safety, take action today\n\nFor years, Nicki has faced repeated swatting (false emergency…",
-      "link": "https://x.com/teslaownersSV/status/2131093814442090854",
-      "date": "Thu Dec 10 18:28:53 +0000 2026",
-      "tweet_id": "2131093814442090854",
-      "ctx_done": 1,
-      "text_zh": "RT @FeelTheBass86：如果您关心 Nicki Minaj 的安全，请立即采取行动\n\n多年来，Nicki 多次面临殴打（虚假紧急情况......"
-    },
-    {
-      "text": "JUST IN: Tesla's Robotaxi fleet has now driven over 12 million miles autonomously\n\nThat's up from 11.26 million on Dec 7, the same week Cybercab rides opened to the public in Miami.\n\nSource: Tesla\n\nhttps://t.co/BOGA0JluxH",
-      "link": "https://x.com/teslaownersSV/status/2131080994581066223",
-      "date": "Thu Dec 10 17:37:57 +0000 2026",
-      "tweet_id": "2131080994581066223",
-      "quoted": {
-        "user": "robotaxi",
-        "text": "Cybercab is all yours, Miami\n\nBook your ride in the Robotaxi app https://t.co/iSSkCCA9x4",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-            "local": "2131080994581066223q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-            "local": "2131080994581066223q_1.jpg"
-          }
-        ],
-        "text_zh": "迈阿密，Cybercab 都是你的\n\n在 Robotaxi 应用程序中预订行程 https://t.co/iSSkCCA9x4"
-      },
-      "ctx_done": 1,
-      "text_zh": "最新消息：特斯拉的 Robotaxi 车队现已自动驾驶超过 1200 万英里\n\n这一数字高于 12 月 7 日（即迈阿密向公众开放 Cybercab 乘车服务的同一周）的 1126 万人次。\n\n来源：特斯拉\n\nhttps://t.co/BOGA0JluxH"
-    },
-    {
-      "text": "https://t.co/Fxd3nhDTWo",
-      "link": "https://x.com/teslaownersSV/status/2131078021633147273",
-      "date": "Thu Dec 10 17:26:08 +0000 2026",
-      "tweet_id": "2131078021633147273",
-      "ctx_done": 1,
-      "text_zh": "https://t.co/Fxd3nhDTWo"
-    },
-    {
-      "text": "RT @robotaxi: Cybercab is all yours, Miami\n\nBook your ride in the Robotaxi app https://t.co/iSSkCCA9x4",
-      "link": "https://x.com/teslaownersSV/status/2131071182187495468",
-      "date": "Thu Dec 10 16:58:57 +0000 2026",
-      "tweet_id": "2131071182187495468",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-          "local": "2131071182187495468_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-          "local": "2131071182187495468_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @robotaxi：迈阿密，Cybercab 都是你的了\n\n在 Robotaxi 应用程序中预订行程 https://t.co/iSSkCCA9x4"
-    },
-    {
-      "text": "JUST IN: Tesla Cybercab rides are now open to the public in Miami, booked in the Robotaxi app\n\nThe purpose-built Cybercab, with no steering wheel or pedals, is now carrying Miami riders.\n\nVideo: @robotaxi\n\nhttps://t.co/BOGA0JluxH",
-      "link": "https://x.com/teslaownersSV/status/2131059895835189430",
-      "date": "Thu Dec 10 16:14:07 +0000 2026",
-      "tweet_id": "2131059895835189430",
-      "quoted": {
-        "user": "robotaxi",
-        "text": "Cybercab is all yours, Miami\n\nBook your ride in the Robotaxi app https://t.co/iSSkCCA9x4",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-            "local": "2131059895835189430q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131054958124666880/vid/avc1/3840x2160/Fd5JtmBXWTiPx4E2.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131054958124666880/img/es2mggMTsfbP-oOQ.jpg",
-            "local": "2131059895835189430q_1.jpg"
-          }
-        ],
-        "text_zh": "迈阿密，Cybercab 都是你的\n\n在 Robotaxi 应用程序中预订行程 https://t.co/iSSkCCA9x4"
-      },
-      "ctx_done": 1,
-      "text_zh": "刚刚发布：特斯拉 Cybercab 游乐设施现已在迈阿密向公众开放，可在 Robotaxi 应用程序中预订\n\n专门建造的 Cybercab 没有方向盘或踏板，现在载着迈阿密的乘客。\n\n视频：@robotaxi\n\nhttps://t.co/BOGA0JluxH"
-    },
-    {
-      "text": "If you care about Nicki Minaj’s safety, take action today\n\nFor years, Nicki has faced repeated swatting (false emergency calls that send armed police to her home, including when her young son was inside), smear campaigns, harassment, threats, and targeted pressure that goes far https://t.co/Q7bcdIpQsr",
-      "link": "https://x.com/FeelTheBass86/status/2131056909260054646",
-      "date": "Thu Dec 10 16:02:14 +0000 2026",
-      "tweet_id": "2131056909260054646",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZMI9olWQAApYIB.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZMI9olWQAApYIB.jpg?format=jpg&name=large",
-          "local": "2131056909260054646_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZMI9ohXYAAH6_H.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZMI9ohXYAAH6_H.jpg?format=jpg&name=large",
-          "local": "2131056909260054646_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZMI9olWQAApYIB.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZMI9olWQAApYIB.jpg?format=jpg&name=large",
-          "local": "2131056909260054646_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZMI9ohXYAAH6_H.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZMI9ohXYAAH6_H.jpg?format=jpg&name=large",
-          "local": "2131056909260054646_3.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "如果您关心 Nicki Minaj 的安全，请立即采取行动\n\n多年来，Nicki 多次面临殴打（虚假紧急电话，武装警察派到她家，包括当她年幼的儿子在家时）、抹黑运动、骚扰、威胁和有针对性的压力，影响深远 https://t.co/Q7bcdIpQsr"
     }
   ]
 }
