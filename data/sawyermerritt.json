@@ -1,7 +1,7 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-17T05:29:03Z",
-  "count": 38,
+  "updated_at": "2026-12-17T12:45:46Z",
+  "count": 34,
   "tweets": [
     {
       "text": "Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc.\n\nOverall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr",
@@ -408,51 +408,6 @@
       "tweet_id": "2122347893583733236",
       "ctx_done": 1,
       "text_zh": "特斯拉刚刚将迈阿密的 Robotaxi 服务区域扩大了 92%，增加了 28 平方英里，总覆盖范围达到 59 平方英里（从 31 平方英里增加）。"
-    },
-    {
-      "text": "We planned for the rest of the year. It lasted two hours.\n\nOur entire Snuuzu v2 launch stock sold out during Early Access this weekend. The response has been beyond anything we imagined.\n\nNearly two years ago, we raised the standard for sleeping in a Tesla. With Snuuzu v2 for Model Y, we’re doing it again. More room to stretch. A flatter place to sleep. The same five-layer hotel-bed comfort.\n\nWe couldn’t be prouder of this product. And to everyone who ordered, shared the launch or supported us along the way: thank you.\n\nEarly Access is over. Our Black Friday offer is now open to everyone. €200 / $200 off.\n\nWe’re now taking pre-orders for the next batch, expected to ship in approximately six weeks. Those are already moving quickly. Once this batch sells out, further V2 availability is expected to be months away.\n\nWe’re putting everything into the next batch, and into giving you the care, communication and service your trust deserves.\n\nOur best Snuuzu yet. At our best price.\n\nV2. Pre-order yours.",
-      "link": "https://x.com/snuuzu/status/2122254567756661082#m",
-      "date": "Mon, 16 Nov 2026 09:04:53 GMT",
-      "tweet_id": "2122254567756661082",
-      "ctx_done": 1,
-      "text_zh": "我们计划了今年剩下的时间。持续了两个小时。\n\n本周末，我们的 Snuuzu v2 首发库存在抢先体验期间全部售罄。反响超出了我们的想象。\n\n大约两年前，我们提高了特斯拉汽车内的睡眠标准。借助适用于 Model Y 的 Snuuzu v2，我们将再次做到这一点。更多的伸展空间。一个更平坦的地方睡觉。同样五层酒店床的舒适度。\n\n我们对这款产品感到非常自豪。感谢所有订购、分享此次发布或一路支持我们的人：谢谢你们。\n\n抢先体验已经结束。我们的黑色星期五优惠现已向所有人开放。优惠 200 欧元/200 美元。\n\n我们现在正在接受下一批的预订，预计将在大约六周内发货。这些已经在快速进展。一旦这批产品售完，V2 版本预计将在几个月后上市。\n\n我们将全力投入下一批产品，为您提供值得信赖的关怀、沟通和服务。\n\n我们迄今为止最好的 Snuuzu。以我们最优惠的价格。\n\nV2。预购您的。"
-    },
-    {
-      "text": "Morgan Stanley’s Adam Jonas on @SpaceX successfully catching Starship on flight 15:\n\n“In our view, Flight 15 is a historic inflection moment for the company and spaceflight as a whole. SpaceX has recovered three Starship + many hundreds of Falcon 9 boosters in its history, and now others have accomplished the same. However, no entity has ever even attempted to recover a rocket upper stage in history (not counting Space Shuttle) given the intense thermal and mechanical stress of orbital re-entry. \n\nWith an upper stage now recovered intact, SpaceX can conduct a deep inspection of Ship 42 and use the findings to improve future vehicles in a way that was never previously possible. We believe it also helps clear the path to ramping full reuse of both booster and ship, the last major technical milestone before weekly or even daily Starship flights become realistic.\n\nWith a ship catch, SpaceX has materially de-risked the longer-term TAMs across all 3 of its segments.”",
-      "link": "https://x.com/SawyerMerritt/status/2122150555078234620#m",
-      "date": "Mon, 16 Nov 2026 02:11:34 GMT",
-      "tweet_id": "2122150555078234620",
-      "ctx_done": 1,
-      "text_zh": "摩根士丹利 (Morgan Stanley) 的 Adam Jonas 在 @SpaceX 上成功捕捉到了 15 号航班的 Starship：\n\n“我们认为，15 号航班对于公司和整个航天业来说是一个历史性的转折时刻。SpaceX 在其历史上已经回收了三艘星际飞船和数百个猎鹰 9 号助推器，现在其他人也完成了同样的任务。然而，考虑到轨道再入时的强烈热应力和机械应力，历史上没有任何实体试图回收火箭上级（不包括航天飞机）。 \n\n随着上级现已完好无损地恢复，SpaceX 可以对 42 号船进行深入检查，并利用检查结果以以前不可能的方式改进未来的车辆。我们相信，这还有助于扫清助推器和飞船的全面重复利用的道路，这是每周甚至每天的星际飞船飞行成为现实之前的最后一个主要技术里程碑。\n\n通过一艘船的捕获，SpaceX 大大降低了其所有 3 个细分市场的长期 TAM 风险。”"
-    },
-    {
-      "text": "Starship V4 will be ~70m long, which is roughly a 40% length increase and allows >60% more propellant load.\nEngine count will be raised to 9, with 3 more Raptor-Vacuum engines added, and these will be higher thrust V4 engines.",
-      "link": "https://x.com/elonmusk/status/2122141019894383027#m",
-      "date": "Mon, 16 Nov 2026 01:33:41 GMT",
-      "tweet_id": "2122141019894383027",
-      "quoted": {
-        "user": "ApoStructura",
-        "text": "The scale of Starship:",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXMjHvFWMAAhqHY.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXMjHvFWMAAhqHY.jpg?name=orig",
-            "local": "2122141019894383027q_0.jpg"
-          }
-        ],
-        "text_zh": "星舰规模："
-      },
-      "ctx_done": 1,
-      "text_zh": "Starship V4 长约 70m，长度增加了大约 40%，并允许增加 60% 以上的推进剂负载。\n发动机数量将增加至 9 台，并增加 3 台 Raptor-Vacuum 发动机，这些发动机将是推力更高的 V4 发动机。"
-    },
-    {
-      "text": "This holiday season, I am doing something special for my 𝕏 subscribers that I’ve never done before: I’m giving away $2,500 worth of Tesla shop items for free.\n\nOn Nov 20th, I’ll randomly select 10 subscribers, each of whom can choose up to $250 worth of Tesla items. It can be one expensive item, multiple smaller items, or a couple of months of FSD. Your choice! Shipping is covered.\n\nI am very thankful for my subscribers because they help enable me to do what I do on 𝕏, so I'd like to give a little something back.\n\nThe $2,500 is coming from my Tesla referral credits, because, well, I wouldn't have any referral credits if it weren’t for you guys lol.\n\nHappy Holidays! 🎁🎄",
-      "link": "https://x.com/SawyerMerritt/status/2122132499715551425#m",
-      "date": "Mon, 16 Nov 2026 00:59:49 GMT",
-      "tweet_id": "2122132499715551425",
-      "ctx_done": 1,
-      "text_zh": "这个假期，我将为我的 𝕏 订阅者做一些我以前从未做过的特别的事情：我将免费赠送价值 2,500 美元的 Tesla 商店商品。\n\n11 月 20 日，我将随机选择 10 位订阅者，每个订阅者最多可以选择价值 250 美元的 Tesla 商品。它可以是一件昂贵的物品、多件较小的物品，或者是几个月的 FSD。您的选择！运费包含在内。\n\n我非常感谢我的订阅者，因为他们帮助我完成我在 𝕏 上所做的事情，所以我想回馈一些东西。\n\n2,500 美元来自我的 Tesla 推荐积分，因为，如果没有你们，我就不会获得任何推荐积分，哈哈。\n\n节日快乐！ 🎁🎄"
     }
   ]
 }

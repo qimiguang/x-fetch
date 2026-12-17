@@ -1,8 +1,191 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-17T05:22:58Z",
+  "updated_at": "2026-12-17T12:44:59Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "NEWS: House Democrats have introduced a non-binding bill seeking to pause certain federal support for SpaceX while an investigation into Starlink’s role in Ukraine is underway.\n\nLed by Rep. Sam Liccardo and signed by eight members, the measure calls for pausing new federal https://t.co/juiJxKavpA",
+      "link": "https://x.com/teslaownersSV/status/2133509924500263253",
+      "date": "Thu Dec 17 10:29:39 +0000 2026",
+      "tweet_id": "2133509924500263253",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZu_3Yya0AEV-PJ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZu_3Yya0AEV-PJ.jpg?format=jpg&name=large",
+          "local": "2133509924500263253_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZu_3Yya0AEV-PJ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZu_3Yya0AEV-PJ.jpg?format=jpg&name=large",
+          "local": "2133509924500263253_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：众议院民主党人提出了一项不具约束力的法案，试图暂停联邦对 SpaceX 的某些支持，同时对 Starlink 在乌克兰的作用的调查正在进行中。\n\n该措施由众议员萨姆·利卡多 (Sam Liccardo) 领导并由八名成员签署，呼吁暂停新的联邦 https://t.co/juiJxKavpA"
+    },
+    {
+      "text": "I've given everything to the Tesla community and wouldn't change a thing.\n\nYour support means more than you can imagine.",
+      "link": "https://x.com/teslaownersSV/status/2133483649354072461",
+      "date": "Thu Dec 17 08:45:14 +0000 2026",
+      "tweet_id": "2133483649354072461",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "I may be getting crushed with life right now but I won’t ever give up or stop. \n\nMark my words. Let’s go!!! https://t.co/CrceK5KZt8",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133465459441954816/vid/avc1/3840x2160/2BunDEw8i27yYs7R.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133465459441954816/img/N9Ivw5QnfuOLx0KF.jpg",
+            "local": "2133483649354072461q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133465459441954816/vid/avc1/3840x2160/2BunDEw8i27yYs7R.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133465459441954816/img/N9Ivw5QnfuOLx0KF.jpg",
+            "local": "2133483649354072461q_1.jpg"
+          }
+        ],
+        "text_zh": "我现在可能会被生活压垮，但我永远不会放弃或停止。 \n\n标记我的话。我们走吧！！！ https://t.co/CrceK5KZt8"
+      },
+      "ctx_done": 1,
+      "text_zh": "我已经为特斯拉社区奉献了一切，并且不会改变任何事情。\n\n您的支持意味着超乎您的想​​象。"
+    },
+    {
+      "text": "The number of use cases I have for Grok bot is insane. I can do things that previously weren’t possible and get work done while working on other things.",
+      "link": "https://x.com/teslaownersSV/status/2133483411146985598",
+      "date": "Thu Dec 17 08:44:18 +0000 2026",
+      "tweet_id": "2133483411146985598",
+      "ctx_done": 1,
+      "text_zh": "我对 Grok 机器人的使用案例数量非常多。我可以做以前不可能的事情，并在做其他事情的同时完成工作。"
+    },
+    {
+      "text": "I may be getting crushed with life right now but I won’t ever give up or stop. \n\nMark my words. Let’s go!!! https://t.co/CrceK5KZt8",
+      "link": "https://x.com/teslaownersSV/status/2133466006471467432",
+      "date": "Thu Dec 17 07:35:08 +0000 2026",
+      "tweet_id": "2133466006471467432",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133465459441954816/vid/avc1/3840x2160/2BunDEw8i27yYs7R.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133465459441954816/img/N9Ivw5QnfuOLx0KF.jpg",
+          "local": "2133466006471467432_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133465459441954816/vid/avc1/3840x2160/2BunDEw8i27yYs7R.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133465459441954816/img/N9Ivw5QnfuOLx0KF.jpg",
+          "local": "2133466006471467432_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我现在可能会被生活压垮，但我永远不会放弃或停止。 \n\n标记我的话。我们走吧！！！ https://t.co/CrceK5KZt8"
+    },
+    {
+      "text": "What's the best Elon interview you've ever watched?\n\nFour moments from @lexfridman, @TEDTalks, my 2022 interview with @elonmusk at Giga Texas, and our 2025 X Takeover interview.\n\nVideo: @lexfridman @TEDTalks https://t.co/o4WLKf0oDH",
+      "link": "https://x.com/teslaownersSV/status/2133465906298655020",
+      "date": "Thu Dec 17 07:34:44 +0000 2026",
+      "tweet_id": "2133465906298655020",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133465888380612608/pu/vid/avc1/1280x720/LZhBVWxwZ2siOGZl.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133465888380612608/pu/img/wjAvJ9i6ed4DO_BZ.jpg",
+          "local": "2133465906298655020_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133465888380612608/pu/vid/avc1/1280x720/LZhBVWxwZ2siOGZl.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133465888380612608/pu/img/wjAvJ9i6ed4DO_BZ.jpg",
+          "local": "2133465906298655020_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "你看过的最好的埃隆采访是什么？\n\n来自 @lexfridman、@TEDTalks、我 2022 年在 Giga Texas 采访 @elonmusk 以及我们 2025 年 X Takeover 采访的四个瞬间。\n\n视频：@lexfridman @TEDTalks https://t.co/o4WLKf0oDH"
+    },
+    {
+      "text": "JUST IN: SpaceX President Gwynne Shotwell detailed the timeline for Starbase Louisiana, a planned Starship spaceport near Pecan Island backed by at least $100B in investment and 3,000+ new jobs.\n\nShe said the site will scale to 10 Starship launch pads and catch towers. Phase 1 https://t.co/fTfze3vMt7",
+      "link": "https://x.com/teslaownersSV/status/2133464742207373383",
+      "date": "Thu Dec 17 07:30:07 +0000 2026",
+      "tweet_id": "2133464742207373383",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZuW4HZXIAAa2pR.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZuW4HZXIAAa2pR.jpg?format=jpg&name=large",
+          "local": "2133464742207373383_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZuW4HZXIAAa2pR.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZuW4HZXIAAa2pR.jpg?format=jpg&name=large",
+          "local": "2133464742207373383_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚报道：SpaceX 总裁 Gwynne Shotwell 详细介绍了路易斯安那州 Starbase 的时间表，这是一个计划在山核桃岛附近建造的星舰太空港，得到至少 1000 亿美元的投资和 3,000 多个新就业岗位的支持。\n\n她表示，该站点将扩展到 10 个星舰发射台和捕获塔。第一阶段 https://t.co/fTfze3vMt7"
+    },
+    {
+      "text": "On this day in 2014: SpaceX announced it would try to land a used Falcon 9 booster on a robot barge in the Atlantic, something no one had ever done. It put the odds at about 50 percent.\n\nIt took four failed attempts and 15 months before one finally stuck.\n\nToday, Falcon boosters https://t.co/VA69Eqp8ia",
+      "link": "https://x.com/teslaownersSV/status/2133457217936351712",
+      "date": "Thu Dec 17 07:00:13 +0000 2026",
+      "tweet_id": "2133457217936351712",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZuQCK4WYAE07Nz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZuQCK4WYAE07Nz.jpg?format=jpg&name=large",
+          "local": "2133457217936351712_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZuQCK4WYAE07Nz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZuQCK4WYAE07Nz.jpg?format=jpg&name=large",
+          "local": "2133457217936351712_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2014 年的今天：SpaceX 宣布将尝试将用过的猎鹰 9 号助推器降落在大西洋的一艘机器人驳船上，这是前所未有的事情。它认为可能性约为 50%。\n\n经过四次失败的尝试和 15 个月的时间，最后一次成功。\n\n今天，猎鹰助推器 https://t.co/VA69Eqp8ia"
+    },
+    {
+      "text": "Don't assume you're invincible.\n\nYou're here but a short time, a speck in the Timeline. How you live matters.",
+      "link": "https://x.com/teslaownersSV/status/2133434672285966341",
+      "date": "Thu Dec 17 05:30:37 +0000 2026",
+      "tweet_id": "2133434672285966341",
+      "ctx_done": 1,
+      "text_zh": "不要以为你是无敌的。\n\n你在这里的时间很短，只是时间线上的一个斑点。你的生活方式很重要。"
+    },
+    {
+      "text": "BREAKING: Starlink is now the largest ISP in 14 countries and territories and a top-5 ISP in 114, up from 84 at the start of 2026, according to Cloudflare Radar's 2026 Year in Review.\n\nIn the Falkland Islands, Starlink carries 70% of all web traffic, along with 52% in St. Helena https://t.co/xqbDwbGyn1",
+      "link": "https://x.com/teslaownersSV/status/2133433564347961734",
+      "date": "Thu Dec 17 05:26:13 +0000 2026",
+      "tweet_id": "2133433564347961734",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt6hTrasAAGV0v.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt6hTrasAAGV0v.jpg?format=jpg&name=large",
+          "local": "2133433564347961734_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt6hTrasAAGV0v.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt6hTrasAAGV0v.jpg?format=jpg&name=large",
+          "local": "2133433564347961734_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：根据 Cloudflare Radar 的 2026 年回顾，Starlink 现已成为 14 个国家和地区最大的 ISP，并在 114 个国家和地区排名前 5 的 ISP，而 2026 年初为 84 个。\n\n在福克兰群岛，Starlink 承载着所有网络流量的 70%，圣赫勒拿岛则占 52% https://t.co/xqbDwbGyn1"
+    },
+    {
+      "text": "Learn to control what you can. \n\nLeave the rest. This will completely change your outlook if you understand this early",
+      "link": "https://x.com/teslaownersSV/status/2133432714858742251",
+      "date": "Thu Dec 17 05:22:51 +0000 2026",
+      "tweet_id": "2133432714858742251",
+      "ctx_done": 1,
+      "text_zh": "学会控制力所能及的事情。 \n\n剩下的就留下吧。如果你早点明白这一点，这将彻底改变你的看法"
+    },
     {
       "text": "Tesla Giga Berlin has reached maximum capacity for the first time, hitting 7,500 Model Y per week (about 375,000 a year).\n\nNext up is the site-prep filing for a new Cybercab hall targeting 2029 as part of Tesla's €3B expansion. https://t.co/1glzqnrQfJ",
       "link": "https://x.com/teslaownersSV/status/2133432470800626153",
@@ -3979,213 +4162,6 @@
       "tweet_id": "2131419539128623389",
       "ctx_done": 1,
       "text_zh": "合并，Flying Roadster 和 Cyber​​cab 迈阿密：Tesla Beat #173 w/ @futureaza @sjvtesla @matthewdr https://t.co/1nBDvalU1w"
-    },
-    {
-      "text": "@cb_doge Gates is such an evil liar. \n\nHis “foundation” has offices throughout Africa and he has enough money to fund the alleged “USAID donations” to Africa for 20+ years!",
-      "link": "https://x.com/elonmusk/status/2131419293325865078",
-      "date": "Fri Dec 11 16:02:14 +0000 2026",
-      "tweet_id": "2131419293325865078",
-      "reply_to": "cb_doge",
-      "ctx_done": 1,
-      "text_zh": "@cb_doge 盖茨真是个邪恶的骗子。 \n\n他的“基金会”在非洲各地设有办事处，他有足够的钱来资助所谓的“美国国际开发署”向非洲捐款20多年！"
-    },
-    {
-      "text": "RT @elonmusk: Tesla has superhuman vision",
-      "link": "https://x.com/teslaownersSV/status/2131417306215702793",
-      "date": "Fri Dec 11 15:54:20 +0000 2026",
-      "tweet_id": "2131417306215702793",
-      "quoted": {
-        "user": "TeslaAiGirl",
-        "text": "FSD 15.0.3 in thick fog. I can barely make out the car in front of me, but FSD’s Vision sees every lane line, every vehicle, every shadow. I’m not driving in this weather. \nI actually never drive.  \nThankfully, I’m only supervising. ❤️🫡",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130909266114686976/img/guOdBdnuHZ3iC3vp.jpg",
-            "local": "2131417306215702793q_0.jpg"
-          }
-        ],
-        "text_zh": "浓雾中的 FSD 15.0.3。我几乎看不清前面的汽车，但 FSD 的 Vision 可以看到每条车道线、每辆车、每一个阴影。我不会在这种天气下开车。 \n其实我从来不开车。  \n谢天谢地，我只是监督。 ❤️🫡"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @elonmusk：特斯拉拥有超人的视力"
-    },
-    {
-      "text": "RT @sa_futurist: The New Tesla app update today that enabled cooler features such as rotating your vehicle also gave me:\nthe CYBERCAB  upda…",
-      "link": "https://x.com/teslaownersSV/status/2131409007386694026",
-      "date": "Fri Dec 11 15:21:21 +0000 2026",
-      "tweet_id": "2131409007386694026",
-      "ctx_done": 1,
-      "text_zh": "RT @sa_futurist：今天新的 Tesla 应用程序更新启用了更酷的功能，例如旋转车辆，还给了我：\nCYBERCAB 更新…"
-    },
-    {
-      "text": "Cybercab deliveries starting soon",
-      "link": "https://x.com/teslaownersSV/status/2131402405468422522",
-      "date": "Fri Dec 11 14:55:07 +0000 2026",
-      "tweet_id": "2131402405468422522",
-      "quoted": {
-        "user": "MattHolm3",
-        "text": "Woke up to see the Cybercab finally popped up in my Tesla app. I think I smell delivery in the air! https://t.co/1isDJuMUtp",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
-            "local": "2131402405468422522q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
-            "local": "2131402405468422522q_1.jpg"
-          }
-        ],
-        "text_zh": "醒来时看到 Cyber​​cab 终于出现在我的 Tesla 应用程序中。我想我在空气中闻到了送货的味道！ https://t.co/1isDJuMUtp"
-      },
-      "ctx_done": 1,
-      "text_zh": "Cyber​​cab 交付即将开始"
-    },
-    {
-      "text": "Check out the @OlightWorld PLX GL 🔦\n\nSpotlight 260‑meter throw\nFloodlight 1,200 lumens\nGreen Laser Class 3R\n\nLearn more: https://t.co/NSjSTlvqeP\n\nUse code TOSV for 10% off 💸 https://t.co/TQzVkXsq96",
-      "link": "https://x.com/teslaownersSV/status/2131387817204891703",
-      "date": "Fri Dec 11 13:57:09 +0000 2026",
-      "tweet_id": "2131387817204891703",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131386657706262528/vid/avc1/1440x2560/A_6Y75oRrSFuXYus.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131386657706262528/img/fDB-DPNztRySzpuN.jpg",
-          "local": "2131387817204891703_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131386657706262528/vid/avc1/1440x2560/A_6Y75oRrSFuXYus.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131386657706262528/img/fDB-DPNztRySzpuN.jpg",
-          "local": "2131387817204891703_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "看看@OlightWorld PLX GL 🔦\n\n聚光灯 260 米投射\n泛光灯 1,200 流明\n绿色激光 3R 级\n\n了解更多：https://t.co/NSjSTlvqeP\n\n使用代码 TOSV 享受 10% 折扣 💸 https://t.co/TQzVkXsq96"
-    },
-    {
-      "text": "Woke up to see the Cybercab finally popped up in my Tesla app. I think I smell delivery in the air! https://t.co/1isDJuMUtp",
-      "link": "https://x.com/MattHolm3/status/2131387501663473675",
-      "date": "Fri Dec 11 13:55:54 +0000 2026",
-      "tweet_id": "2131387501663473675",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
-          "local": "2131387501663473675_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZQ1oqbW0AA5KKk.jpg?format=jpg&name=large",
-          "local": "2131387501663473675_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "醒来时看到 Cyber​​cab 终于出现在我的 Tesla 应用程序中。我想我在空气中闻到了送货的味道！ https://t.co/1isDJuMUtp"
-    },
-    {
-      "text": "Tesla has superhuman vision",
-      "link": "https://x.com/elonmusk/status/2131301200020848782",
-      "date": "Fri Dec 11 08:12:58 +0000 2026",
-      "tweet_id": "2131301200020848782",
-      "quoted": {
-        "user": "TeslaAiGirl",
-        "text": "FSD 15.0.3 in thick fog. I can barely make out the car in front of me, but FSD’s Vision sees every lane line, every vehicle, every shadow. I’m not driving in this weather. \nI actually never drive.  \nThankfully, I’m only supervising. ❤️🫡",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130909266114686976/img/guOdBdnuHZ3iC3vp.jpg",
-            "local": "2131301200020848782q_0.jpg"
-          }
-        ],
-        "text_zh": "浓雾中的 FSD 15.0.3。我几乎看不清前面的汽车，但 FSD 的 Vision 可以看到每条车道线、每辆车、每一个阴影。我不会在这种天气下开车。 \n其实我从来不开车。  \n谢天谢地，我只是监督。 ❤️🫡"
-      },
-      "ctx_done": 1,
-      "text_zh": "特斯拉拥有超人的视力"
-    },
-    {
-      "text": "The New Tesla app update today that enabled cooler features such as rotating your vehicle also gave me:\nthe CYBERCAB  update!!  \n\nThe Cybercab now shows up in my Tesla app on the very top!  This is so exciting and I look forward to it! https://t.co/xJGhDaYvhQ",
-      "link": "https://x.com/sa_futurist/status/2131299671272574995",
-      "date": "Fri Dec 11 08:06:53 +0000 2026",
-      "tweet_id": "2131299671272574995",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=large",
-          "local": "2131299671272574995_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=large",
-          "local": "2131299671272574995_1.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZPk7ZgaAAA4C69.jpg?format=jpg&name=large",
-          "local": "2131299671272574995_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZPk7ZZbUAEvNrn.jpg?format=jpg&name=large",
-          "local": "2131299671272574995_3.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "今天新的特斯拉应用程序更新启用了更酷的功能，例如旋转车辆，还给了我：\nCYBERCAB 更新！！  \n\nCyber​​cab 现在显示在我的 Tesla 应用程序的最顶部！  这太令人兴奋了，我很期待！ https://t.co/xJGhDaYvhQ"
-    },
-    {
-      "text": "It’s awesome",
-      "link": "https://x.com/elonmusk/status/2131276493699657847",
-      "date": "Fri Dec 11 06:34:47 +0000 2026",
-      "tweet_id": "2131276493699657847",
-      "quoted": {
-        "user": "ATabarrok",
-        "text": "Tesla's new Reality view on FSD is stunning.\n\nIn my lifetime, I have never experienced a product that got so much better after I bought it.",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZMtzAWXMAA-NWN.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HZMtzAWXMAA-NWN.jpg?name=orig",
-            "local": "2131276493699657847q_0.jpg"
-          }
-        ],
-        "text_zh": "特斯拉对 FSD 的新现实观点令人惊叹。\n\n在我的一生中，我从来没有经历过一个产品在我购买后变得如此好。"
-      },
-      "ctx_done": 1,
-      "text_zh": "太棒了"
-    },
-    {
-      "text": "“The best thing I’ve ever bought was my Tesla” https://t.co/Yyaho1xJlR",
-      "link": "https://x.com/teslaownersSV/status/2131262306143408593",
-      "date": "Fri Dec 11 05:38:25 +0000 2026",
-      "tweet_id": "2131262306143408593",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131262285285105664/vid/avc1/720x1280/Zs998OqD5_uu5YOo.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131262285285105664/img/mOrnHwC1YHwvIzMP.jpg",
-          "local": "2131262306143408593_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131262285285105664/vid/avc1/720x1280/Zs998OqD5_uu5YOo.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131262285285105664/img/mOrnHwC1YHwvIzMP.jpg",
-          "local": "2131262306143408593_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“我买过的最好的东西是我的特斯拉” https://t.co/Yyaho1xJlR"
     }
   ]
 }

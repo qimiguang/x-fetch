@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-17T05:26:17Z",
+  "updated_at": "2026-12-17T12:45:36Z",
   "count": 52,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2.1 drove me into Nichols Canyon https://t.co/uw40s6sbGm",
+      "link": "https://x.com/wholemars/status/2133406649197134216",
+      "date": "Thu Dec 17 03:39:16 +0000 2026",
+      "tweet_id": "2133406649197134216",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133398221309587456/vid/avc1/3840x2160/J221-bNSjt16CBO6.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133398221309587456/img/nuqCuJX3pE-Ai4bt.jpg",
+          "local": "2133406649197134216_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133398221309587456/vid/avc1/3840x2160/J221-bNSjt16CBO6.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133398221309587456/img/nuqCuJX3pE-Ai4bt.jpg",
+          "local": "2133406649197134216_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2.1 带我进入尼科尔斯峡谷 https://t.co/uw40s6sbGm"
+    },
     {
       "text": "My first test of Tesla Self-Driving 15.1.2 in the daytime https://t.co/tw69m6HdLg",
       "link": "https://x.com/wholemars/status/2133078039458361464",
@@ -857,14 +879,6 @@
       "tweet_id": "2122879624745009374",
       "ctx_done": 1,
       "text_zh": "霍格沃茨不会恢复哈利·波特"
-    },
-    {
-      "text": "Subscriber spaces in 90 minutes! Come join, there’s a LOT to talk about https://t.co/MYPsf9kVFf",
-      "link": "https://x.com/wholemars/status/2122119284977791119",
-      "date": "Mon Nov 16 00:07:19 +0000 2026",
-      "tweet_id": "2122119284977791119",
-      "ctx_done": 1,
-      "text_zh": "90 分钟内就有订阅者空间！快来加入，有很多话可聊 https://t.co/MYPsf9kVFf"
     }
   ]
 }
