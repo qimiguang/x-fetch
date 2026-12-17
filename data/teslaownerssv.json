@@ -1,8 +1,281 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-16T23:53:34Z",
+  "updated_at": "2026-12-17T05:22:58Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Tesla Giga Berlin has reached maximum capacity for the first time, hitting 7,500 Model Y per week (about 375,000 a year).\n\nNext up is the site-prep filing for a new Cybercab hall targeting 2029 as part of Tesla's €3B expansion. https://t.co/1glzqnrQfJ",
+      "link": "https://x.com/teslaownersSV/status/2133432470800626153",
+      "date": "Thu Dec 17 05:21:52 +0000 2026",
+      "tweet_id": "2133432470800626153",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt5hXKbAAA2Cs1.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt5hXKbAAA2Cs1.jpg?format=jpg&name=large",
+          "local": "2133432470800626153_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt5hXKbAAA2Cs1.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt5hXKbAAA2Cs1.jpg?format=jpg&name=large",
+          "local": "2133432470800626153_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla Giga Berlin 首次达到最大产能，达到每周 7,500 辆 Model Y（每年约 375,000 辆）。\n\n接下来是新 Cyber​​cab 大厅的场地准备申请，目标是 2029 年，作为特斯拉 30 亿欧元扩张的一部分。 https://t.co/1glzqnrQfJ"
+    },
+    {
+      "text": "Starlink is now the largest ISP in 14 countries and territories and a top-5 ISP in 114, up from 84 at the start of 2026, according to Cloudflare Radar's 2026 Year in Review.\n\nIn the Falkland Islands, Starlink carries 70% of all web traffic, along with 52% in St. Helena and 46% in https://t.co/RN7NOokwqL",
+      "link": "https://x.com/teslaownersSV/status/2133431428444536960",
+      "date": "Thu Dec 17 05:17:44 +0000 2026",
+      "tweet_id": "2133431428444536960",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt4lBvWAAAgjhD.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt4lBvWAAAgjhD.jpg?format=jpg&name=large",
+          "local": "2133431428444536960_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZt4lBvWAAAgjhD.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZt4lBvWAAAgjhD.jpg?format=jpg&name=large",
+          "local": "2133431428444536960_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "根据 Cloudflare Radar 的 2026 年回顾，Starlink 目前是 14 个国家和地区最大的 ISP，并且是 114 个国家和地区排名前 5 的 ISP，高于 2026 年初的 84 个。\n\n在福克兰群岛，Starlink 承载着所有网络流量的 70%，圣赫勒拿岛为 52%，https://t.co/RN7NOokwqL 为 46%"
+    },
+    {
+      "text": "FSD 15.1.2 shows a biker in the middle of the road on a Los Gatos climb, then maps the hairpins. https://t.co/HKvO0AlE9g",
+      "link": "https://x.com/teslaownersSV/status/2133429427342332394",
+      "date": "Thu Dec 17 05:09:47 +0000 2026",
+      "tweet_id": "2133429427342332394",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133429342487412736/vid/avc1/1080x1920/VWrBUpp0Apz4Y1IX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133429342487412736/img/dGvoIXgiuVG32XEA.jpg",
+          "local": "2133429427342332394_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133429342487412736/vid/avc1/1080x1920/VWrBUpp0Apz4Y1IX.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133429342487412736/img/dGvoIXgiuVG32XEA.jpg",
+          "local": "2133429427342332394_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "FSD 15.1.2 显示一名骑自行车的人在洛斯加托斯 (Los Gatos) 攀爬时站在路中间，然后绘制了发夹弯的地图。 https://t.co/HKvO0AlE9g"
+    },
+    {
+      "text": "RT @teslaownersSV: FSD 15.1.2 with the holiday update on the mountain roads above Los Gatos. I asked Grok for a 10 minute mountain loop, th…",
+      "link": "https://x.com/teslaownersSV/status/2133421825485156635",
+      "date": "Thu Dec 17 04:39:34 +0000 2026",
+      "tweet_id": "2133421825485156635",
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：FSD 15.1.2 与洛斯加托斯上方山路的假期更新。我向 Grok 请求了 10 分钟的山地环线，那…"
+    },
+    {
+      "text": "FSD 15.1.2 with the holiday update on the mountain roads above Los Gatos. I asked Grok for a 10 minute mountain loop, then headed up toward Guadalupe Reservoir on narrow two-lane roads with hairpins, bikers, shoulder work and mudslide edges, and FSD handled the climb and the way https://t.co/2BycvjvyG5",
+      "link": "https://x.com/teslaownersSV/status/2133412339911393397",
+      "date": "Thu Dec 17 04:01:53 +0000 2026",
+      "tweet_id": "2133412339911393397",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133404831910158336/vid/avc1/2560x1440/GkIVkG1-hVJB-20N.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133404831910158336/img/m7TEBroOEFRiGYYM.jpg",
+          "local": "2133412339911393397_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133404831910158336/vid/avc1/2560x1440/GkIVkG1-hVJB-20N.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133404831910158336/img/m7TEBroOEFRiGYYM.jpg",
+          "local": "2133412339911393397_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "FSD 15.1.2 在洛斯加托斯上方的山路上进行了假期更新。我向 Grok 请求了 10 分钟的山环路，然后沿着狭窄的双车道道路前往瓜达卢佩水库，路上有发夹弯、骑自行车的人、路肩工作和泥石流边缘，FSD 负责攀登和处理 https://t.co/2BycvjvyG5"
+    },
+    {
+      "text": "Elon Musk on the people betting against Tesla:\n\nIn April 2018, with headlines saying Tesla was going bankrupt, he joked that it had. By December 2018, the team had built a third assembly line in a tent in the Fremont parking lot in three weeks.\n\n\"Those betting against the company https://t.co/pgNqocWoY4",
+      "link": "https://x.com/teslaownersSV/status/2133406975828336916",
+      "date": "Thu Dec 17 03:40:34 +0000 2026",
+      "tweet_id": "2133406975828336916",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133406934250250240/pu/vid/avc1/1280x720/9nPK1Ol8eVQJqeCw.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133406934250250240/pu/img/g9dvCz2Gt7bPuKrK.jpg",
+          "local": "2133406975828336916_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133406934250250240/pu/vid/avc1/1280x720/9nPK1Ol8eVQJqeCw.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133406934250250240/pu/img/g9dvCz2Gt7bPuKrK.jpg",
+          "local": "2133406975828336916_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 谈及做空特斯拉的人：\n\n2018 年 4 月，当头条新闻称特斯拉即将破产时，他开玩笑说已经破产了。到 2018 年 12 月，该团队用三周时间在弗里蒙特停车场的帐篷里建造了第三条装配线。\n\n“那些对公司下注的人 https://t.co/pgNqocWoY4"
+    },
+    {
+      "text": "BREAKING: Elon Musk just shot down a Reuters exclusive claiming SpaceX is developing an in-house AI chip with Broadcom.\n\nReuters cited two unnamed sources saying production could start as early as mid-2028 using TSMC instead of Terafab. Elon replied directly on X: \"Not true\" https://t.co/INq5js0RMD",
+      "link": "https://x.com/teslaownersSV/status/2133392552632156303",
+      "date": "Thu Dec 17 02:43:15 +0000 2026",
+      "tweet_id": "2133392552632156303",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZtVNFJaQAACsBv.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZtVNFJaQAACsBv.jpg?format=jpg&name=large",
+          "local": "2133392552632156303_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZtVNFJaQAACsBv.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZtVNFJaQAACsBv.jpg?format=jpg&name=large",
+          "local": "2133392552632156303_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@WOLF_Financial Not true",
+        "text_zh": "@WOLF_Financial 不正确"
+      },
+      "ctx_done": 1,
+      "text_zh": "突发新闻：埃隆·马斯克 (Elon Musk) 刚刚驳斥了路透社的独家报道，称 SpaceX 正在与博通 (Broadcom) 合作开发内部人工智能芯片。\n\n路透社援引两名未透露姓名的消息人士称，生产最早可能于 2028 年中期开始，使用台积电而不是 Terafab。 Elon 在 X 上直接回复：“不是真的” https://t.co/INq5js0RMD"
+    },
+    {
+      "text": "Gwynne Shotwell on watching Starship catch the ship for the first time: \"I'm not a crier, and I had tears.\"\n\nVideo: Vermilion Times https://t.co/p7qpXmYvRq",
+      "link": "https://x.com/teslaownersSV/status/2133391234655780890",
+      "date": "Thu Dec 17 02:38:01 +0000 2026",
+      "tweet_id": "2133391234655780890",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391216834195456/pu/vid/avc1/1280x720/bAgfHP2mhnj9Dw8A.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391216834195456/pu/img/2uHxAJqB3J7wRggh.jpg",
+          "local": "2133391234655780890_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391216834195456/pu/vid/avc1/1280x720/bAgfHP2mhnj9Dw8A.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391216834195456/pu/img/2uHxAJqB3J7wRggh.jpg",
+          "local": "2133391234655780890_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "格温·肖特维尔 (Gwynne Shotwell) 第一次观看《星际飞船》(Starship) 抓住飞船时说道：“我不是一个爱哭的人，但我流过泪。”\n\n视频：朱红时报 https://t.co/p7qpXmYvRq"
+    },
+    {
+      "text": "Gwynne Shotwell gives the Starbase Louisiana timeline: waterway permits expected in February, launch infrastructure filing before the end of this year, then about a year for that permit and a little over a year to build.\n\nVideo: Vermilion Times https://t.co/tMq4zhdd9a",
+      "link": "https://x.com/teslaownersSV/status/2133391190108098895",
+      "date": "Thu Dec 17 02:37:50 +0000 2026",
+      "tweet_id": "2133391190108098895",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391170738790400/pu/vid/avc1/1280x720/3AmhrxbnzLp6zrAZ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391170738790400/pu/img/FerPVR9Iw6GWuvbr.jpg",
+          "local": "2133391190108098895_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391170738790400/pu/vid/avc1/1280x720/3AmhrxbnzLp6zrAZ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391170738790400/pu/img/FerPVR9Iw6GWuvbr.jpg",
+          "local": "2133391190108098895_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Gwynne Shotwell 给出了路易斯安那州 Starbase 的时间表：预计在 2 月份获得水路许可，在今年年底前启动基础设施备案，然后大约需要一年的时间获得许可，并用一年多一点的时间进行建设。\n\n视频：朱红时报 https://t.co/tMq4zhdd9a"
+    },
+    {
+      "text": "SpaceX President Gwynne Shotwell on Starbase Louisiana: \"We're going to launch from 10 pads, 10 launch sites\" in Vermilion Parish, for satellites, people to the Moon, hopefully Mars, and data centers in orbit.\n\nVideo: Vermilion Times https://t.co/Bub8YcJ34w",
+      "link": "https://x.com/teslaownersSV/status/2133391143937224748",
+      "date": "Thu Dec 17 02:37:39 +0000 2026",
+      "tweet_id": "2133391143937224748",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391120910422016/pu/vid/avc1/1280x720/0VgJUOOHJ-Wfyr6Q.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391120910422016/pu/img/i-I3mm7M3T6IwGQc.jpg",
+          "local": "2133391143937224748_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133391120910422016/pu/vid/avc1/1280x720/0VgJUOOHJ-Wfyr6Q.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133391120910422016/pu/img/i-I3mm7M3T6IwGQc.jpg",
+          "local": "2133391143937224748_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "SpaceX 总裁格温·肖特韦尔 (Gwynne Shotwell) 在路易斯安那州 Starbase 上表示：“我们将从弗米利恩教区的 10 个发射台、10 个发射场进行发射”，用于发射卫星、载人登月（希望是火星）以及轨道上的数据中心。\n\n视频：朱红时报 https://t.co/Bub8YcJ34w"
+    },
+    {
+      "text": "@WOLF_Financial Not true",
+      "link": "https://x.com/elonmusk/status/2133389870076936305",
+      "date": "Thu Dec 17 02:32:36 +0000 2026",
+      "tweet_id": "2133389870076936305",
+      "reply_to": "WOLF_Financial",
+      "ctx_done": 1,
+      "text_zh": "@WOLF_Financial 不正确"
+    },
+    {
+      "text": "BREAKING: Grok Bot is now the #1 search result for \"bot\" on the Apple App Store. https://t.co/LjxLj5af0J",
+      "link": "https://x.com/teslaownersSV/status/2133376177322750206",
+      "date": "Thu Dec 17 01:38:11 +0000 2026",
+      "tweet_id": "2133376177322750206",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZtGUCRbgAAFK8E.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZtGUCRbgAAFK8E.jpg?format=jpg&name=large",
+          "local": "2133376177322750206_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZtGUCRbgAAFK8E.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZtGUCRbgAAFK8E.jpg?format=jpg&name=large",
+          "local": "2133376177322750206_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：Grok Bot 现在是 Apple App Store 上“bot”搜索结果排名第一的产品。 https://t.co/LjxLj5af0J"
+    },
+    {
+      "text": "Why would you buy a Tesla in 2026? https://t.co/7nX2MrAtaU",
+      "link": "https://x.com/teslaownersSV/status/2133358329254871259",
+      "date": "Thu Dec 17 00:27:16 +0000 2026",
+      "tweet_id": "2133358329254871259",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133358198975553536/vid/avc1/1080x1920/uzlFBb9CqKoriHoR.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133358198975553536/img/-twzVwWRPUu_40x5.jpg",
+          "local": "2133358329254871259_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133358198975553536/vid/avc1/1080x1920/uzlFBb9CqKoriHoR.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133358198975553536/img/-twzVwWRPUu_40x5.jpg",
+          "local": "2133358329254871259_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2026 年你为什么会购买特斯拉？ https://t.co/7nX2MrAtaU"
+    },
+    {
+      "text": "Now Apple Podcasts. \n\nhttps://t.co/xnMFUZeFMh",
+      "link": "https://x.com/teslaownersSV/status/2133352313968619756",
+      "date": "Thu Dec 17 00:03:22 +0000 2026",
+      "tweet_id": "2133352313968619756",
+      "reply_to": "teslaownersSV",
+      "ctx_done": 1,
+      "text_zh": "现在是苹果播客。 \n\nhttps://t.co/xnMFUZeFMh"
+    },
     {
       "text": "Officially on Spotify @tslabeatpodcast \n\nhttps://t.co/ef5afC5ron https://t.co/IIUqXpn5n5",
       "link": "https://x.com/teslaownersSV/status/2133331095416709533",
@@ -3913,270 +4186,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "“我买过的最好的东西是我的特斯拉” https://t.co/Yyaho1xJlR"
-    },
-    {
-      "text": "BREAKING: Tesla's Robotaxi app is now the #1 free Travel app on Apple's App Store in the U.S., ahead of Uber (#2) and Waymo (#3), on the same day Cybercab rides launched in Miami. https://t.co/sKycHXO8Gr",
-      "link": "https://x.com/teslaownersSV/status/2131255276196278374",
-      "date": "Fri Dec 11 05:10:29 +0000 2026",
-      "tweet_id": "2131255276196278374",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZO9SvTbsAAhS4Q.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZO9SvTbsAAhS4Q.jpg?format=jpg&name=large",
-          "local": "2131255276196278374_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZO9SvTbsAAhS4Q.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZO9SvTbsAAhS4Q.jpg?format=jpg&name=large",
-          "local": "2131255276196278374_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：特斯拉的 Robotaxi 应用程序现已成为美国苹果应用商店中排名第一的免费旅行应用程序，领先于 Uber（排名第二）和 Waymo（排名第三），同一天 Cyber​​cab 乘车服务在迈阿密推出。 https://t.co/sKycHXO8Gr"
-    },
-    {
-      "text": "Tesla's Robotaxi app is now the #1 free Travel app on Apple's App Store in the U.S., ahead of Uber and Waymo, on the day Cybercab rides launched in Miami. https://t.co/Z3oXWOY0N5",
-      "link": "https://x.com/teslaownersSV/status/2131248861435867562",
-      "date": "Fri Dec 11 04:44:59 +0000 2026",
-      "tweet_id": "2131248861435867562",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZO3i7WWkAErZVE.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZO3i7WWkAErZVE.jpg?format=jpg&name=large",
-          "local": "2131248861435867562_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZO3i7WWkAErZVE.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZO3i7WWkAErZVE.jpg?format=jpg&name=large",
-          "local": "2131248861435867562_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "就在 Cyber​​cab 游乐设施在迈阿密推出的当天，特斯拉的 Robotaxi 应用程序现已成为美国苹果应用商店中排名第一的免费旅行应用程序，领先于 Uber 和 Waymo。 https://t.co/Z3oXWOY0N5"
-    },
-    {
-      "text": "RT @PassionFlix: “There was no one else.”\n\nAudrey Hare brings Mary to life with all the heart, strength, and tenderness we fell in love wit…",
-      "link": "https://x.com/teslaownersSV/status/2131237251942367623",
-      "date": "Fri Dec 11 03:58:51 +0000 2026",
-      "tweet_id": "2131237251942367623",
-      "ctx_done": 1,
-      "text_zh": "RT @PassionFlix：“没有其他人了。”\n\n奥黛丽·黑尔 (Audrey Hare) 用我们所爱的全部心血、力量和温柔将玛丽带入了生活……"
-    },
-    {
-      "text": "Maye Musk\n\"We called @ElonMusk the Encyclopedia, because he had read the Encyclopedia Britannica and Collier's Encyclopedia, and remembered everything. That's also why we call him Genius Boy. We could ask him anything. Remember, this was before the internet. I guess now we would https://t.co/NhIWbTorzk",
-      "link": "https://x.com/teslaownersSV/status/2131229784034439561",
-      "date": "Fri Dec 11 03:29:11 +0000 2026",
-      "tweet_id": "2131229784034439561",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZOmJEtaIAAD4m2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZOmJEtaIAAD4m2.jpg?format=jpg&name=large",
-          "local": "2131229784034439561_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZOmJEtaIAAD4m2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZOmJEtaIAAD4m2.jpg?format=jpg&name=large",
-          "local": "2131229784034439561_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "梅耶·马斯克\n“我们称@ElonMusk为百科全书，因为他读过大英百科全书和科利尔百科全书，并且记住了一切。这也是我们称他为天才男孩的原因。我们可以问他任何事情。记住，这是在互联网出现之前。我想现在我们会 https://t.co/NhIWbTorzk"
-    },
-    {
-      "text": "On this day in 2017: Elon Musk tweeted \"After 50k hats, we will start selling The Boring Company flamethrower.\"\n\nThe hats sold out. Then 20,000 flamethrowers sold at $500 each in four days. $10 million for a tunnel company that \"started out as a joke.\"\n\nToday, The Boring Company https://t.co/EChGyAxn8Q",
-      "link": "https://x.com/teslaownersSV/status/2131228378502144049",
-      "date": "Fri Dec 11 03:23:36 +0000 2026",
-      "tweet_id": "2131228378502144049",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131228239284903936/vid/avc1/1280x720/hiOAbAaa7Qt8le-Y.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131228239284903936/img/noO5KIh3BIm9oFqP.jpg",
-          "local": "2131228378502144049_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131228239284903936/vid/avc1/1280x720/hiOAbAaa7Qt8le-Y.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131228239284903936/img/noO5KIh3BIm9oFqP.jpg",
-          "local": "2131228378502144049_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2017 年的这一天：埃隆·马斯克 (Elon Musk) 在推特上写道：“在 5 万顶帽子之后，我们将开始销售 The Boring Company 火焰喷射器。”\n\n帽子卖完了。随后四天内，20,000 个火焰喷射器以每个 500 美元的价格售出。为一家“一开始只是个笑话”的隧道公司支付 1000 万美元。\n\n今天，无聊公司 https://t.co/EChGyAxn8Q"
-    },
-    {
-      "text": "RT @CyberTruckMax: @teslaownersSV Best Tesla moment for me was meeting you at the X takeover at the amazing Giga Texas! https://t.co/Gjkcwv…",
-      "link": "https://x.com/teslaownersSV/status/2131227906106151317",
-      "date": "Fri Dec 11 03:21:43 +0000 2026",
-      "tweet_id": "2131227906106151317",
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "RT @Cyber​​TruckMax：@teslaownersSV 对我来说最好的特斯拉时刻是在令人惊叹的德克萨斯州 Giga 的 X 接管会上见到你！ https://t.co/Gjkcwv…"
-    },
-    {
-      "text": "@teslaownersSV Best Tesla moment for me was meeting you at the X takeover at the amazing Giga Texas! https://t.co/GjkcwvWoYL",
-      "link": "https://x.com/CyberTruckMax/status/2131220564316750060",
-      "date": "Fri Dec 11 02:52:33 +0000 2026",
-      "tweet_id": "2131220564316750060",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZOdzn2WAAAfgre.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZOdzn2WAAAfgre.jpg?format=jpg&name=large",
-          "local": "2131220564316750060_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZOdzn2WAAAfgre.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZOdzn2WAAAfgre.jpg?format=jpg&name=large",
-          "local": "2131220564316750060_1.jpg"
-        }
-      ],
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "@teslaownersSV 对我来说最好的 Tesla 时刻是在令人惊叹的 Giga Texas 的 X 收购中见到你！ https://t.co/GjkcwvWoYL"
-    },
-    {
-      "text": "Elon Musk in 2009, standing next to the first Model S prototype inside the SpaceX factory, just months after Tesla nearly went bankrupt.\n\nThe economy was in a recession and gas was cheap. A TV host told him it was not the best time to launch an electric car.\n\nHis answer: \"You've https://t.co/6558lptg08",
-      "link": "https://x.com/teslaownersSV/status/2131180719519277148",
-      "date": "Fri Dec 11 00:14:13 +0000 2026",
-      "tweet_id": "2131180719519277148",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131180508398895105/vid/avc1/1920x1080/e2sGxsGJ2Qx3nQnz.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131180508398895105/img/qyOhlHgmZ6JqncYb.jpg",
-          "local": "2131180719519277148_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131180508398895105/vid/avc1/1920x1080/e2sGxsGJ2Qx3nQnz.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131180508398895105/img/qyOhlHgmZ6JqncYb.jpg",
-          "local": "2131180719519277148_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2009 年，埃隆·马斯克 (Elon Musk) 站在 SpaceX 工厂内的第一台 Model S 原型机旁边，而就在几个月前，特斯拉几乎破产了。\n\n经济陷入衰退，天然气价格便宜。一位电视主持人告诉他，现在不是推出电动汽车的最佳时机。\n\n他的回答是：“你已经 https://t.co/6558lptg08"
-    },
-    {
-      "text": "2026 is almost over.\n\nWhat was your best Tesla moment this year? First FSD drive, a road trip, picking up a new car, a Tesla event you'll never forget.\n\nShare yours.",
-      "link": "https://x.com/teslaownersSV/status/2131179864233583054",
-      "date": "Fri Dec 11 00:10:49 +0000 2026",
-      "tweet_id": "2131179864233583054",
-      "ctx_done": 1,
-      "text_zh": "2026 年已经快结束了。\n\n今年你对特斯拉最满意的时刻是什么？第一次驾驶 FSD、一次公路旅行、挑选一辆新车、一次您永远不会忘记的 Tesla 活动。\n\n分享你的。"
-    },
-    {
-      "text": "Texas Governor Greg Abbott awards Neuralink a $5.84 million grant to build a new chip and manufacturing facility in Del Valle, Texas.\n\nAbbott: \"This investment by Neuralink... has the potential to create a life-changing impact for all of humanity by harnessing new technologies to",
-      "link": "https://x.com/teslaownersSV/status/2131171318632505468",
-      "date": "Thu Dec 10 23:36:52 +0000 2026",
-      "tweet_id": "2131171318632505468",
-      "quoted": {
-        "user": "neuralink",
-        "text": "This is Neuralink 2026 https://t.co/Y0HIueUlah",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/3840x2160/meg4gn_zLq6D4yhG.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128201833633964033/img/cGMK1m4baVZBNl0P.jpg",
-            "local": "2131171318632505468q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/3840x2160/meg4gn_zLq6D4yhG.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128201833633964033/img/cGMK1m4baVZBNl0P.jpg",
-            "local": "2131171318632505468q_1.jpg"
-          }
-        ],
-        "text_zh": "这是 Neuralink 2026 https://t.co/Y0HIueUlah"
-      },
-      "ctx_done": 1,
-      "text_zh": "德克萨斯州州长 Greg Abbott 向 Neuralink 授予 584 万美元拨款，用于在德克萨斯州 Del Valle 建造一座新的芯片和制造工厂。\n\nAbbott：“Neuralink 的这项投资……有潜力通过利用新技术来改变全人类的生活。"
-    },
-    {
-      "text": "https://t.co/WBBEfKbTnt",
-      "link": "https://x.com/teslaownersSV/status/2131163999517511959",
-      "date": "Thu Dec 10 23:07:47 +0000 2026",
-      "tweet_id": "2131163999517511959",
-      "ctx_done": 1,
-      "text_zh": "https://t.co/WBBEfKbTnt"
-    },
-    {
-      "text": "👀 what’s this ?? https://t.co/CR70PCtHsZ",
-      "link": "https://x.com/teslaownersSV/status/2131124202795405816",
-      "date": "Thu Dec 10 20:29:38 +0000 2026",
-      "tweet_id": "2131124202795405816",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZNGKn2XoAEForM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZNGKn2XoAEForM.jpg?format=jpg&name=large",
-          "local": "2131124202795405816_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZNGKn2XoAEForM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZNGKn2XoAEForM.jpg?format=jpg&name=large",
-          "local": "2131124202795405816_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "maticrobots",
-        "text": "The rumors are true…\n\nA helping hand is coming soon.\n\nWhat should we name it?\n\nBest name wins a Matic Serene + an early preview of what’s next 👇 https://t.co/Txbz0sWQ8g",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131121643569504256/vid/avc1/3840x2160/AAp0gwi512GWj9ph.mp4",
-            "thumb": "https://pbs.twimg.com/media/HZND1_DbIAA_-x1.jpg",
-            "local": "2131124202795405816q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131121643569504256/vid/avc1/3840x2160/AAp0gwi512GWj9ph.mp4",
-            "thumb": "https://pbs.twimg.com/media/HZND1_DbIAA_-x1.jpg",
-            "local": "2131124202795405816q_1.jpg"
-          }
-        ],
-        "text_zh": "传闻是真的……\n\n援助之手即将到来。\n\n我们应该给它起什么名字呢？\n\n最佳名字赢得 Matic Serene + 未来的早期预览 👇 https://t.co/Txbz0sWQ8g"
-      },
-      "ctx_done": 1,
-      "text_zh": "👀这是什么？？ https://t.co/CR70PCtHsZ"
-    },
-    {
-      "text": "The rumors are true…\n\nA helping hand is coming soon.\n\nWhat should we name it?\n\nBest name wins a Matic Serene + an early preview of what’s next 👇 https://t.co/Txbz0sWQ8g",
-      "link": "https://x.com/maticrobots/status/2131121751388201384",
-      "date": "Thu Dec 10 20:19:54 +0000 2026",
-      "tweet_id": "2131121751388201384",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131121643569504256/vid/avc1/3840x2160/AAp0gwi512GWj9ph.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZND1_DbIAA_-x1.jpg",
-          "local": "2131121751388201384_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131121643569504256/vid/avc1/3840x2160/AAp0gwi512GWj9ph.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZND1_DbIAA_-x1.jpg",
-          "local": "2131121751388201384_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "传闻是真的……\n\n援助之手即将到来。\n\n我们应该给它起什么名字呢？\n\n最佳名字赢得 Matic Serene + 未来的早期预览 👇 https://t.co/Txbz0sWQ8g"
-    },
-    {
-      "text": "RT @teslaownersSV: Winter is coming ❄️\n\n5 essentials for your winter car kit:\n\n- Warm blanket \n- Winter gloves \n- First aid kit\n- Tire infl…",
-      "link": "https://x.com/teslaownersSV/status/2131103882117795953",
-      "date": "Thu Dec 10 19:08:54 +0000 2026",
-      "tweet_id": "2131103882117795953",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：冬天来了❄️\n\n冬季汽车套件的 5 件必需品：\n\n- 温暖的毯子 \n- 冬季手套 \n- 急救箱\n- 轮胎充气…"
     }
   ]
 }
