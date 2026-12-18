@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-17T19:44:37Z",
-  "count": 52,
+  "updated_at": "2026-12-18T00:22:14Z",
+  "count": 53,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.2 took 15 minutes to park in the small, crowded parking lot at the end of this drive.\n\nHey, at least it didn't give up. https://t.co/VYpmZ5I8sY",
+      "link": "https://x.com/wholemars/status/2133704951012679722",
+      "date": "Thu Dec 17 23:24:37 +0000 2026",
+      "tweet_id": "2133704951012679722",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133621037120319489/vid/avc1/3840x2160/kT5Piddh-42WmfHl.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133621037120319489/img/D6WZBTiemd17lVxo.jpg",
+          "local": "2133704951012679722_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133621037120319489/vid/avc1/3840x2160/kT5Piddh-42WmfHl.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133621037120319489/img/D6WZBTiemd17lVxo.jpg",
+          "local": "2133704951012679722_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.1.2 花了 15 分钟才停在这条车道尽头狭小而拥挤的停车场。\n\n嘿嘿，至少没有放弃。 https://t.co/VYpmZ5I8sY"
+    },
     {
       "text": "Tesla Self-Driving 15.2.1 drove me into Nichols Canyon https://t.co/uw40s6sbGm",
       "link": "https://x.com/wholemars/status/2133406649197134216",
