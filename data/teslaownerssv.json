@@ -1,8 +1,164 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-18T00:22:07Z",
+  "updated_at": "2026-12-18T09:22:19Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "BREAKING: FSD 15.1.3 is incoming https://t.co/pU1JKXhKt3",
+      "link": "https://x.com/teslaownersSV/status/2133801881218744481",
+      "date": "Fri Dec 18 05:49:47 +0000 2026",
+      "tweet_id": "2133801881218744481",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZzJgJGaYAAwo4D.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZzJgJGaYAAwo4D.jpg?format=jpg&name=large",
+          "local": "2133801881218744481_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZzJgJMaoAAOJjc.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZzJgJMaoAAOJjc.jpg?format=jpg&name=large",
+          "local": "2133801881218744481_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZzJgJGaYAAwo4D.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZzJgJGaYAAwo4D.jpg?format=jpg&name=large",
+          "local": "2133801881218744481_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZzJgJMaoAAOJjc.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZzJgJMaoAAOJjc.jpg?format=jpg&name=large",
+          "local": "2133801881218744481_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发：FSD 15.1.3 即将推出 https://t.co/pU1JKXhKt3"
+    },
+    {
+      "text": "Cybertruck can see another Cybertruck on reality view. https://t.co/HpTyKvbuK5",
+      "link": "https://x.com/teslaownersSV/status/2133797438989512882",
+      "date": "Fri Dec 18 05:32:08 +0000 2026",
+      "tweet_id": "2133797438989512882",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133797328255590400/vid/avc1/2160x3840/WH5lqLt75u8fFZcU.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133797328255590400/img/SKcpS8HkrFBgHImV.jpg",
+          "local": "2133797438989512882_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133797328255590400/vid/avc1/2160x3840/WH5lqLt75u8fFZcU.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133797328255590400/img/SKcpS8HkrFBgHImV.jpg",
+          "local": "2133797438989512882_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Tesla Reality View turns any scene into a winter wonderland",
+        "text_zh": "Tesla Reality View 将任何场景变成冬季仙境"
+      },
+      "ctx_done": 1,
+      "text_zh": "Cyber​​truck 可以在现实视图中看到另一辆 Cyber​​truck。 https://t.co/HpTyKvbuK5"
+    },
+    {
+      "text": "Tesla Reality View turns any scene into a winter wonderland",
+      "link": "https://x.com/elonmusk/status/2133792828463489118",
+      "date": "Fri Dec 18 05:13:48 +0000 2026",
+      "tweet_id": "2133792828463489118",
+      "quoted": {
+        "user": "Tesla",
+        "text": "Flake it till you make it ❄️",
+        "media": [
+          {
+            "type": "video",
+            "url": "",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg",
+            "local": "2133792828463489118q_0.jpg"
+          }
+        ],
+        "text_zh": "把它切成薄片直到你成功❄️"
+      },
+      "ctx_done": 1,
+      "text_zh": "Tesla Reality View 将任何场景变成冬季仙境"
+    },
+    {
+      "text": "Grok Bot has changed how much I can get done in a day. I have a team of bots checking the news, editing my videos, and getting posts ready, all while I'm working on something else.\n\nI used to spend hours on work that now gets finished in the background.",
+      "link": "https://x.com/teslaownersSV/status/2133786031321411933",
+      "date": "Fri Dec 18 04:46:48 +0000 2026",
+      "tweet_id": "2133786031321411933",
+      "ctx_done": 1,
+      "text_zh": "Grok Bot 改变了我一天可以完成的工作量。我有一个机器人团队检查新闻、编辑视频并准备帖子，而我正在做其他事情。\n\n我过去常常花几个小时在工作上，现在这些工作都在后台完成。"
+    },
+    {
+      "text": "Elon Musk's impact on America, built in Texas, Tennessee, Nevada, Louisiana, and California.\n\nFrom Starship at Starbase and Cybercab production at Giga Texas to Colossus in Memphis, Vegas Loop, Starlink, and Neuralink, American manufacturing and engineering are leading the world https://t.co/akpcP73p1r",
+      "link": "https://x.com/teslaownersSV/status/2133777877384433926",
+      "date": "Fri Dec 18 04:14:24 +0000 2026",
+      "tweet_id": "2133777877384433926",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133777841162424320/pu/vid/avc1/1280x720/0rQlFChKbYy0APoj.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133777841162424320/pu/img/mdZ4evt_iPavMpyo.jpg",
+          "local": "2133777877384433926_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133777841162424320/pu/vid/avc1/1280x720/0rQlFChKbYy0APoj.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133777841162424320/pu/img/mdZ4evt_iPavMpyo.jpg",
+          "local": "2133777877384433926_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克对美国的影响，建立在德克萨斯州、田纳西州、内华达州、路易斯安那州和加利福尼亚州。\n\n从 Starbase 的 Starship 和 Giga Texas 的 Cyber​​cab 生产到孟菲斯的 Colossus、Vegas Loop、Starlink 和 Neuralink，美国的制造和工程处于世界领先地位 https://t.co/akpcP73p1r"
+    },
+    {
+      "text": "Jim Cramer on why Elon Musk and Tesla Cybercab should keep Uber and Lyft up at night:\n\n\"If anyone can turn out enough driverless cars to give Waymo a run for its money, it's Tesla. They already make more than a million cars a year.\"\n\nHe cited Wells Fargo's breakdown on a $23 https://t.co/Vm9G24VXU9",
+      "link": "https://x.com/teslaownersSV/status/2133745755512865125",
+      "date": "Fri Dec 18 02:06:45 +0000 2026",
+      "tweet_id": "2133745755512865125",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133745720003907584/pu/vid/avc1/1280x720/RgdMkA91W2eTXqkO.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133745720003907584/pu/img/hgpKht34vLGnF0ID.jpg",
+          "local": "2133745755512865125_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133745720003907584/pu/vid/avc1/1280x720/RgdMkA91W2eTXqkO.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133745720003907584/pu/img/hgpKht34vLGnF0ID.jpg",
+          "local": "2133745755512865125_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Jim Cramer 解释为什么埃隆·马斯克和 Tesla Cybercab 应该让 Uber 和 Lyft 彻夜难眠：\n\n“如果说有谁能生产出足够多的无人驾驶汽车来与 Waymo 竞争的话，那就是特斯拉。他们每年生产的汽车数量已经超过 100 万辆。”\n\n他引用了富国银行 23 美元的崩溃 https://t.co/Vm9G24VXU9"
+    },
+    {
+      "text": "In November 2021, @elonmusk joined the National Academies Space Studies Board to present Starship with 18-month-old Lil X on his lap.\n\nLil X greeted the scientists with \"Hi,\" waved at the camera, and then made \"beep, beep\" sounds as the Starship footage rolled.\n\nVideo: @theNASEM https://t.co/pu5BIQcNd7",
+      "link": "https://x.com/teslaownersSV/status/2133729213693702416",
+      "date": "Fri Dec 18 01:01:01 +0000 2026",
+      "tweet_id": "2133729213693702416",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/1248x720/Lg4E5X_crgMuetZ7.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133729197012963328/pu/img/t4Bg22uCtKFNAOqN.jpg",
+          "local": "2133729213693702416_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/1248x720/Lg4E5X_crgMuetZ7.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133729197012963328/pu/img/t4Bg22uCtKFNAOqN.jpg",
+          "local": "2133729213693702416_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2021 年 11 月，@elonmusk 加入美国国家科学院空间研究委员会，展示 Starship，膝上坐着 18 个月大的 Lil X。\n\nLil X 用“嗨”向科学家们打招呼，向镜头挥手，然后随着星舰镜头的滚动发出“嘟嘟”的声音。\n\n视频：@theNASEM https://t.co/pu5BIQcNd7"
+    },
     {
       "text": "Elon Musk is building real products across five industries to push humanity forward: sustainable energy and autonomy at Tesla, reusable rockets and global internet at SpaceX, brain-computer interfaces at Neuralink, underground transit at The Boring Company, and frontier AI at https://t.co/glvysxQOAT",
       "link": "https://x.com/teslaownersSV/status/2133714140715741312",
@@ -4145,133 +4301,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "突发新闻：特斯拉在德克萨斯州单日注册了创纪录的 337 辆 Cybercabs\n特斯拉目前在德克萨斯州注册了 2,295 辆 Robotaxis，其中 68% 是 Cybercab。 \n\n在德克萨斯州和佛罗里达州，大约两周内增加了创纪录的 1,023 人。\n\n机队规模正在快速扩大。 https://t.co/s3lIw7XbS2"
-    },
-    {
-      "text": "At Tesla Fremont Factory 👀 https://t.co/ZHlr81Eq5k",
-      "link": "https://x.com/teslaownersSV/status/2131532866748338465",
-      "date": "Fri Dec 11 23:33:32 +0000 2026",
-      "tweet_id": "2131532866748338465",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131531493491228672/vid/avc1/2160x3840/vtVmpHd5AfyJbIA-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131531493491228672/img/sc8t1Zbbv8aWcqme.jpg",
-          "local": "2131532866748338465_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131531493491228672/vid/avc1/2160x3840/vtVmpHd5AfyJbIA-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131531493491228672/img/sc8t1Zbbv8aWcqme.jpg",
-          "local": "2131532866748338465_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在特斯拉弗里蒙特工厂👀 https://t.co/ZHlr81Eq5k"
-    },
-    {
-      "text": "Tomorrow we are dropping our annual recap video for TOSV",
-      "link": "https://x.com/teslaownersSV/status/2131524505600430151",
-      "date": "Fri Dec 11 23:00:18 +0000 2026",
-      "tweet_id": "2131524505600430151",
-      "ctx_done": 1,
-      "text_zh": "明天我们将发布 TOSV 年度回顾视频"
-    },
-    {
-      "text": "Elon Musk on why AI agents will need 1,000x more bandwidth than today\n\n\"In three to five years there's probably a demand for a thousand times more bandwidth than there is currently. Because AI agents will, on a per agent basis, use far more bandwidth than a person, and there will https://t.co/hueb0UttXG",
-      "link": "https://x.com/teslaownersSV/status/2131505019065381310",
-      "date": "Fri Dec 11 21:42:52 +0000 2026",
-      "tweet_id": "2131505019065381310",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131504870842892288/vid/avc1/3840x2160/Ell3RSv8ifoa5HUC.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131504870842892288/img/0IVSjhEOLc7v33my.jpg",
-          "local": "2131505019065381310_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131504870842892288/vid/avc1/3840x2160/Ell3RSv8ifoa5HUC.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131504870842892288/img/0IVSjhEOLc7v33my.jpg",
-          "local": "2131505019065381310_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Agents will use 1000X more tokens than humans within 2 to 3 years",
-        "text_zh": "2 到 3 年内，代理使用的代币将比人类多 1000 倍"
-      },
-      "ctx_done": 1,
-      "text_zh": "Elon Musk 阐述为何 AI 代理需要比现在多 1,000 倍的带宽\n\n“三到五年内，对带宽的需求可能是目前的一千倍。因为人工智能代理在每个代理的基础上使用的带宽将远远超过一个人，并且将会有 https://t.co/hueb0UttXG"
-    },
-    {
-      "text": "Starship launching from Florida changes everything for Starlink.\n\nOne Starship flight from the Space Coast will deliver up to 20x the Starlink bandwidth to orbit of a single Falcon 9 launch, per SpaceX VP of Launch Kiko Dontchev.\n\nThe first V3 mission was already 10x. Next month, https://t.co/nQo4LK1ifr",
-      "link": "https://x.com/teslaownersSV/status/2131496315616190664",
-      "date": "Fri Dec 11 21:08:17 +0000 2026",
-      "tweet_id": "2131496315616190664",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=large",
-          "local": "2131496315616190664_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZSYmkMa4AAN5o2.jpg?format=jpg&name=large",
-          "local": "2131496315616190664_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Starship launches from Cape Canaveral for the first time next month",
-        "text_zh": "星舰下个月从卡纳维拉尔角首次发射"
-      },
-      "ctx_done": 1,
-      "text_zh": "从佛罗里达州发射的星舰改变了星链的一切。\n\n根据 SpaceX 发射副总裁 Kiko Dontchev 的说法，从太空海岸起飞的一次 Starship 飞行将为猎鹰 9 号单次发射的轨道提供高达 20 倍的 Starlink 带宽。\n\n第一个 V3 任务已经是 10 倍了。下个月，https://t.co/nQo4LK1ifr"
-    },
-    {
-      "text": "RT @teslaownersSV: Bill Gates told CNBC today that \"a lot more kids\" in Africa will die because of the USAID cuts. Bloomberg asked @elonmus…",
-      "link": "https://x.com/teslaownersSV/status/2131494982142030106",
-      "date": "Fri Dec 11 21:02:59 +0000 2026",
-      "tweet_id": "2131494982142030106",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@cb_doge Gates is such an evil liar. \n\nHis “foundation” has offices throughout Africa and he has enough money to fund the alleged “USAID donations” to Africa for 20+ years!",
-        "text_zh": "@cb_doge 盖茨真是个邪恶的骗子。 \n\n他的“基金会”在非洲各地设有办事处，他有足够的钱来资助所谓的“美国国际开发署”向非洲捐款20多年！"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：比尔·盖茨今天告诉 CNBC，非洲“更多的孩子”将因美国国际开发署的削减而死亡。彭博社询问@elonmus..."
-    },
-    {
-      "text": "Grok @bot gives you endless possibilities. \n\nIt’s changed my life. Highly recommend you trying it.",
-      "link": "https://x.com/teslaownersSV/status/2131485757600878802",
-      "date": "Fri Dec 11 20:26:20 +0000 2026",
-      "tweet_id": "2131485757600878802",
-      "ctx_done": 1,
-      "text_zh": "Grok @bot 为您提供无限的可能性。 \n\n它改变了我的生活。强烈推荐你尝试一下。"
-    },
-    {
-      "text": "New Tesla Semi is hauling Teslas. \n\nIt was the older version before. https://t.co/2xkvCG4uK6",
-      "link": "https://x.com/teslaownersSV/status/2131484234540052701",
-      "date": "Fri Dec 11 20:20:17 +0000 2026",
-      "tweet_id": "2131484234540052701",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131483978096103424/vid/avc1/2160x3840/23KLsKjKRvy4jCmD.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131483978096103424/img/yizKTO25nPU_Hsox.jpg",
-          "local": "2131484234540052701_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131483978096103424/vid/avc1/2160x3840/23KLsKjKRvy4jCmD.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131483978096103424/img/yizKTO25nPU_Hsox.jpg",
-          "local": "2131484234540052701_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "新特斯拉半挂车正在牵引特斯拉。 \n\n之前是旧版本。 https://t.co/2xkvCG4uK6"
     }
   ]
 }
