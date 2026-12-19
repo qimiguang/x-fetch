@@ -1,7 +1,7 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-19T17:01:48Z",
-  "count": 52,
+  "updated_at": "2026-12-19T21:05:45Z",
+  "count": 50,
   "tweets": [
     {
       "text": "Tesla Self-Driving 15.1.2 took 15 minutes to park in the small, crowded parking lot at the end of this drive.\n\nHey, at least it didn't give up. https://t.co/VYpmZ5I8sY",
@@ -858,41 +858,6 @@
       },
       "ctx_done": 1,
       "text_zh": "不幸的是，我们的办公室（以及整个任务团）被水淹没了，我们必须从现在开始推迟几周🙏🙏\n视频"
-    },
-    {
-      "text": "I think a lot of people aren't using Grok Bot to its full potential, because knowing how to automate things is actually quite a difficult skill to learn. I wrote this post to break down how I approach automating anything with Grok Bot!\n\nArticle\n\n\n\nAutomate Anything with Grok Bot\n\nAutomation can be surprisingly hard to get right, even for people who do it every day. I’d like to share how I approach it, at work and in my personal life, and how Grok Bot can help you take on more",
-      "link": "https://x.com/poteto/status/2123159537016533493#m",
-      "date": "Wed, 18 Nov 2026 21:00:54 GMT",
-      "tweet_id": "2123159537016533493",
-      "ctx_done": 1,
-      "text_zh": "我认为很多人都没有充分利用 Grok Bot 的潜力，因为了解如何实现自动化实际上是一项很难学习的技能。我写这篇文章是为了详细介绍我如何使用 Grok Bot 实现自动化！\n\n文章\n\n\n\n使用 Grok Bot 实现一切自动化\n\n即使对于每天都这样做的人来说，实现自动化也非常困难。我想分享我在工作和个人生活中如何处理它，以及 Grok Bot 如何帮助您承担更多责任"
-    },
-    {
-      "text": "First driver update after Jensen Huang left NVIDIA.",
-      "link": "https://x.com/gnukeith/status/2123124935161786460#m",
-      "date": "Wed, 18 Nov 2026 18:43:24 GMT",
-      "tweet_id": "2123124935161786460",
-      "quoted": {
-        "user": "Pirat_Nation",
-        "text": "NVIDIA GPU drivers are reportedly writing up to 30GB of data per hour to SSDs, raising concerns about unnecessary drive wear.\n\nThe issue appears to be linked to NVDisplay.Container.exe, part of NVIDIA's Display Container service, which keeps rewriting a driver log file instead of simply adding new entries.\n\nSome users have reported:\n-Up to 30GB of writes per hour.\n-More than 3GB written in just 10 minutes.\n-Write spikes of 500MB to 1GB when switching between apps using Alt+Tab.\n-Stuttering in games and video playback.\n\nThe reports involve NVIDIA drivers 621.14 and 621.24, while version 621.01 has reportedly been unaffected.",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXafXCkW0AEu7M0.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXafXCkW0AEu7M0.jpg?name=orig",
-            "local": "2123124935161786460q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXafWtRXsAAqO7z.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXafWtRXsAAqO7z.jpg?name=orig",
-            "local": "2123124935161786460q_1.jpg"
-          }
-        ],
-        "text_zh": "据报道，NVIDIA GPU 驱动程序每小时向 SSD 写入高达 30GB 的数据，引发了对驱动器不必要磨损的担忧。\n\n该问题似乎与 NVDisplay.Container.exe 有关，NVDisplay.Container.exe 是 NVIDIA 显示容器服务的一部分，该服务会不断重写驱动程序日志文件，而不是简单地添加新条目。\n\n一些用户报告：\n- 每小时写入高达 30GB。\n- 仅需 10 分钟即可写入超过 3GB。\n- 使用 Alt+Tab 在应用程序之间切换时写入 500MB 到 1GB 的峰值。\n- 游戏和视频播放时卡顿。\n\n该报告涉及 NVIDIA 驱动程序 621.14 和 621.24，而 621.01 版据报道不受影响。"
-      },
-      "ctx_done": 1,
-      "text_zh": "Jensen Huang 离开 NVIDIA 后的首次驱动程序更新。"
     }
   ]
 }
