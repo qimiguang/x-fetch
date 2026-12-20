@@ -1,7 +1,7 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-20T04:37:30Z",
-  "count": 23,
+  "updated_at": "2026-12-20T12:08:27Z",
+  "count": 18,
   "tweets": [
     {
       "text": "Tesla Self-Driving 15.1.2 took 15 minutes to park in the small, crowded parking lot at the end of this drive.\n\nHey, at least it didn't give up. https://t.co/VYpmZ5I8sY",
@@ -389,78 +389,6 @@
       "tweet_id": "2124072556462506055",
       "ctx_done": 1,
       "text_zh": "特斯拉将自动驾驶 15 作为今年假期更新的一部分\n\nhttps://t.co/bXJDufDmp7"
-    },
-    {
-      "text": "We have reusable rockets, personally owned autonomous vehicles, and grand theft auto VI. the future is awesome",
-      "link": "https://x.com/wholemars/status/2123338384613769317#m",
-      "date": "Thu, 19 Nov 2026 08:51:35 GMT",
-      "tweet_id": "2123338384613769317",
-      "ctx_done": 1,
-      "text_zh": "我们有可重复使用的火箭、个人拥有的自动驾驶汽车和侠盗猎车手VI。未来是美好的"
-    },
-    {
-      "text": "I’d like to order one please",
-      "link": "https://x.com/wholemars/status/2123310662533394892#m",
-      "date": "Thu, 19 Nov 2026 07:01:25 GMT",
-      "tweet_id": "2123310662533394892",
-      "quoted": {
-        "user": "SawyerMerritt",
-        "text": "Tesla has invited a couple more people in Texas to order Cybercabs for personal use. This is the first time we've seen the specs page:\n\n• Price: $29,990\n• 279 mile range\n• 20.1 cu ft of storage space\n• 176\" long\n• Warranty: The Basic Limited Vehicle Warranty provides coverage up to 4 years or 50,000 miles, whichever comes first. Battery and Drive Unit Limited Warranty is 8 years or 100,000 miles, whichever comes first, with minimum 70% retention of battery capacity over the warranty period.\n• Adds 123 miles of range in 15 mins at a Supercharger\n• 100W USB power delivery\n• 21\" center touchscreen",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXeA6zyXgAA9kuK.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXeA6zyXgAA9kuK.jpg?name=orig",
-            "local": "2123310662533394892q_0.jpg"
-          }
-        ],
-        "text_zh": "特斯拉已邀请更多德克萨斯州的人订购 Cyber​​cab 供个人使用。这是我们第一次看到规格页面：\n\n• 价格：29,990 美元\n• 279 英里范围\n• 20.1 立方英尺的存储空间\n• 176 英寸长\n• 保修：基本有限车辆保修提供长达 4 年或 50,000 英里的保修期，以先到者为准。电池和驱动装置有限保修期为 8 年或 100,000 英里（以先到者为准），并且在保修期内至少保留 70% 的电池容量。\n• 使用超级充电桩在 15 分钟内增加 123 英里的续航里程\n• 100W USB 供电\n• 21 英寸中央触摸屏"
-      },
-      "ctx_done": 1,
-      "text_zh": "我想订购一份"
-    },
-    {
-      "text": "Tesla Insurance is available for purchase through the app but not required… what does that mean",
-      "link": "https://x.com/wholemars/status/2123308626005885140#m",
-      "date": "Thu, 19 Nov 2026 06:53:20 GMT",
-      "tweet_id": "2123308626005885140",
-      "ctx_done": 1,
-      "text_zh": "特斯拉保险可以通过应用程序购买，但不是必需的……这是什么意思"
-    },
-    {
-      "text": "Cybercab has 279 miles of range",
-      "link": "https://x.com/wholemars/status/2123302916731879441#m",
-      "date": "Thu, 19 Nov 2026 06:30:39 GMT",
-      "tweet_id": "2123302916731879441",
-      "quoted": {
-        "user": "sa_futurist",
-        "text": "279 mi range!!!  Incredible! 🦾",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXd4juNXEAA7F-S.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXd4juNXEAA7F-S.jpg?name=orig",
-            "local": "2123302916731879441q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HXd4juTXgAA9VdI.jpg?name=orig",
-            "full": "https://pbs.twimg.com/media/HXd4juTXgAA9VdI.jpg?name=orig",
-            "local": "2123302916731879441q_1.jpg"
-          }
-        ],
-        "text_zh": "279英里范围！！！  极好的！ 🦾"
-      },
-      "ctx_done": 1,
-      "text_zh": "Cyber​​cab 的续航里程为 279 英里"
-    },
-    {
-      "text": "Who is ready for Grand Theft Auto VI?",
-      "link": "https://x.com/wholemars/status/2123276527752417503#m",
-      "date": "Thu, 19 Nov 2026 04:45:47 GMT",
-      "tweet_id": "2123276527752417503",
-      "ctx_done": 1,
-      "text_zh": "谁准备好玩侠盗猎车手 VI 了？"
     }
   ]
 }
