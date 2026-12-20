@@ -1,8 +1,426 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-20T11:59:34Z",
+  "updated_at": "2026-12-20T17:06:58Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "I used to spend way too much of my day on hold, chasing details, and switching between apps.\n\nNow Grok Bot handles my phone calls, digs up what I need, and keeps my work moving while I'm busy with everything else.\n\nIt doesn't just answer questions. It figures out how to get",
+      "link": "https://x.com/teslaownersSV/status/2134685567812350375",
+      "date": "Sun Dec 20 16:21:14 +0000 2026",
+      "tweet_id": "2134685567812350375",
+      "ctx_done": 1,
+      "text_zh": "我过去常常花太多时间等待，追逐细节，并在应用程序之间切换。\n\n现在，Grok Bot 可以处理我的电话，挖掘我需要的内容，并在我忙于其他事情时让我的工作继续进行。\n\n它不只是回答问题。它计算出如何获得"
+    },
+    {
+      "text": "Hella Tesla Cybercabs after UT football game in Austin.  https://t.co/tY0QrN6saG",
+      "link": "https://x.com/teslaownersSV/status/2134684867736846500",
+      "date": "Sun Dec 20 16:18:27 +0000 2026",
+      "tweet_id": "2134684867736846500",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134509700636971008/vid/avc1/1078x1916/MwkMZHzZmvOLbJJq.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134509700636971008/img/DYDuEHMvPaOPFLQN.jpg",
+          "local": "2134684867736846500_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134509700636971008/vid/avc1/1078x1916/MwkMZHzZmvOLbJJq.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134509700636971008/img/DYDuEHMvPaOPFLQN.jpg",
+          "local": "2134684867736846500_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "海拉·特斯拉 (Hella Tesla) 出租车在奥斯汀举行的 UT 橄榄球比赛结束后。  https://t.co/tY0QrN6saG"
+    },
+    {
+      "text": "RT @Teslalightshows: THE BIG REVEAL of The WORLDWIDE CHRISTMAS @Tesla Light Show's SECRET MISSION... ⭐🤫\n\n🎁THE 12 TESLA LIGHT SHOWS OF CHRIS…",
+      "link": "https://x.com/teslaownersSV/status/2134682078847685072",
+      "date": "Sun Dec 20 16:07:22 +0000 2026",
+      "tweet_id": "2134682078847685072",
+      "ctx_done": 1,
+      "text_zh": "RT @Teslalightshows：全球圣诞节的大揭秘 @Tesla Light Show 的秘密任务... ⭐🤫\n\n🎁克里斯的 12 场特斯拉灯光秀……"
+    },
+    {
+      "text": "NEWS: Starlink now accounts for 30% of internet traffic in Sudan, making it the country’s second-largest internet provider by traffic share, according to Cloudflare Radar data.\n\nSudatel leads with 33.5%, followed by Starlink at 30%, Zain-Mobitel at 24.7%, and MTN Sudan at 11%. https://t.co/hiE7sPb7jr",
+      "link": "https://x.com/teslaownersSV/status/2134677657157870064",
+      "date": "Sun Dec 20 15:49:48 +0000 2026",
+      "tweet_id": "2134677657157870064",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_l83gagAAkUPl.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_l83gagAAkUPl.jpg?format=jpg&name=large",
+          "local": "2134677657157870064_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_l83gagAAkUPl.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_l83gagAAkUPl.jpg?format=jpg&name=large",
+          "local": "2134677657157870064_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：根据 Cloudflare Radar 数据，Starlink 目前占苏丹互联网流量的 30%，使其成为该国第二大互联网提供商（按流量份额计算）。\n\nSudatel 领先，占 33.5%，其次是 Starlink，占 30%，Zain-Mobitel 占 24.7%，MTN 苏丹占 11%。 https://t.co/hiE7sPb7jr"
+    },
+    {
+      "text": "NEWS: Airtel Africa is expanding Starlink Direct-to-Cell services to Seychelles, extending mobile connectivity to areas beyond the reach of traditional networks.\n\nCompatible Android smartphones can send SMS messages and access selected low-bandwidth apps, including WhatsApp and https://t.co/t42WdgAGTj",
+      "link": "https://x.com/teslaownersSV/status/2134676953248743800",
+      "date": "Sun Dec 20 15:47:00 +0000 2026",
+      "tweet_id": "2134676953248743800",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_kiFqaoAEVQL9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_kiFqaoAEVQL9.jpg?format=jpg&name=large",
+          "local": "2134676953248743800_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_kyfmbsAAnfXb.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_kyfmbsAAnfXb.jpg?format=jpg&name=large",
+          "local": "2134676953248743800_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_kiFqaoAEVQL9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_kiFqaoAEVQL9.jpg?format=jpg&name=large",
+          "local": "2134676953248743800_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_kyfmbsAAnfXb.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_kyfmbsAAnfXb.jpg?format=jpg&name=large",
+          "local": "2134676953248743800_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：Airtel Africa 正在将 Starlink Direct-to-Cell 服务扩展到塞舌尔，将移动连接扩展到传统网络无法覆盖的地区。\n\n兼容的 Android 智能手机可以发送短信并访问选定的低带宽应用程序，包括 WhatsApp 和 https://t.co/t42WdgAGTj"
+    },
+    {
+      "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning https://t.co/jiGZBiA3hi",
+      "link": "https://x.com/teslaownersSV/status/2134674438750896419",
+      "date": "Sun Dec 20 15:37:01 +0000 2026",
+      "tweet_id": "2134674438750896419",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_jCshaMAArUik.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_jCshaMAArUik.jpg?format=jpg&name=large",
+          "local": "2134674438750896419_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_jCshaMAArUik.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_jCshaMAArUik.jpg?format=jpg&name=large",
+          "local": "2134674438750896419_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Elon Musk 阐明了 Grok Bot 如何使用数据进行改进：重点是审查失败案例以识别错误，而不是从每次用户交互中广泛学习。\n\n他将该方法与特斯拉 FSD 培训进行了比较，其中罕见的错误提供了更有价值的学习 https://t.co/jiGZBiA3hi"
+    },
+    {
+      "text": "THE BIG REVEAL of The WORLDWIDE CHRISTMAS @Tesla Light Show's SECRET MISSION... ⭐🤫\n\n🎁THE 12 TESLA LIGHT SHOWS OF CHRISTMAS 🎁\n\n@TeslaOwnersNL @SjvTesla @TeslaConnection @TeslaMaryland @TFFeV @ClubTeslaCol @tesla_club_pt @SanAntonioTesla @TeslaOwnersUK @teslaownersnz @cjtancj88 https://t.co/JV7vrOU3mm",
+      "link": "https://x.com/Teslalightshows/status/2134666521980899359",
+      "date": "Sun Dec 20 15:05:33 +0000 2026",
+      "tweet_id": "2134666521980899359",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134641545965875201/vid/avc1/3840x2160/uTz_-zXkHbNh_WE5.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134641545965875201/img/lDutRHsNFJprNW1h.jpg",
+          "local": "2134666521980899359_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134641545965875201/vid/avc1/3840x2160/uTz_-zXkHbNh_WE5.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134641545965875201/img/lDutRHsNFJprNW1h.jpg",
+          "local": "2134666521980899359_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "全球圣诞节的大揭秘@特斯拉灯光秀的秘密任务... ⭐🤫\n\n🎁特斯拉 12 场圣诞节灯光秀🎁\n\n@TeslaOwnersNL @SjvTesla @TeslaConnection @TeslaMaryland @TFFeV @ClubTeslaCol @tesla_club_pt @SanAntonioTesla @TeslaOwnersUK @teslaownersnz @cjtancj88 https://t.co/JV7vrOU3mm"
+    },
+    {
+      "text": "NEWS: Tesla Model Y is leading Norway’s December 2026 vehicle market, with 2,880 registrations in the first 19 days of the month.\n\nThe Model Y alone outsold Toyota’s entire EV lineup, which recorded 2,332 registrations, and Volkswagen’s, with 2,076.\n\nIt accounted for https://t.co/XcJvxBUn3r",
+      "link": "https://x.com/teslaownersSV/status/2134658324906078487",
+      "date": "Sun Dec 20 14:32:59 +0000 2026",
+      "tweet_id": "2134658324906078487",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_Ua-ibcAA3lJ7.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_Ua-ibcAA3lJ7.jpg?format=jpg&name=large",
+          "local": "2134658324906078487_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_Ua-ibcAA3lJ7.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_Ua-ibcAA3lJ7.jpg?format=jpg&name=large",
+          "local": "2134658324906078487_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：特斯拉 Model Y 在 2026 年 12 月的挪威汽车市场上处于领先地位，该月前 19 天的注册量为 2,880 辆。\n\n仅 Model Y 的销量就超过了丰田整个电动汽车系列（注册量为 2,332 辆）和大众汽车（注册量为 2,076 辆）。\n\n它占了 https://t.co/XcJvxBUn3r"
+    },
+    {
+      "text": "NEWS: Tesla reports that FSD (Supervised), rebranded as Assisted Driving in Europe, recorded 67% fewer collisions than manual driving across 226.2 million km in 12 EU countries between April and December 2026.\n\nCollision rates were 79% lower on highways and 46% lower on other https://t.co/NpJJbvSUXf",
+      "link": "https://x.com/teslaownersSV/status/2134657204548518073",
+      "date": "Sun Dec 20 14:28:32 +0000 2026",
+      "tweet_id": "2134657204548518073",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_TL-nbEAAQGym.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_TL-nbEAAQGym.jpg?format=jpg&name=large",
+          "local": "2134657204548518073_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ_TL-nbEAAQGym.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ_TL-nbEAAQGym.jpg?format=jpg&name=large",
+          "local": "2134657204548518073_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：特斯拉报告称，2026 年 4 月至 12 月期间，在欧洲更名为辅助驾驶的 FSD（监督式）在 12 个欧盟国家的 2.262 亿公里中，碰撞事故比手动驾驶减少了 67%。\n\n高速公路上的碰撞率降低了 79%，其他高速公路上的碰撞率降低了 46% https://t.co/NpJJbvSUXf"
+    },
+    {
+      "text": "Merry Christmas you filthy animals. https://t.co/HXgTSfMa75",
+      "link": "https://x.com/teslaownersSV/status/2134557360635154768",
+      "date": "Sun Dec 20 07:51:47 +0000 2026",
+      "tweet_id": "2134557360635154768",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134557272223412224/vid/avc1/2160x3840/lH_nf0Es6TEit_wT.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134557272223412224/img/akeYfSgs3bhJno7U.jpg",
+          "local": "2134557360635154768_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134557272223412224/vid/avc1/2160x3840/lH_nf0Es6TEit_wT.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134557272223412224/img/akeYfSgs3bhJno7U.jpg",
+          "local": "2134557360635154768_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "圣诞快乐你们这些肮脏的动物。 https://t.co/HXgTSfMa75"
+    },
+    {
+      "text": "It’s wild when a life circumstance makes you realize you aren’t guaranteed much time.",
+      "link": "https://x.com/teslaownersSV/status/2134556854881808827",
+      "date": "Sun Dec 20 07:49:47 +0000 2026",
+      "tweet_id": "2134556854881808827",
+      "ctx_done": 1,
+      "text_zh": "当生活环境让你意识到你没有多少时间时，这是疯狂的。"
+    },
+    {
+      "text": "Nick Shirley on Elon Musk buying X:\n\n\"Had Elon Musk not have bought X, there would be literally mass censorship everywhere.\"\n\nVideo: Nick Shirley https://t.co/mfQUWQvJD4",
+      "link": "https://x.com/teslaownersSV/status/2134538717578633593",
+      "date": "Sun Dec 20 06:37:42 +0000 2026",
+      "tweet_id": "2134538717578633593",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134538696590319616/pu/vid/avc1/1280x720/v7ivy5mWyleJfQ-c.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134538696590319616/pu/img/Op7zkLGs7z-np39V.jpg",
+          "local": "2134538717578633593_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134538696590319616/pu/vid/avc1/1280x720/v7ivy5mWyleJfQ-c.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134538696590319616/pu/img/Op7zkLGs7z-np39V.jpg",
+          "local": "2134538717578633593_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "尼克·雪莉 (Nick Shirley) 谈埃隆·马斯克 (Elon Musk) 购买 X：\n\n“如果埃隆·马斯克没有购买 X，那么到处都会出现大规模审查制度。”\n\n视频：尼克·雪莉 https://t.co/mfQUWQvJD4"
+    },
+    {
+      "text": "He said it. He did it.\n\nElon Musk on Neuralink's first goal: helping people who have lost the use of their body control their phone or computer just by thinking. Neuralink participants have since done exactly that.\n\nVideo: TOSV interview, Neuralink https://t.co/SyJ1swvNbE",
+      "link": "https://x.com/teslaownersSV/status/2134526738134651256",
+      "date": "Sun Dec 20 05:50:06 +0000 2026",
+      "tweet_id": "2134526738134651256",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134526716898877440/pu/vid/avc1/720x1280/NiViPRGdmROPY6P0.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134526716898877440/pu/img/Aa9WU46I1DrmKQn4.jpg",
+          "local": "2134526738134651256_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134526716898877440/pu/vid/avc1/720x1280/NiViPRGdmROPY6P0.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134526716898877440/pu/img/Aa9WU46I1DrmKQn4.jpg",
+          "local": "2134526738134651256_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "他这么说。他做到了。\n\n埃隆·马斯克 (Elon Musk) 谈到 Neuralink 的第一个目标：帮助那些无法使用身体的人仅通过思维来控制手机或电脑。 Neuralink 参与者也正是这么做的。\n\n视频：TOSV 采访，Neuralink https://t.co/SyJ1swvNbE"
+    },
+    {
+      "text": "I no longer deal with horrible wait times because Grok Bot makes all my phone calls now.",
+      "link": "https://x.com/teslaownersSV/status/2134516937933938936",
+      "date": "Sun Dec 20 05:11:10 +0000 2026",
+      "tweet_id": "2134516937933938936",
+      "ctx_done": 1,
+      "text_zh": "我不再需要忍受可怕的等待时间，因为 Grok Bot 现在可以拨打我所有的电话。"
+    },
+    {
+      "text": "\"Being able to do a software update and have several million cars suddenly go from manual driving to autonomous, I think will be the single biggest asset value increase in history.\"\n\nElon Musk, Tesla 2023 Shareholder Meeting\n\nVideo: Tesla https://t.co/FlMHstnP4Z",
+      "link": "https://x.com/teslaownersSV/status/2134511658147963161",
+      "date": "Sun Dec 20 04:50:11 +0000 2026",
+      "tweet_id": "2134511658147963161",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134511622743871488/pu/vid/avc1/1280x720/5op35VmPpd4pKCo1.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134511622743871488/pu/img/7JDlZzq0uMkzwwZn.jpg",
+          "local": "2134511658147963161_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134511622743871488/pu/vid/avc1/1280x720/5op35VmPpd4pKCo1.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134511622743871488/pu/img/7JDlZzq0uMkzwwZn.jpg",
+          "local": "2134511658147963161_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“能够进行软件更新并让数百万辆汽车突然从手动驾驶转向自动驾驶，我认为这将是历史上最大的单一资产价值增长。”\n\n埃隆·马斯克 (Elon Musk)，特斯拉 2023 年股东大会\n\n视频：特斯拉 https://t.co/FlMHstnP4Z"
+    },
+    {
+      "text": "Tesla is quietly building the entire US energy stack, from home backup to utility substations.\n\nVideo: Tesla https://t.co/W1DQx3RZtl",
+      "link": "https://x.com/teslaownersSV/status/2134495321598185691",
+      "date": "Sun Dec 20 03:45:16 +0000 2026",
+      "tweet_id": "2134495321598185691",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134495288534376448/pu/vid/avc1/1280x720/qvy5ymp8V8m14Qqg.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134495288534376448/pu/img/_s5R2ogUldIOTt_T.jpg",
+          "local": "2134495321598185691_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134495288534376448/pu/vid/avc1/1280x720/qvy5ymp8V8m14Qqg.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134495288534376448/pu/img/_s5R2ogUldIOTt_T.jpg",
+          "local": "2134495321598185691_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉正在悄悄建设整个美国能源堆栈，从家庭备用电源到公用变电站。\n\n视频：特斯拉 https://t.co/W1DQx3RZtl"
+    },
+    {
+      "text": "Elon Musk on why Starship is made of stainless steel: at cryogenic temperatures, strain-hardened 300 series stainless has a similar strength to weight as carbon fiber, but costs 50 times less in raw material and is very easy to work with.\n\nVideo: Dwarkesh Patel https://t.co/gML60HjgGV",
+      "link": "https://x.com/teslaownersSV/status/2134476486161604873",
+      "date": "Sun Dec 20 02:30:25 +0000 2026",
+      "tweet_id": "2134476486161604873",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134476473905926145/pu/vid/avc1/1280x720/2WqKHwqta19j5ddW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134476473905926145/pu/img/8Ooujv7Zsq069qQG.jpg",
+          "local": "2134476486161604873_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134476473905926145/pu/vid/avc1/1280x720/2WqKHwqta19j5ddW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134476473905926145/pu/img/8Ooujv7Zsq069qQG.jpg",
+          "local": "2134476486161604873_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 讲述 Starship 为何采用不锈钢制成：在低温下，应变硬化 300 系列不锈钢的强度与重量与碳纤维相似，但原材料成本低 50 倍，而且非常易于加工。\n\n视频：德瓦克什·帕特尔 https://t.co/gML60HjgGV"
+    },
+    {
+      "text": "It's Owners Saturday, holiday edition.\n\nRunning Santa Mode in my Cybertruck all week as we head into Christmas. Drop a photo of your Tesla in the replies, whether it's decorated, running the Holiday Update, or just out on a weekend drive.\n\nShare yours. https://t.co/9V8j18VDm5",
+      "link": "https://x.com/teslaownersSV/status/2134457539248975938",
+      "date": "Sun Dec 20 01:15:08 +0000 2026",
+      "tweet_id": "2134457539248975938",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ8d0kPWYAAhJpR.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ8d0kPWYAAhJpR.jpg?format=jpg&name=large",
+          "local": "2134457539248975938_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZ8d0kPWYAAhJpR.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HZ8d0kPWYAAhJpR.jpg?format=jpg&name=large",
+          "local": "2134457539248975938_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "这是《业主周六》假日版。\n\n当我们进入圣诞节时，我的 Cyber​​truck 整周都在运行圣诞老人模式。在回复中放一张您的特斯拉照片，无论它是经过装饰的、正在运行假期更新的、还是刚刚出去周末开车的。\n\n分享你的。 https://t.co/9V8j18VDm5"
+    },
+    {
+      "text": "Humanity needs a future that feels bigger than its past.\n\n\"We don't want the Apollo program to be the high-water mark of human exploration. I think you want to have some sense that the future is going to be better than the past, that we're going to be out there, going to other https://t.co/2bReMBb2Ha",
+      "link": "https://x.com/teslaownersSV/status/2134431644677279850",
+      "date": "Sat Dec 19 23:32:14 +0000 2026",
+      "tweet_id": "2134431644677279850",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134431632144605184/pu/vid/avc1/1280x720/Od2DlYffK22cozMY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134431632144605184/pu/img/8jn79ZRvjgkBQAOu.jpg",
+          "local": "2134431644677279850_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134431632144605184/pu/vid/avc1/1280x720/Od2DlYffK22cozMY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134431632144605184/pu/img/8jn79ZRvjgkBQAOu.jpg",
+          "local": "2134431644677279850_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "人类需要一个比过去更加美好的未来。\n\n“我们不希望阿波罗计划成为人类探索的最高点。我认为你想要有某种感觉，未来会比过去更好，我们将走出去，去其他地方 https://t.co/2bReMBb2Ha"
+    },
+    {
+      "text": "Elon Musk visiting Noland Arbaugh after the first Neuralink surgery.\n\nVideo: Ashlee Vance https://t.co/Tl83K7nS44",
+      "link": "https://x.com/teslaownersSV/status/2134431039569133876",
+      "date": "Sat Dec 19 23:29:50 +0000 2026",
+      "tweet_id": "2134431039569133876",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134431015393267712/pu/vid/avc1/720x1280/RlPFA6_WEE32DfjF.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134431015393267712/pu/img/UMVhnfqwJoPQK8d8.jpg",
+          "local": "2134431039569133876_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134431015393267712/pu/vid/avc1/720x1280/RlPFA6_WEE32DfjF.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134431015393267712/pu/img/UMVhnfqwJoPQK8d8.jpg",
+          "local": "2134431039569133876_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 在第一次 Neuralink 手术后拜访诺兰·阿博 (Noland Arbaugh)。\n\n视频：阿什莉·万斯 https://t.co/Tl83K7nS44"
+    },
+    {
+      "text": "Elon Musk watching SpaceX catch Starship in real time.\n\nVideo: SpaceX https://t.co/IYsIkIz8kN",
+      "link": "https://x.com/teslaownersSV/status/2134398483343851522",
+      "date": "Sat Dec 19 21:20:28 +0000 2026",
+      "tweet_id": "2134398483343851522",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134398464205193216/pu/vid/avc1/720x1280/bpIowhtrpW_WmXlP.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134398464205193216/pu/img/Z6O9rkYSDzAsb6up.jpg",
+          "local": "2134398483343851522_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2134398464205193216/pu/vid/avc1/720x1280/bpIowhtrpW_WmXlP.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2134398464205193216/pu/img/Z6O9rkYSDzAsb6up.jpg",
+          "local": "2134398483343851522_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 观看 SpaceX 实时捕捉 Starship。\n\n视频：SpaceX https://t.co/IYsIkIz8kN"
+    },
     {
       "text": "Caption this  https://t.co/YLhIuCv7Ks",
       "link": "https://x.com/teslaownersSV/status/2134379675464147280",
@@ -3720,458 +4138,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "RT @that1evguyjay：FSD v15.0.3，启用现实视图。电子游戏还是现实生活？因为我已经说不清了。 https://t.co/gyXReUopk3"
-    },
-    {
-      "text": "RT @JuleskwWhite: Loved the Austin @theXtakeover and meeting so many amazing people 🩷",
-      "link": "https://x.com/teslaownersSV/status/2132248993745043583",
-      "date": "Sun Dec 13 22:59:10 +0000 2026",
-      "tweet_id": "2132248993745043583",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132248993745043583q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @JuleskwWhite：喜欢奥斯汀@theXtakeover 并结识了很多了不起的人🩷"
-    },
-    {
-      "text": "\"Elon was really good about keeping the mission as a forefront focus for what we were doing and just kind of energized everyone to get it done.\"\nKen Venner on @elonmusk https://t.co/ehtQtxTo1A",
-      "link": "https://x.com/teslaownersSV/status/2132248898655948975",
-      "date": "Sun Dec 13 22:58:47 +0000 2026",
-      "tweet_id": "2132248898655948975",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132248857925005312/vid/avc1/1920x1080/EyoKgDmrsfHhf_Y5.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132248857925005312/img/cF60jd7vtpbKqDJI.jpg",
-          "local": "2132248898655948975_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132248857925005312/vid/avc1/1920x1080/EyoKgDmrsfHhf_Y5.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132248857925005312/img/cF60jd7vtpbKqDJI.jpg",
-          "local": "2132248898655948975_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“埃隆非常擅长将使命作为我们正在做的事情的最前沿焦点，并且激励每个人完成它。”\n肯·维纳@elonmusk https://t.co/ehtQtxTo1A"
-    },
-    {
-      "text": "FSD v15.0.3 with Reality View on. Video game or real life? Because I can't tell anymore. https://t.co/gyXReUopk3",
-      "link": "https://x.com/that1evguyjay/status/2132241658032869465",
-      "date": "Sun Dec 13 22:30:01 +0000 2026",
-      "tweet_id": "2132241658032869465",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132210748734705664/vid/avc1/1920x1080/HgnuUIXVrRN09X-C.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132210748734705664/img/vHQ-NQYA3eQyas9y.jpg",
-          "local": "2132241658032869465_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132210748734705664/vid/avc1/1920x1080/HgnuUIXVrRN09X-C.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132210748734705664/img/vHQ-NQYA3eQyas9y.jpg",
-          "local": "2132241658032869465_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "FSD v15.0.3，启用现实视图。电子游戏还是现实生活？因为我已经说不清了。 https://t.co/gyXReUopk3"
-    },
-    {
-      "text": "Loved the Austin @theXtakeover and meeting so many amazing people 🩷",
-      "link": "https://x.com/JuleskwWhite/status/2132240433623502896",
-      "date": "Sun Dec 13 22:25:09 +0000 2026",
-      "tweet_id": "2132240433623502896",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132240433623502896q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "喜欢奥斯汀@theXtakeover，认识了很多了不起的人🩷"
-    },
-    {
-      "text": "The Cybercab didn't cause the Miami crash.\nMiami police say the Cybercab was turning left from the correct lane when a pickup truck made an improper left turn and crashed into it. \n\nThe driver was cited. No injuries. https://t.co/BMy2HIPg7H",
-      "link": "https://x.com/teslaownersSV/status/2132230351871471734",
-      "date": "Sun Dec 13 21:45:05 +0000 2026",
-      "tweet_id": "2132230351871471734",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZc0NGHbUAAtNAC.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZc0NGHbUAAtNAC.jpg?format=jpg&name=large",
-          "local": "2132230351871471734_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZc0NGHbUAAtNAC.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZc0NGHbUAAtNAC.jpg?format=jpg&name=large",
-          "local": "2132230351871471734_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "迈阿密车祸并不是由 Cyber​​cab 造成的。\n迈阿密警方表示，当一辆皮卡车不当左转并撞上该出租车时，该出租车正从正确车道左转。 \n\n司机被传唤。没有受伤。 https://t.co/BMy2HIPg7H"
-    },
-    {
-      "text": "RT @TeslaClubAT: I’ve got the feeling it never really was about the cars all along 😂🥹😘\n\nThx @teslaownersSV 🙏 https://t.co/8yKHsFCcCR",
-      "link": "https://x.com/teslaownersSV/status/2132228054596620684",
-      "date": "Sun Dec 13 21:35:57 +0000 2026",
-      "tweet_id": "2132228054596620684",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=large",
-          "local": "2132228054596620684_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=large",
-          "local": "2132228054596620684_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：我有一种感觉，它从来都不是关于汽车的😂🥹😘\n\n谢谢@teslaownersSV 🙏 https://t.co/8yKHsFCCCR"
-    },
-    {
-      "text": "I’ve got the feeling it never really was about the cars all along 😂🥹😘\n\nThx @teslaownersSV 🙏 https://t.co/8yKHsFCcCR",
-      "link": "https://x.com/TeslaClubAT/status/2132227949135015947",
-      "date": "Sun Dec 13 21:35:32 +0000 2026",
-      "tweet_id": "2132227949135015947",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=large",
-          "local": "2132227949135015947_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcyBExWIAATHHA.jpg?format=jpg&name=large",
-          "local": "2132227949135015947_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我有一种感觉，它从来都不是关于汽车的😂🥹😘\n\n谢谢@teslaownersSV 🙏 https://t.co/8yKHsFCCCR"
-    },
-    {
-      "text": "Grok @bot can self-assess and improve each time. Just ask it.\n\nThe Bot team is getting smarter each day.",
-      "link": "https://x.com/teslaownersSV/status/2132224496858022248",
-      "date": "Sun Dec 13 21:21:49 +0000 2026",
-      "tweet_id": "2132224496858022248",
-      "ctx_done": 1,
-      "text_zh": "Grok @bot 可以每次进行自我评估和改进。就问吧。\n\nBot 团队每天都变得更加聪明。"
-    },
-    {
-      "text": "The best truck ever. https://t.co/kuNuVzZTYj",
-      "link": "https://x.com/teslaownersSV/status/2132221313930739922",
-      "date": "Sun Dec 13 21:09:10 +0000 2026",
-      "tweet_id": "2132221313930739922",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132221181139058689/vid/avc1/2160x3840/EEJue6aW6dyDhwPW.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132221181139058689/img/w5QXDFFCNbrEkPYN.jpg",
-          "local": "2132221313930739922_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132221181139058689/vid/avc1/2160x3840/EEJue6aW6dyDhwPW.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132221181139058689/img/w5QXDFFCNbrEkPYN.jpg",
-          "local": "2132221313930739922_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "wmorrill3",
-        "text": "Cybertruck leads reliability of all trucks, not just the EVs.\n\nNo need to take my word for it, the warranty terms should give you confidence. \n\n\"Tesla Cybertruck looks to have matured into a surprisingly dependable electric pickup\" -Autoblog https://t.co/thEZR8nFYk",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=large",
-            "local": "2132221313930739922q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=large",
-            "local": "2132221313930739922q_1.jpg"
-          }
-        ],
-        "text_zh": "Cyber​​truck 引领所有卡车的可靠性，而不仅仅是电动汽车。\n\n无需相信我的话，保修条款应该给您信心。 \n\n“特斯拉 Cyber​​truck 看起来已经成熟为一款令人惊讶的可靠电动皮卡”-Autoblog https://t.co/thEZR8nFYk"
-      },
-      "ctx_done": 1,
-      "text_zh": "有史以来最好的卡车。 https://t.co/kuNuVzZTYj"
-    },
-    {
-      "text": "Cybertruck leads reliability of all trucks, not just the EVs.\n\nNo need to take my word for it, the warranty terms should give you confidence. \n\n\"Tesla Cybertruck looks to have matured into a surprisingly dependable electric pickup\" -Autoblog https://t.co/thEZR8nFYk",
-      "link": "https://x.com/wmorrill3/status/2132210223515623933",
-      "date": "Sun Dec 13 20:25:06 +0000 2026",
-      "tweet_id": "2132210223515623933",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=large",
-          "local": "2132210223515623933_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZch5diXYAAEdzy.jpg?format=jpg&name=large",
-          "local": "2132210223515623933_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Cyber​​truck 引领所有卡车的可靠性，而不仅仅是电动汽车。\n\n无需相信我的话，保修条款应该给您信心。 \n\n“特斯拉 Cyber​​truck 看起来已经成熟为一款令人惊讶的可靠电动皮卡”-Autoblog https://t.co/thEZR8nFYk"
-    },
-    {
-      "text": "RT @TeslaClubAT: What a year 🔥\nWhat an honor to be part of this incredible journey 🚀\nWhat a luck to get together with such amazing human be…",
-      "link": "https://x.com/teslaownersSV/status/2132204736686526520",
-      "date": "Sun Dec 13 20:03:18 +0000 2026",
-      "tweet_id": "2132204736686526520",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132204736686526520q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：多么美好的一年🔥\n很荣幸能够参与这个令人难以置信的旅程🚀\n能和这么优秀的人在一起真是太幸运了……"
-    },
-    {
-      "text": "What a year 🔥\nWhat an honor to be part of this incredible journey 🚀\nWhat a luck to get together with such amazing human beings ❤️\n\nWe ❤️ this community. We ❤️ Tesla Owners Silicon Valley 🥹 and Maye Musk of course 😘😉",
-      "link": "https://x.com/TeslaClubAT/status/2132203541464744296",
-      "date": "Sun Dec 13 19:58:33 +0000 2026",
-      "tweet_id": "2132203541464744296",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132203541464744296q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "多么美好的一年呀🔥\n很荣幸能够参与这个令人难以置信的旅程🚀\n能和这么优秀的人在一起真是太幸运了❤️\n\n我们❤️这个社区。我们❤️特斯拉车主硅谷🥹当然还有梅耶·马斯克😘😉"
-    },
-    {
-      "text": "JUST IN: SpaceX's Super Heavy booster has arrived at NASA's Kennedy Space Center, one step closer to the first Starship launch from Florida.\n\nPhotos: @SpaceX https://t.co/KAvbuqNs2d",
-      "link": "https://x.com/teslaownersSV/status/2132200735190245858",
-      "date": "Sun Dec 13 19:47:24 +0000 2026",
-      "tweet_id": "2132200735190245858",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcZRRDWAAApcn2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcZRRDWAAApcn2.jpg?format=jpg&name=large",
-          "local": "2132200735190245858_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcZRRDWAAApcn2.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcZRRDWAAApcn2.jpg?format=jpg&name=large",
-          "local": "2132200735190245858_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：SpaceX 的超重型助推器已抵达 NASA 肯尼迪航天中心，距离佛罗里达州首次发射星际飞船又近了一步。\n\n照片：@SpaceX https://t.co/KAvbuqNs2d"
-    },
-    {
-      "text": "People keep saying Summon is sketchy, so I parked far away on FSD 15.0.3 to test. It came right to me. https://t.co/ZT0EVqJ5uS",
-      "link": "https://x.com/that1evguyjay/status/2132196357406359663",
-      "date": "Sun Dec 13 19:30:00 +0000 2026",
-      "tweet_id": "2132196357406359663",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132180105204240385/vid/avc1/720x1280/9svULZpW__HXK-Z7.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132180105204240385/img/B3uVa4W9XY4ssijL.jpg",
-          "local": "2132196357406359663_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132180105204240385/vid/avc1/720x1280/9svULZpW__HXK-Z7.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132180105204240385/img/B3uVa4W9XY4ssijL.jpg",
-          "local": "2132196357406359663_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "人们一直说召唤功能很粗略，所以我把车停在远处的 FSD 15.0.3 上进行测试。它对我来说是正确的。 https://t.co/ZT0EVqJ5uS"
-    },
-    {
-      "text": "The world should forever be filled with the kindness we shown Punch. \n\nA true monkey that touched all of our hearts \n\nRest easy punch. ♥️",
-      "link": "https://x.com/teslaownersSV/status/2132194941132841112",
-      "date": "Sun Dec 13 19:24:22 +0000 2026",
-      "tweet_id": "2132194941132841112",
-      "quoted": {
-        "user": "rememberpunch",
-        "text": "May heaven be everything this world should have been for you, Punch. 🤍 https://t.co/h2J4LsA6F9",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZba5EcWIAAULiQ.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZba5EcWIAAULiQ.jpg?format=jpg&name=large",
-            "local": "2132194941132841112q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZba5EcWIAAULiQ.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HZba5EcWIAAULiQ.jpg?format=jpg&name=large",
-            "local": "2132194941132841112q_1.jpg"
-          }
-        ],
-        "text_zh": "愿天堂成为这个世界对你来说应有的一切，潘趣。 🤍 https://t.co/h2J4LsA6F9"
-      },
-      "ctx_done": 1,
-      "text_zh": "世界应该永远充满我们所表现出的善意。 \n\n一只真正的猴子感动了我们所有人的心 \n\n休息轻松打拳。 ♥️"
-    },
-    {
-      "text": "I would like to die on Mars. Just not on impact.\n\n— Elon Musk https://t.co/ce316tXYxo",
-      "link": "https://x.com/teslaownersSV/status/2132189178062635517",
-      "date": "Sun Dec 13 19:01:28 +0000 2026",
-      "tweet_id": "2132189178062635517",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcOukubMAAV_zp.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcOukubMAAV_zp.jpg?format=jpg&name=large",
-          "local": "2132189178062635517_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcOukubMAAV_zp.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcOukubMAAV_zp.jpg?format=jpg&name=large",
-          "local": "2132189178062635517_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我想死在火星上。只是不影响影响。\n\n— 埃隆·马斯克 https://t.co/ce316tXYxo"
-    },
-    {
-      "text": "RT @Teslalightshows: Congrats @thextakeover team 🥳🥳🥳",
-      "link": "https://x.com/teslaownersSV/status/2132188265352729075",
-      "date": "Sun Dec 13 18:57:51 +0000 2026",
-      "tweet_id": "2132188265352729075",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132188265352729075q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @Teslalightshows：恭喜@thextakeover 团队🥳🥳🥳"
-    },
-    {
-      "text": "RT @teslaownersSV: Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @e…",
-      "link": "https://x.com/teslaownersSV/status/2132179244642099263",
-      "date": "Sun Dec 13 18:22:00 +0000 2026",
-      "tweet_id": "2132179244642099263",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：谢谢你，2026 年是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@e..."
-    },
-    {
-      "text": "Starlink helped rescuers find a missing 50-year-old shepherd alive in Kazakhstan's Zhetysu Region.\n\nAfter nearly two days searching remote steppe with no cell service, emergency crews using @Starlink with a drone, thermal imaging, snowmobile, and search dogs located him safely. https://t.co/nodts7A6Jy",
-      "link": "https://x.com/teslaownersSV/status/2132175588882276448",
-      "date": "Sun Dec 13 18:07:28 +0000 2026",
-      "tweet_id": "2132175588882276448",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcCZkDW0AAWrSG.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcCZkDW0AAWrSG.jpg?format=jpg&name=large",
-          "local": "2132175588882276448_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcCZkDW0AAWrSG.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcCZkDW0AAWrSG.jpg?format=jpg&name=large",
-          "local": "2132175588882276448_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Starlink 帮助救援人员在哈萨克斯坦七河地区找到了一名失踪的 50 岁牧羊人。\n\n经过近两天在没有手机服务的偏远草原上进行搜索后，应急人员使用 @Starlink 以及无人机、热成像仪、雪地摩托和搜救犬安全地找到了他。 https://t.co/nodts7A6Jy"
-    },
-    {
-      "text": "Even in modern society, prosperity is generally associated with lower fertility rates.\n\nThis is a serious threat to the long-term future of civilization. https://t.co/RjOGMiI71z",
-      "link": "https://x.com/teslaownersSV/status/2132175491478266013",
-      "date": "Sun Dec 13 18:07:05 +0000 2026",
-      "tweet_id": "2132175491478266013",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcBTfqaEAAk-Tn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcBTfqaEAAk-Tn.jpg?format=jpg&name=large",
-          "local": "2132175491478266013_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZcBTfqaEAAk-Tn.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZcBTfqaEAAk-Tn.jpg?format=jpg&name=large",
-          "local": "2132175491478266013_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "即使在现代社会，繁荣通常也与较低的生育率相关。\n\n这是对文明的长远未来的严重威胁。 https://t.co/RjOGMiI71z"
-    },
-    {
-      "text": "Congrats @thextakeover team 🥳🥳🥳",
-      "link": "https://x.com/Teslalightshows/status/2132174469493846477",
-      "date": "Sun Dec 13 18:03:02 +0000 2026",
-      "tweet_id": "2132174469493846477",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132174469493846477q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "恭喜@thextakeover 团队🥳🥳🥳"
     }
   ]
 }

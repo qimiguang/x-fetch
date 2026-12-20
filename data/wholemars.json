@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-20T12:08:27Z",
-  "count": 18,
+  "updated_at": "2026-12-20T17:07:33Z",
+  "count": 19,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.3 introduces themed reality views for the first time, making it snow in Santa Mode.\n\nThis is where the power of a neural generated visualization really starts to shine. Reality View could be themed for holidays, events, movie releases, etc. https://t.co/oibioYgbjB",
+      "link": "https://x.com/wholemars/status/2134694327473652001",
+      "date": "Sun Dec 20 16:56:03 +0000 2026",
+      "tweet_id": "2134694327473652001",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134397901799555072/vid/avc1/3840x2160/3imQkrrYQxe7fCrM.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134397901799555072/img/8DCJyDwsk-T56Ih8.jpg",
+          "local": "2134694327473652001_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134397901799555072/vid/avc1/3840x2160/3imQkrrYQxe7fCrM.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134397901799555072/img/8DCJyDwsk-T56Ih8.jpg",
+          "local": "2134694327473652001_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.1.3 首次引入主题现实视图，在圣诞老人模式下下雪。\n\n这就是神经生成可视化的力量真正开始发挥作用的地方。现实视图可以以假期、活动、电影发行等为主题。https://t.co/oibioYgbjB"
+    },
     {
       "text": "Tesla Self-Driving 15.1.2 took 15 minutes to park in the small, crowded parking lot at the end of this drive.\n\nHey, at least it didn't give up. https://t.co/VYpmZ5I8sY",
       "link": "https://x.com/wholemars/status/2133704951012679722",
