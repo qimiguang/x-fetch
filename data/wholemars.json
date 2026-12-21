@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-20T21:23:22Z",
-  "count": 19,
+  "updated_at": "2026-12-21T05:01:42Z",
+  "count": 20,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.3 drives me from Baldwin Hills Scenic Overlook to Beverly Hills on Santa mode https://t.co/9okuTrdcLE",
+      "link": "https://x.com/wholemars/status/2134816920260194536",
+      "date": "Mon Dec 21 01:03:11 +0000 2026",
+      "tweet_id": "2134816920260194536",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134797370328240128/vid/avc1/3840x2160/tKo8rDWxU5efDLhB.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134797370328240128/img/tKOL-dPu4H2QBKV5.jpg",
+          "local": "2134816920260194536_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134797370328240128/vid/avc1/3840x2160/tKo8rDWxU5efDLhB.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134797370328240128/img/tKOL-dPu4H2QBKV5.jpg",
+          "local": "2134816920260194536_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla 自动驾驶 15.1.3 以圣诞老人模式载我从鲍德温山风景区到比佛利山庄 https://t.co/9okuTrdcLE"
+    },
     {
       "text": "Tesla Self-Driving 15.1.3 introduces themed reality views for the first time, making it snow in Santa Mode.\n\nThis is where the power of a neural generated visualization really starts to shine. Reality View could be themed for holidays, events, movie releases, etc. https://t.co/oibioYgbjB",
       "link": "https://x.com/wholemars/status/2134694327473652001",
