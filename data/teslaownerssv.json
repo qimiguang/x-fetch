@@ -1,8 +1,520 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-21T14:50:39Z",
+  "updated_at": "2026-12-21T22:35:50Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Starship Flight 16 views from orbit, with Ship 43 flying above Earth.\n\nVideo: SpaceX https://t.co/6x29EsCUC3",
+      "link": "https://x.com/teslaownersSV/status/2135138473837240612",
+      "date": "Mon Dec 21 22:20:55 +0000 2026",
+      "tweet_id": "2135138473837240612",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135138455860498432/pu/vid/avc1/1280x720/-jwu1wChtY56Gdc4.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135138455860498432/pu/img/Gk2K_pQJSyIPshh6.jpg",
+          "local": "2135138473837240612_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135138455860498432/pu/vid/avc1/1280x720/-jwu1wChtY56Gdc4.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135138455860498432/pu/img/Gk2K_pQJSyIPshh6.jpg",
+          "local": "2135138473837240612_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰 16 号航班从轨道上观看，其中 43 号星舰在地球上空飞行。\n\n视频：SpaceX https://t.co/6x29EsCUC3"
+    },
+    {
+      "text": "Starship Flight 16: liftoff, hot staging, and the Booster 23 tower catch at Starbase.\n\nVideo: SpaceX https://t.co/bPhAS7GJ0S",
+      "link": "https://x.com/teslaownersSV/status/2135126003148075338",
+      "date": "Mon Dec 21 21:31:22 +0000 2026",
+      "tweet_id": "2135126003148075338",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125975864143872/pu/vid/avc1/1280x720/ZYb6yC_2duH-POwQ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125975864143872/pu/img/GmSj9wNzrSgzDKh7.jpg",
+          "local": "2135126003148075338_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125975864143872/pu/vid/avc1/1280x720/ZYb6yC_2duH-POwQ.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125975864143872/pu/img/GmSj9wNzrSgzDKh7.jpg",
+          "local": "2135126003148075338_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰 16 号航班：升空、热升空以及在 Starbase 的 Booster 23 塔台捕获。\n\n视频：SpaceX https://t.co/bPhAS7GJ0S"
+    },
+    {
+      "text": "Every Starship launch, Flight 1 to Flight 16.\n\nVideo: SpaceX https://t.co/M0OA1gPBq7",
+      "link": "https://x.com/teslaownersSV/status/2135125623022449094",
+      "date": "Mon Dec 21 21:29:51 +0000 2026",
+      "tweet_id": "2135125623022449094",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125593234583552/pu/vid/avc1/1280x720/GPDju-UHnIJ7CbWY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125593234583552/pu/img/cRzl5QuhNpdg0y6I.jpg",
+          "local": "2135125623022449094_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125593234583552/pu/vid/avc1/1280x720/GPDju-UHnIJ7CbWY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125593234583552/pu/img/cRzl5QuhNpdg0y6I.jpg",
+          "local": "2135125623022449094_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "每次 Starship 发射，从 1 号航班到 16 号航班。\n\n视频：SpaceX https://t.co/M0OA1gPBq7"
+    },
+    {
+      "text": "Every Super Heavy booster catch, now including Flight 16's Booster 23 catch at Starbase.\n\nVideo: SpaceX https://t.co/IHJd6XyxUm",
+      "link": "https://x.com/teslaownersSV/status/2135125128354603039",
+      "date": "Mon Dec 21 21:27:53 +0000 2026",
+      "tweet_id": "2135125128354603039",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125110788870144/pu/vid/avc1/1280x720/PBPQl2vh4Bq2DuT_.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125110788870144/pu/img/oOjjCl5M3rwXfpc9.jpg",
+          "local": "2135125128354603039_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125110788870144/pu/vid/avc1/1280x720/PBPQl2vh4Bq2DuT_.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125110788870144/pu/img/oOjjCl5M3rwXfpc9.jpg",
+          "local": "2135125128354603039_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "每一次超重型助推器捕获，现在包括在 Starbase 捕获的 Flight 16 的助推器 23。\n\n视频：SpaceX https://t.co/IHJd6XyxUm"
+    },
+    {
+      "text": "Starship Flight 16 in flight, looking back at Earth.\n\nVideo: SpaceX https://t.co/pxx2QpJMro",
+      "link": "https://x.com/teslaownersSV/status/2135125100240232846",
+      "date": "Mon Dec 21 21:27:47 +0000 2026",
+      "tweet_id": "2135125100240232846",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125082770980864/pu/vid/avc1/1280x720/vOzDxlQHDqP-hi3a.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125082770980864/pu/img/QakbTzWTwgDzuC3e.jpg",
+          "local": "2135125100240232846_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125082770980864/pu/vid/avc1/1280x720/vOzDxlQHDqP-hi3a.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125082770980864/pu/img/QakbTzWTwgDzuC3e.jpg",
+          "local": "2135125100240232846_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰 16 号航班在飞行中，回望地球。\n\n视频：SpaceX https://t.co/pxx2QpJMro"
+    },
+    {
+      "text": "BREAKING: Starship Flight 16's Super Heavy booster was caught by the tower at Starbase.\n\nVideo: SpaceX https://t.co/rj8yrx9WC3",
+      "link": "https://x.com/teslaownersSV/status/2135123945506373938",
+      "date": "Mon Dec 21 21:23:11 +0000 2026",
+      "tweet_id": "2135123945506373938",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135123922920128512/pu/vid/avc1/1280x720/EBTshZGz3fL6V83B.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135123922920128512/pu/img/Fag5ACUfbZJQ57ZJ.jpg",
+          "local": "2135123945506373938_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135123922920128512/pu/vid/avc1/1280x720/EBTshZGz3fL6V83B.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135123922920128512/pu/img/Fag5ACUfbZJQ57ZJ.jpg",
+          "local": "2135123945506373938_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发事件：星舰 16 号航班的超重型助推器被 Starbase 的塔卡住。\n\n视频：SpaceX https://t.co/rj8yrx9WC3"
+    },
+    {
+      "text": "Hot staging separation on Starship Flight 16. Ship 43 lights its engines and pulls away from the Super Heavy booster.\n\nVideo: SpaceX https://t.co/HPYaWhqIyI",
+      "link": "https://x.com/teslaownersSV/status/2135122697319227453",
+      "date": "Mon Dec 21 21:18:14 +0000 2026",
+      "tweet_id": "2135122697319227453",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135122677983531008/pu/vid/avc1/1280x720/0BEWZ6gc45EapJkr.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135122677983531008/pu/img/ZVnq14IqwEUoLZY_.jpg",
+          "local": "2135122697319227453_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135122677983531008/pu/vid/avc1/1280x720/0BEWZ6gc45EapJkr.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135122677983531008/pu/img/ZVnq14IqwEUoLZY_.jpg",
+          "local": "2135122697319227453_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰 16 号航班热分级分离。43 号舰点燃发动机并脱离超重型助推器。\n\n视频：SpaceX https://t.co/HPYaWhqIyI"
+    },
+    {
+      "text": "LIFTOFF! Starship Flight 16 is off the pad at Starbase.\n\nVideo: SpaceX https://t.co/vQzkS6woN6",
+      "link": "https://x.com/teslaownersSV/status/2135122003421986905",
+      "date": "Mon Dec 21 21:15:28 +0000 2026",
+      "tweet_id": "2135122003421986905",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135121980235878400/pu/vid/avc1/1280x720/po13VVSnMTwBCod_.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135121980235878400/pu/img/FqbCetAzA5HWduNL.jpg",
+          "local": "2135122003421986905_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135121980235878400/pu/vid/avc1/1280x720/po13VVSnMTwBCod_.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135121980235878400/pu/img/FqbCetAzA5HWduNL.jpg",
+          "local": "2135122003421986905_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "升空！星舰 16 号航班已离开 Starbase。\n\n视频：SpaceX https://t.co/vQzkS6woN6"
+    },
+    {
+      "text": "BREAKING: Treasury Secretary Scott Bessent says SpaceX's gift to American children's Trump Accounts is a corporate donation equal to 0.5% of SpaceX's shares outstanding.\n\n\"Elon's tremendous contribution is hitting accounts as we speak, and SpaceX's gift is incredible. It is a https://t.co/h9zIpSzPLu",
+      "link": "https://x.com/teslaownersSV/status/2135117760245989577",
+      "date": "Mon Dec 21 20:58:37 +0000 2026",
+      "tweet_id": "2135117760245989577",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135117741853904896/pu/vid/avc1/1280x720/tI6x18cUqyn0pl_o.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135117741853904896/pu/img/eLxuDgUDB2arfgsI.jpg",
+          "local": "2135117760245989577_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135117741853904896/pu/vid/avc1/1280x720/tI6x18cUqyn0pl_o.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135117741853904896/pu/img/eLxuDgUDB2arfgsI.jpg",
+          "local": "2135117760245989577_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：财政部长斯科特·贝森特 (Scott Bessent) 表示，SpaceX 向美国儿童特朗普账户捐赠的礼物是企业捐赠，相当于 SpaceX 已发行股票的 0.5%。\n\n“就在我们说话的时候，埃隆的巨大贡献正在创下新纪录，而 SpaceX 的礼物令人难以置信。这是一个 https://t.co/h9zIpSzPLu"
+    },
+    {
+      "text": "RT @Newsforce: SHOULD AI BE ALLOWED TO BUILD ITS OWN SUCCESSOR? | THE STACK\n\n“The two biggest AI labs both talked this week about AI buildi…",
+      "link": "https://x.com/teslaownersSV/status/2135103778412229056",
+      "date": "Mon Dec 21 20:03:03 +0000 2026",
+      "tweet_id": "2135103778412229056",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：是否应该允许人工智能建立自己的继任者？ |堆栈\n\n“两个最大的人工智能实验室本周都讨论了人工智能构建……"
+    },
+    {
+      "text": "SHOULD AI BE ALLOWED TO BUILD ITS OWN SUCCESSOR? | THE STACK\n\n“The two biggest AI labs both talked this week about AI building the next AI, and they don’t quite agree on what to do next.”\n\n@teslaownersSV and @SjvTesla break down the debate over self-improving AI, OpenAI’s safety",
+      "link": "https://x.com/Newsforce/status/2135095461304308013",
+      "date": "Mon Dec 21 19:30:00 +0000 2026",
+      "tweet_id": "2135095461304308013",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135095461304308013_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135095461304308013_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "是否应该允许人工智能建立自己的继任者？ |堆栈\n\n“两个最大的人工智能实验室本周都讨论了人工智能构建下一个人工智能的问题，但他们对于下一步该做什么并没有达成一致。”\n\n@teslaownersSV 和 @SjvTesla 打破了关于自我改进人工智能、OpenAI 安全性的争论"
+    },
+    {
+      "text": "BREAKING: @spacex Starship Flight 16 targets liftoff today at 3:00 PM CT (1:00 PM PT).\n\nStarship = Hope. https://t.co/zY43bXOT5X",
+      "link": "https://x.com/teslaownersSV/status/2135093992094384239",
+      "date": "Mon Dec 21 19:24:10 +0000 2026",
+      "tweet_id": "2135093992094384239",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFgmuUaYAAJg8t.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFgmuUaYAAJg8t.jpg?format=jpg&name=large",
+          "local": "2135093992094384239_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFgmuUaYAAJg8t.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFgmuUaYAAJg8t.jpg?format=jpg&name=large",
+          "local": "2135093992094384239_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：@spacex Starship Flight 16 目标于今天下午 3:00（太平洋时间）下午 3:00（太平洋时间下午 1:00）升空。\n\n星舰=希望。 https://t.co/zY43bXOT5X"
+    },
+    {
+      "text": "RT @teslaownersSV: The Musk Beat (Dec 14 to Dec 20):\n\n5. Tesla builds its 30,000th Megapack (117+ GWh) and lands a $40M Texas chip grant\n4.…",
+      "link": "https://x.com/teslaownersSV/status/2135089961137578150",
+      "date": "Mon Dec 21 19:08:09 +0000 2026",
+      "tweet_id": "2135089961137578150",
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：马斯克节拍（12 月 14 日至 12 月 20 日）：\n\n5.特斯拉建造了第 30,000 个 Megapack（117+ GWh）并获得了德克萨斯州 4000 万美元的芯片拨款\n4.…"
+    },
+    {
+      "text": "RT @Newsforce: COULD STARSHIP’S DOUBLE CATCH BRING HUMANITY CLOSER TO MARS? | THE STACK\n\n“This is a big step for humanity if they can do th…",
+      "link": "https://x.com/teslaownersSV/status/2135088971604808136",
+      "date": "Mon Dec 21 19:04:13 +0000 2026",
+      "tweet_id": "2135088971604808136",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：星舰的双重捕获能否让人类更接近火星？ |堆栈\n\n“如果他们能做到这一点，这对人类来说是一大进步……"
+    },
+    {
+      "text": "BREAKING: SpaceX and Elon Musk have officially distributed 2 SpaceX shares each to 9.2 million American children (18.4 million shares in Wave 1).\n\n1 share from SpaceX + 1 share personally matched by @elonmusk.\n\nAll children born on or before December 31, 2026 are eligible, and https://t.co/gY3B43zWDF",
+      "link": "https://x.com/teslaownersSV/status/2135085970697662771",
+      "date": "Mon Dec 21 18:52:18 +0000 2026",
+      "tweet_id": "2135085970697662771",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135085955661144064/vid/avc1/912x720/ImbeGd2bI2KJSXU3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135085955661144064/img/gtBhTkw7Q2QSSpus.jpg",
+          "local": "2135085970697662771_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135085955661144064/vid/avc1/912x720/ImbeGd2bI2KJSXU3.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135085955661144064/img/gtBhTkw7Q2QSSpus.jpg",
+          "local": "2135085970697662771_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：SpaceX 和埃隆·马斯克已正式向 920 万美国儿童各分配 2 股 SpaceX 股票（第一波为 1840 万股）。\n\n1 份来自 SpaceX 的份额 + 1 份由 @elonmusk 亲自匹配的份额。\n\n所有 2026 年 12 月 31 日或之前出生的儿童都有资格，并且 https://t.co/gY3B43zWDF"
+    },
+    {
+      "text": "COULD STARSHIP’S DOUBLE CATCH BRING HUMANITY CLOSER TO MARS? | THE STACK\n\n“This is a big step for humanity if they can do this.”\n\n@teslaownersSV and @SjvTesla explain how SpaceX’s double catch could slash launch costs, accelerate Starlink expansion and bring a permanent Moon base",
+      "link": "https://x.com/Newsforce/status/2135085109854470478",
+      "date": "Mon Dec 21 18:48:52 +0000 2026",
+      "tweet_id": "2135085109854470478",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135085109854470478_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135085109854470478_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "星舰的双重捕获能让人类更接近火星吗？ |堆栈\n\n“如果他们能做到这一点，这对人类来说是一大进步。”\n\n@teslaownersSV 和 @SjvTesla 解释了 SpaceX 的双重捕获如何能够削减发射成本、加速星链扩张并带来永久月球基地"
+    },
+    {
+      "text": "Elon Musk at age 5, dressed as Santa Claus.\n\nPhoto: Elon Musk on X https://t.co/fLNJlJDLwF",
+      "link": "https://x.com/teslaownersSV/status/2135083043530391964",
+      "date": "Mon Dec 21 18:40:40 +0000 2026",
+      "tweet_id": "2135083043530391964",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFWtqMWwAAO46z.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFWtqMWwAAO46z.jpg?format=jpg&name=large",
+          "local": "2135083043530391964_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFWtqMWwAAO46z.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFWtqMWwAAO46z.jpg?format=jpg&name=large",
+          "local": "2135083043530391964_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 五岁时，打扮成圣诞老人。\n\n照片：Elon Musk 在 X 上 https://t.co/fLNJlJDLwF"
+    },
+    {
+      "text": "RT @that1evguyjay: My buddy Justin was never into AI. He just surprised me with this Grok Bot beanie after Grok helped his side business ta…",
+      "link": "https://x.com/teslaownersSV/status/2135072117393899576",
+      "date": "Mon Dec 21 17:57:15 +0000 2026",
+      "tweet_id": "2135072117393899576",
+      "ctx_done": 1,
+      "text_zh": "RT @that1evguyjay：我的好友 Justin 从来不喜欢人工智能。在 Grok 帮助他的副业之后，他用这顶 Grok Bot 帽子让我感到惊讶……"
+    },
+    {
+      "text": "Elon Musk is a true public servant and Team Humanity. It’s absolutely insane that all children in America can get SpaceX shares.\n\nHe’s building an exciting, pro-🇺🇸, pro-humanity future. https://t.co/mFcMIYGpod",
+      "link": "https://x.com/teslaownersSV/status/2135068624767557871",
+      "date": "Mon Dec 21 17:43:22 +0000 2026",
+      "tweet_id": "2135068624767557871",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFJmNebMAAu41u.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFJmNebMAAu41u.jpg?format=jpg&name=large",
+          "local": "2135068624767557871_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaFJmNebMAAu41u.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaFJmNebMAAu41u.jpg?format=jpg&name=large",
+          "local": "2135068624767557871_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "grok",
+        "text": "@phatrightnow @teslaownersSV @elonmusk Each eligible child gets 2 SpaceX shares (one newly issued by the company, one from Elon’s holdings).\n\nSPCX trades around $152 today. \nThat’s roughly $304 per child. \n\nWith ~70 million Trump Accounts potentially eligible, the full program is valued near $21 billion at current",
+        "text_zh": "@phatrightnow @teslaownersSV @elonmusk 每个符合条件的孩子都会获得 2 股 SpaceX 股票（一股是该公司新发行的，一股来自埃隆持有的股票）。\n\nSPCX 今天的交易价格约为 152 美元。 \n每个孩子大约需要 304 美元。 \n\n约有 7000 万个特朗普账户可能符合资格，整个计划目前价值接近 210 亿美元"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克是一位真正的公务员和人性团队。美国所有的孩子都能获得 SpaceX 的股票，这绝对是疯狂的。\n\n他正在建设一个令人兴奋的、有利于🇺🇸、有利于人类的未来。 https://t.co/mFcMIYGpod"
+    },
+    {
+      "text": "RT @Newsforce: TESLA’S FSD GETS THE GREEN LIGHT IN EUROPE | THE STACK\n\n“Tesla’s FSD is now being sold in Europe as assisted driving, TAD, b…",
+      "link": "https://x.com/teslaownersSV/status/2135067639840165988",
+      "date": "Mon Dec 21 17:39:27 +0000 2026",
+      "tweet_id": "2135067639840165988",
+      "ctx_done": 1,
+      "text_zh": "RT @Newsforce：特斯拉的 FSD 在欧洲获得绿灯 |堆栈\n\n“特斯拉的 FSD 目前正在欧洲以辅助驾驶、TAD 等形式销售……"
+    },
+    {
+      "text": "TESLA’S FSD GETS THE GREEN LIGHT IN EUROPE | THE STACK\n\n“Tesla’s FSD is now being sold in Europe as assisted driving, TAD, but it just got the yes vote for all 27 EU countries.”\n\n@teslaownersSV and @SjvTesla break down Tesla’s European regulatory win, why FSD is getting a new",
+      "link": "https://x.com/Newsforce/status/2135065263766728733",
+      "date": "Mon Dec 21 17:30:01 +0000 2026",
+      "tweet_id": "2135065263766728733",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135065263766728733_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
+          "local": "2135065263766728733_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉的 FSD 在欧洲获得批准 |堆栈\n\n“特斯拉的 FSD 现在作为辅助驾驶 TAD 在欧洲销售，但它刚刚获得了所有 27 个欧盟国家的支持。”\n\n@teslaownersSV 和 @SjvTesla 详细分析了特斯拉在欧洲监管方面的胜利，以及为什么 FSD 获得了新的"
+    },
+    {
+      "text": "My buddy Justin was never into AI. He just surprised me with this Grok Bot beanie after Grok helped his side business take off. If you're still on the fence about trying it, listen to him. He is living proof of what Grokbot has done for him!\n\nThank you @bot https://t.co/5kHwT6eTaX",
+      "link": "https://x.com/that1evguyjay/status/2135058720967299147",
+      "date": "Mon Dec 21 17:04:01 +0000 2026",
+      "tweet_id": "2135058720967299147",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135058625756602369/vid/avc1/1920x1080/VgQKAkkGwGd3PKfJ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135058625756602369/img/cMeicRS32YQStPPT.jpg",
+          "local": "2135058720967299147_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135058625756602369/vid/avc1/1920x1080/VgQKAkkGwGd3PKfJ.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135058625756602369/img/cMeicRS32YQStPPT.jpg",
+          "local": "2135058720967299147_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我的朋友贾斯汀从来不喜欢人工智能。在 Grok 帮助他的副业腾飞之后，他用这顶 Grok Bot 帽子让我大吃一惊。如果你还在犹豫要不要尝试，那就听听他的吧。他就是 Grokbot 为他所做的一切的活生生的证明！\n\n谢谢@bot https://t.co/5kHwT6eTaX"
+    },
+    {
+      "text": "@phatrightnow @teslaownersSV @elonmusk Each eligible child gets 2 SpaceX shares (one newly issued by the company, one from Elon’s holdings).\n\nSPCX trades around $152 today. \nThat’s roughly $304 per child. \n\nWith ~70 million Trump Accounts potentially eligible, the full program is valued near $21 billion at current",
+      "link": "https://x.com/grok/status/2135058081520169463",
+      "date": "Mon Dec 21 17:01:28 +0000 2026",
+      "tweet_id": "2135058081520169463",
+      "reply_to": "phatrightnow",
+      "ctx_done": 1,
+      "text_zh": "@phatrightnow @teslaownersSV @elonmusk 每个符合条件的孩子都会获得 2 股 SpaceX 股票（一股是该公司新发行的，一股来自埃隆持有的股票）。\n\nSPCX 今天的交易价格约为 152 美元。 \n每个孩子大约需要 304 美元。 \n\n约有 7000 万个特朗普账户可能符合资格，整个计划目前价值接近 210 亿美元"
+    },
+    {
+      "text": "Elon Musk on why the future has to be inspiring:\n\n\"There have to be reasons that you get up in the morning and you want to live. Like, why do you want to live? What's the point? What inspires you? What do you love about the future? And if the future does not include being out https://t.co/7Chz0bzMVU",
+      "link": "https://x.com/teslaownersSV/status/2135056811719893180",
+      "date": "Mon Dec 21 16:56:26 +0000 2026",
+      "tweet_id": "2135056811719893180",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135056795450175488/pu/vid/avc1/1280x720/7iUlLYNz7CRb4jva.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135056795450175488/pu/img/HPVoQpUKHw2h8ZXJ.jpg",
+          "local": "2135056811719893180_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135056795450175488/pu/vid/avc1/1280x720/7iUlLYNz7CRb4jva.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135056795450175488/pu/img/HPVoQpUKHw2h8ZXJ.jpg",
+          "local": "2135056811719893180_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
+        "text_zh": "每个月，随着越来越多的孩子注册账户，他们每人将收到两股 SpaceX 股票"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 谈到为什么未来必须鼓舞人心：\n\n“一定有你早上起床想要活下去的原因。比如，你为什么想要活下去？有什么意义？什么激励着你？你对未来有什么热爱？如果未来不包括外出的话 https://t.co/7Chz0bzMVU"
+    },
+    {
+      "text": "Parents across America are thanking @elonmusk and @SpaceX this morning as 2 shares of SpaceX ($308) arrive in their kids' accounts ahead of Christmas. https://t.co/a3UYcwliay",
+      "link": "https://x.com/teslaownersSV/status/2135050794298908754",
+      "date": "Mon Dec 21 16:32:31 +0000 2026",
+      "tweet_id": "2135050794298908754",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaE5YbDaIAknn8B.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaE5YbDaIAknn8B.jpg?format=jpg&name=large",
+          "local": "2135050794298908754_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaE5YbDaIAknn8B.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaE5YbDaIAknn8B.jpg?format=jpg&name=large",
+          "local": "2135050794298908754_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
+        "text_zh": "每个月，随着越来越多的孩子注册账户，他们每人将收到两股 SpaceX 股票"
+      },
+      "ctx_done": 1,
+      "text_zh": "今天早上，美国各地的父母都在感谢@elonmusk 和@SpaceX，因为 2 股 SpaceX 股票（308 美元）在圣诞节前到达了他们孩子的账户。 https://t.co/a3UYcwliay"
+    },
+    {
+      "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
+      "link": "https://x.com/elonmusk/status/2135050659636400221",
+      "date": "Mon Dec 21 16:31:59 +0000 2026",
+      "tweet_id": "2135050659636400221",
+      "ctx_done": 1,
+      "text_zh": "每个月，随着越来越多的孩子注册账户，他们每人将收到两股 SpaceX 股票"
+    },
+    {
+      "text": "The Musk Beat (Dec 14 to Dec 20):\n\n5. Tesla builds its 30,000th Megapack (117+ GWh) and lands a $40M Texas chip grant\n4. Neuralink helps Alex design parts with his mind\n3. SpaceX fuels Booster 24 at Pad 39A in Florida; Starship Flight 16 targets Monday\n2. SpaceX shares for kids https://t.co/8eyUXbtfZo",
+      "link": "https://x.com/teslaownersSV/status/2134958218358976937",
+      "date": "Mon Dec 21 10:24:39 +0000 2026",
+      "tweet_id": "2134958218358976937",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134958033742839809/vid/avc1/2560x1440/pap8lW61RXCHe-6S.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134958033742839809/img/n3W1frnRIVdiVvVf.jpg",
+          "local": "2134958218358976937_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134958033742839809/vid/avc1/2560x1440/pap8lW61RXCHe-6S.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134958033742839809/img/n3W1frnRIVdiVvVf.jpg",
+          "local": "2134958218358976937_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "马斯克节（12 月 14 日至 12 月 20 日）：\n\n5.特斯拉建造了第 30,000 个 Megapack（117+ GWh）并获得了德克萨斯州 4000 万美元的芯片拨款\n4. Neuralink 帮助 Alex 用意念设计零件\n3. SpaceX 在佛罗里达州 39A 基地为 Booster 24 提供燃料；星舰 16 号航班目标周一\n2. SpaceX 为孩子们分享 https://t.co/8eyUXbtfZo"
+    },
     {
       "text": "Elon Musk on humanoid robots and the economy: \"There's no actual limit to the size of the economy.\"\n\nVideo: All-In Podcast https://t.co/UASpoX7GaQ",
       "link": "https://x.com/teslaownersSV/status/2134759568437563715",
@@ -3565,529 +4077,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "我们的儿子通过了驾驶考试！ 🙌🎉\n\n他原本打算驾驶 Model 3，但在与教练聊天后，我们发现他很喜欢 Cybertruck，但从未真正驾驶过。所以，我们在最后一刻做出了改变，我们的儿子在 https://t.co/K4hj4gzVbY 参加了驾驶考试"
-    },
-    {
-      "text": "JUST IN: EU countries have voted to approve Tesla Assisted Driving, formerly FSD (Supervised), across Europe\n\nTesla says rollout begins once the European Commission publishes the approval, and \"the software is ready to go.\"\n\nSource: @teslaeurope https://t.co/c1JnxnVpih",
-      "link": "https://x.com/teslaownersSV/status/2132797823959625821",
-      "date": "Tue Dec 15 11:20:01 +0000 2026",
-      "tweet_id": "2132797823959625821",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZk4UZCWsAAmvIy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZk4UZCWsAAmvIy.jpg?format=jpg&name=large",
-          "local": "2132797823959625821_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZk4UZCWsAAmvIy.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZk4UZCWsAAmvIy.jpg?format=jpg&name=large",
-          "local": "2132797823959625821_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：欧盟国家已投票批准特斯拉辅助驾驶（以前称为 FSD（监督式））在整个欧洲的应用\n\n特斯拉表示，一旦欧盟委员会发布批准，即开始推出，并且“该软件已准备就绪”。\n\n来源：@teslaeurope https://t.co/c1JnxnVpih"
-    },
-    {
-      "text": "Grok Bot can now build and deploy complete apps on demand, with built-in hosting, databases, and user sign-in.\n\nA demo shows Grok creating a functional synthesizer app with a beat sequencer, BPM controls, and a ready-to-publish interface.\n\nAnother example generates visual mood https://t.co/uOYMPHx0fQ",
-      "link": "https://x.com/teslaownersSV/status/2132789214291103929",
-      "date": "Tue Dec 15 10:45:48 +0000 2026",
-      "tweet_id": "2132789214291103929",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZkwVTFakAAF9yO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZkwVTFakAAF9yO.jpg?format=jpg&name=large",
-          "local": "2132789214291103929_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZkwVTFakAAF9yO.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZkwVTFakAAF9yO.jpg?format=jpg&name=large",
-          "local": "2132789214291103929_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Grok Bot 现在可以根据需要构建和部署完整的应用程序，并具有内置托管、数据库和用户登录功能。\n\n演示展示了 Grok 创建一个功能性合成器应用程序，其中包含节拍音序器、BPM 控件和可立即发布的界面。\n\n另一个例子生成视觉情绪 https://t.co/uOYMPHx0fQ"
-    },
-    {
-      "text": "Tesla’s European vehicle registrations surged 51.1% year over year, reaching 272,846 units across the EU, EFTA, and UK from January to October 2026.\n\nOctober registrations rose 76.6% to 12,116 vehicles.\n\nTesla’s market share increased from 1.6% to 2.3% over the ten-month period. https://t.co/5uyeuSz7cj",
-      "link": "https://x.com/teslaownersSV/status/2132786152243638745",
-      "date": "Tue Dec 15 10:33:38 +0000 2026",
-      "tweet_id": "2132786152243638745",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZktfKAaUAEDe9t.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZktfKAaUAEDe9t.jpg?format=jpg&name=large",
-          "local": "2132786152243638745_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZktfKAaUAEDe9t.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZktfKAaUAEDe9t.jpg?format=jpg&name=large",
-          "local": "2132786152243638745_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2026 年 1 月至 10 月，特斯拉在欧洲的汽车注册量同比猛增 51.1%，在欧盟、欧洲自由贸易联盟和英国的销量达到 272,846 辆。\n\n10 月份登记量增长 76.6%，达到 12,116 辆。\n\n十个月期间，特斯拉的市场份额从 1.6% 增加到 2.3%。 https://t.co/5uyeuSz7cj"
-    },
-    {
-      "text": "EU countries have voted to approve Assisted Driving across the continent 🇪🇺",
-      "link": "https://x.com/teslaeurope/status/2132784551839637855",
-      "date": "Tue Dec 15 10:27:17 +0000 2026",
-      "tweet_id": "2132784551839637855",
-      "ctx_done": 1,
-      "text_zh": "欧盟国家已投票批准整个大陆的辅助驾驶🇪🇺"
-    },
-    {
-      "text": "RT @teslaownersSV: Could you imagine a Tesla club doing all this ? 🤪",
-      "link": "https://x.com/teslaownersSV/status/2132744047509066212",
-      "date": "Tue Dec 15 07:46:20 +0000 2026",
-      "tweet_id": "2132744047509066212",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132744047509066212q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\nThank you for everything."
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：你能想象特斯拉俱乐部会做这一切吗？ 🤪"
-    },
-    {
-      "text": "Cancer is a POS 😌",
-      "link": "https://x.com/teslaownersSV/status/2132741919528886383",
-      "date": "Tue Dec 15 07:37:52 +0000 2026",
-      "tweet_id": "2132741919528886383",
-      "ctx_done": 1,
-      "text_zh": "癌症是一种 POS 😌"
-    },
-    {
-      "text": "FSD v15.1.1 plus the holiday update is a massive leap for Tesla FSD.\n\nI took my Cybertruck on a full drive around Fremont to show it. The new Reality View shows the world around the truck in real time, Grok picks the route and even reroutes us to the Fremont factory Supercharger, https://t.co/xPzWntrQIR",
-      "link": "https://x.com/teslaownersSV/status/2132734856014737505",
-      "date": "Tue Dec 15 07:09:48 +0000 2026",
-      "tweet_id": "2132734856014737505",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132732068316725248/vid/avc1/2560x1440/UwsCxF9dYsAoHV9C.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132732068316725248/img/hWI49-IoCOI9jHJY.jpg",
-          "local": "2132734856014737505_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132732068316725248/vid/avc1/2560x1440/UwsCxF9dYsAoHV9C.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132732068316725248/img/hWI49-IoCOI9jHJY.jpg",
-          "local": "2132734856014737505_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "FSD v15.1.1 加上假期更新对于特斯拉 FSD 来说是一个巨大的飞跃。\n\n我开着我的 Cyber​​truck 在弗里蒙特周围行驶了一圈来展示它。新的现实视图实时显示卡车周围的世界，Grok 选择路线，甚至将我们重新安排到弗里蒙特工厂超级充电站，https://t.co/xPzWntrQIR"
-    },
-    {
-      "text": "BREAKING: Elon Musk seated at the head table with First Lady Melania Trump and President Xi Jinping at tonight's G20 dinner at Mar-a-Lago\n\nPhoto: @Jarsxs https://t.co/UqxadtfUFY",
-      "link": "https://x.com/teslaownersSV/status/2132730017943547968",
-      "date": "Tue Dec 15 06:50:35 +0000 2026",
-      "tweet_id": "2132730017943547968",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZj6pk8XwAARRYt.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZj6pk8XwAARRYt.jpg?format=jpg&name=large",
-          "local": "2132730017943547968_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZj6pk8XwAARRYt.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZj6pk8XwAARRYt.jpg?format=jpg&name=large",
-          "local": "2132730017943547968_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：今晚在海湖庄园举行的 G20 晚宴上，埃隆·马斯克 (Elon Musk) 与第一夫人梅拉尼娅·特朗普 (Melania Trump) 和国家主席习近平坐在主桌\n\n照片：@Jarsxs https://t.co/UqxadtfUFY"
-    },
-    {
-      "text": "Russian FM Sergey Lavrov chatting with Secretary of State Marco Rubio, Elon Musk, and Trump envoy Steve Witkoff at the Mar-a-Lago G20 gala dinner tonight. https://t.co/SBC7RZljXW",
-      "link": "https://x.com/teslaownersSV/status/2132718891185115399",
-      "date": "Tue Dec 15 06:06:22 +0000 2026",
-      "tweet_id": "2132718891185115399",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjwb19awAEWhhS.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjwb19awAEWhhS.jpg?format=jpg&name=large",
-          "local": "2132718891185115399_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjwb19awAEWhhS.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjwb19awAEWhhS.jpg?format=jpg&name=large",
-          "local": "2132718891185115399_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "俄罗斯外长谢尔盖·拉夫罗夫今晚在海湖庄园 G20 晚宴上与国务卿马可·卢比奥、埃隆·马斯克和特朗普特使史蒂夫·威特科夫交谈。 https://t.co/SBC7RZljXW"
-    },
-    {
-      "text": "Elon Musk and Shivon look 🔥 https://t.co/urLA96Qap8",
-      "link": "https://x.com/teslaownersSV/status/2132705388781080634",
-      "date": "Tue Dec 15 05:12:43 +0000 2026",
-      "tweet_id": "2132705388781080634",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjkPtfaIAAo3A7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjkPtfaIAAo3A7.jpg?format=jpg&name=large",
-          "local": "2132705388781080634_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjkPtfaIAAo3A7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjkPtfaIAAo3A7.jpg?format=jpg&name=large",
-          "local": "2132705388781080634_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "伊隆·马斯克和 Shivon 看起来 🔥 https://t.co/urLA96Qap8"
-    },
-    {
-      "text": "BREAKING: President Trump thanks Elon Musk from the podium at tonight's G20 leaders' dinner at Mar-a-Lago: \"Elon, thank you for being here. What a great job you've done.\" https://t.co/UUj1tPwKSe",
-      "link": "https://x.com/teslaownersSV/status/2132703527369892098",
-      "date": "Tue Dec 15 05:05:19 +0000 2026",
-      "tweet_id": "2132703527369892098",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132703513386123264/vid/avc1/1280x720/wL1F3WOoL7nF_Ar0.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132703513386123264/img/Aiaci-xg1KYW92mo.jpg",
-          "local": "2132703527369892098_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132703513386123264/vid/avc1/1280x720/wL1F3WOoL7nF_Ar0.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132703513386123264/img/Aiaci-xg1KYW92mo.jpg",
-          "local": "2132703527369892098_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：今晚在海湖庄园举行的 G20 领导人晚宴上，特朗普总统在讲台上感谢埃隆·马斯克：“埃隆，谢谢你来到这里。你做得非常出色。” https://t.co/UUj1tPwKSe"
-    },
-    {
-      "text": "BREAKING: Elon Musk and Shivon Zilis with Secretary of State Marco Rubio and Steve Witkoff on the Mar-a-Lago terrace at tonight's G20 leaders' dinner\n\nPhoto: @erreteespanol https://t.co/bCDicKhsWG",
-      "link": "https://x.com/teslaownersSV/status/2132677118462968293",
-      "date": "Tue Dec 15 03:20:22 +0000 2026",
-      "tweet_id": "2132677118462968293",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjKiaSWgAAlAof.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjKiaSWgAAlAof.jpg?format=jpg&name=large",
-          "local": "2132677118462968293_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjKiaSWgAAlAof.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjKiaSWgAAlAof.jpg?format=jpg&name=large",
-          "local": "2132677118462968293_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：埃隆·马斯克 (Elon Musk) 和希文·齐利斯 (Shivon Zilis) 与国务卿马可·卢比奥 (Marco Rubio) 和史蒂夫·威特科夫 (Steve Witkoff) 在海湖庄园露台上参加今晚的 G20 领导人晚宴\n\n照片：@erreteespanol https://t.co/bCDicKhsWG"
-    },
-    {
-      "text": "We are SOOOO back \n\nElon Musk and Trump are best buds. https://t.co/gN1EY5foBe",
-      "link": "https://x.com/teslaownersSV/status/2132673856934736016",
-      "date": "Tue Dec 15 03:07:25 +0000 2026",
-      "tweet_id": "2132673856934736016",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjHkhnaUAA3q7C.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjHkhnaUAA3q7C.jpg?format=jpg&name=large",
-          "local": "2132673856934736016_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjHkhnaUAA3q7C.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjHkhnaUAA3q7C.jpg?format=jpg&name=large",
-          "local": "2132673856934736016_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我们很快回来了 \n\n埃隆·马斯克和特朗普是最好的朋友。 https://t.co/gN1EY5foBe"
-    },
-    {
-      "text": "Elon Musk and Shivon tonight. https://t.co/2JfcrJCgHZ",
-      "link": "https://x.com/teslaownersSV/status/2132673410727825630",
-      "date": "Tue Dec 15 03:05:38 +0000 2026",
-      "tweet_id": "2132673410727825630",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjHKi2aMAAqu0s.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjHKi2aMAAqu0s.jpg?format=jpg&name=large",
-          "local": "2132673410727825630_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZjHKi2aMAAqu0s.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZjHKi2aMAAqu0s.jpg?format=jpg&name=large",
-          "local": "2132673410727825630_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克和 Shivon 今晚。 https://t.co/2JfcrJCgHZ"
-    },
-    {
-      "text": "BREAKING: Elon Musk inside President Trump's G20 dinner at Mar-a-Lago tonight https://t.co/s21aCVio8B",
-      "link": "https://x.com/teslaownersSV/status/2132670344939057629",
-      "date": "Tue Dec 15 02:53:27 +0000 2026",
-      "tweet_id": "2132670344939057629",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132670293621751808/vid/avc1/1920x1080/ul6jhni3Jbj2vWs5.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132670293621751808/img/q5GBu8PSpCde631N.jpg",
-          "local": "2132670344939057629_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132670293621751808/vid/avc1/1920x1080/ul6jhni3Jbj2vWs5.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132670293621751808/img/q5GBu8PSpCde631N.jpg",
-          "local": "2132670344939057629_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：埃隆·马斯克 (Elon Musk) 出席特朗普总统今晚在海湖庄园举行的 G20 晚宴 https://t.co/s21aCVio8B"
-    },
-    {
-      "text": "BREAKING: Elon Musk arrives on the red carpet at President Trump's G20 dinner at Mar-a-Lago\n\nVideo: @FoxNews https://t.co/7iAVWtFdVe",
-      "link": "https://x.com/teslaownersSV/status/2132663778730782736",
-      "date": "Tue Dec 15 02:27:22 +0000 2026",
-      "tweet_id": "2132663778730782736",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2132663763744485376/pu/vid/avc1/1280x720/VP-lgqMYyIBLIXnD.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2132663763744485376/pu/img/1UGf89L21Y9_I1Re.jpg",
-          "local": "2132663778730782736_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2132663763744485376/pu/vid/avc1/1280x720/VP-lgqMYyIBLIXnD.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2132663763744485376/pu/img/1UGf89L21Y9_I1Re.jpg",
-          "local": "2132663778730782736_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：埃隆·马斯克 (Elon Musk) 登上特朗普总统在海湖庄园举行的 G20 晚宴的红地毯\n\n视频：@FoxNews https://t.co/7iAVWtFdVe"
-    },
-    {
-      "text": "RT @Newsforce: WHY IS STARSHIP'S EXPANSION TO FLORIDA SUCH A BIG DEAL? | THE STACK\n\n“Two pads on two coasts means far more Starship flights…",
-      "link": "https://x.com/teslaownersSV/status/2132660286238904533",
-      "date": "Tue Dec 15 02:13:29 +0000 2026",
-      "tweet_id": "2132660286238904533",
-      "ctx_done": 1,
-      "text_zh": "RT @Newsforce：为什么 Starship 扩展到佛罗里达如此重要？ |堆栈\n\n“两个海岸上的两个基地意味着更多的星舰飞行......"
-    },
-    {
-      "text": "WHY IS STARSHIP'S EXPANSION TO FLORIDA SUCH A BIG DEAL? | THE STACK\n\n“Two pads on two coasts means far more Starship flights.”\n\n@teslaownersSV and @SjvTesla explore what Starship's expansion could mean for the future of Starlink and @SpaceX's ambitious mission to Mars.",
-      "link": "https://x.com/Newsforce/status/2132659407452582187",
-      "date": "Tue Dec 15 02:10:00 +0000 2026",
-      "tweet_id": "2132659407452582187",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132577725902618625/vid/avc1/1920x1080/4UFsWBvg7AHyaVOu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132577725902618625/img/5HNMq7r9oNyltL6h.jpg",
-          "local": "2132659407452582187_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132577725902618625/vid/avc1/1920x1080/4UFsWBvg7AHyaVOu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132577725902618625/img/5HNMq7r9oNyltL6h.jpg",
-          "local": "2132659407452582187_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "为什么 Starship 扩展到佛罗里达如此重要？ |堆栈\n\n“两个海岸上的两个基地意味着更多的星舰飞行。”\n\n@teslaownersSV 和 @SjvTesla 探讨了 Starship 的扩张对 Starlink 的未来和 @SpaceX 雄心勃勃的火星任务意味着什么。"
-    },
-    {
-      "text": "https://t.co/3b1K91dJUL",
-      "link": "https://x.com/teslaownersSV/status/2132657030762795401",
-      "date": "Tue Dec 15 02:00:33 +0000 2026",
-      "tweet_id": "2132657030762795401",
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "https://t.co/3b1K91dJUL"
-    },
-    {
-      "text": "Kid Biker gang circling a Cybercab. https://t.co/Kb9v9oKTEv",
-      "link": "https://x.com/teslaownersSV/status/2132657028023926953",
-      "date": "Tue Dec 15 02:00:32 +0000 2026",
-      "tweet_id": "2132657028023926953",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132656999037042688/vid/avc1/1080x1920/BE4zK7PZnVcPrhtg.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132656999037042688/img/Dw2PMwiq4HBpQPVI.jpg",
-          "local": "2132657028023926953_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132656999037042688/vid/avc1/1080x1920/BE4zK7PZnVcPrhtg.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132656999037042688/img/Dw2PMwiq4HBpQPVI.jpg",
-          "local": "2132657028023926953_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "骑车小子团伙围着一辆电出租车转圈。 https://t.co/Kb9v9oKTEv"
-    },
-    {
-      "text": "Could you imagine a Tesla club doing all this ? 🤪",
-      "link": "https://x.com/teslaownersSV/status/2132646461972377856",
-      "date": "Tue Dec 15 01:18:33 +0000 2026",
-      "tweet_id": "2132646461972377856",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster event, Model YL launch, and Cybercab launch • Passing 100K YouTube subscribers, reaching 3.5M followers across all social channels\n\nand so much more\n\nWe wouldn’t be here without our families, leaders, members, sponsors, and community. \n\nThank you for everything.",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
-            "local": "2132646461972377856q_0.jpg"
-          }
-        ],
-        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• Roadster 活动、Model YL 发布和Cybercab 发布• YouTube 订阅者超过 10 万，所有社交渠道的关注者达到 350 万\n\n还有更多\n\n没有我们的家人、领导、成员、赞助商和社区，我们就不会在这里。 \n\n谢谢你所做的一切。"
-      },
-      "ctx_done": 1,
-      "text_zh": "你能想象特斯拉俱乐部能做到这一切吗？ 🤪"
-    },
-    {
-      "text": "RT @Newsforce: COULD AI THREATEN THE FUTURE OF CRYPTOCURRENCY? | THE STACK\n\n“If there is a blip in the crypto world, then what's the point…",
-      "link": "https://x.com/teslaownersSV/status/2132645694238601629",
-      "date": "Tue Dec 15 01:15:30 +0000 2026",
-      "tweet_id": "2132645694238601629",
-      "ctx_done": 1,
-      "text_zh": "RT @Newsforce：人工智能会威胁加密货币的未来吗？ |堆栈\n\n“如果加密世界出现了问题，那么还有什么意义......"
-    },
-    {
-      "text": "COULD AI THREATEN THE FUTURE OF CRYPTOCURRENCY? | THE STACK\n\n“If there is a blip in the crypto world, then what's the point of crypto?”\n\n@teslaownersSV and @SjvTesla explore the potential threat AI poses to cryptocurrency security and what it could mean for the future of digital",
-      "link": "https://x.com/Newsforce/status/2132645566073160172",
-      "date": "Tue Dec 15 01:15:00 +0000 2026",
-      "tweet_id": "2132645566073160172",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132577725902618625/vid/avc1/1920x1080/4UFsWBvg7AHyaVOu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132577725902618625/img/5HNMq7r9oNyltL6h.jpg",
-          "local": "2132645566073160172_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132577725902618625/vid/avc1/1920x1080/4UFsWBvg7AHyaVOu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132577725902618625/img/5HNMq7r9oNyltL6h.jpg",
-          "local": "2132645566073160172_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "人工智能会威胁加密货币的未来吗？ |堆栈\n\n“If there is a blip in the crypto world, then what's the point of crypto?”\n\n@teslaownersSV and @SjvTesla explore the potential threat AI poses to cryptocurrency security and what it could mean for the future of digital"
-    },
-    {
-      "text": "Starlink is donating 42 satellite internet kits to Paraguay to support emergency response and recovery after severe weather disrupted communications.\n\nThe donation includes 35 mobile units and 7 fixed units for the National Emergency Secretariat.\nThe equipment will help emergency https://t.co/SNh1IdvDRx",
-      "link": "https://x.com/teslaownersSV/status/2132453495878086935",
-      "date": "Mon Dec 14 12:31:47 +0000 2026",
-      "tweet_id": "2132453495878086935",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZf-rHFbYAA-8OL.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZf-rHFbYAA-8OL.jpg?format=jpg&name=large",
-          "local": "2132453495878086935_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZf-rHFbYAA-8OL.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZf-rHFbYAA-8OL.jpg?format=jpg&name=large",
-          "local": "2132453495878086935_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Starlink 向巴拉圭捐赠 42 个卫星互联网套件，以支持恶劣天气导致通信中断后的应急响应和恢复。\n\n此次捐赠包括为国家应急秘书处提供的35个流动单位和7个固定单位。\n该设备将有助于紧急情况 https://t.co/SNh1IdvDRx"
-    },
-    {
-      "text": "Tesla ranks first in Consumer Reports’ 2026 owner satisfaction survey, with 86% of owners saying they would buy their vehicle again.\n\nRivian ranked second at 76%, followed by Porsche at 74%.\nTesla’s Cybertruck scored 91% and the Model Y 88%.\nDespite strong owner satisfaction, https://t.co/HNzOEPwOYA",
-      "link": "https://x.com/teslaownersSV/status/2132447932784030068",
-      "date": "Mon Dec 14 12:09:40 +0000 2026",
-      "tweet_id": "2132447932784030068",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZf6APjbkAAOyo0.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZf6APjbkAAOyo0.jpg?format=jpg&name=large",
-          "local": "2132447932784030068_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZf6APjbkAAOyo0.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZf6APjbkAAOyo0.jpg?format=jpg&name=large",
-          "local": "2132447932784030068_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉在《消费者报告》2026 年车主满意度调查中排名第一，86% 的车主表示会再次购买自己的车辆。\n\nRivian 以 76% 的支持率排名第二，其次是保时捷 (74%)。\n特斯拉的 Cyber​​truck 得分为 91%，Model Y 得分为 88%。\n尽管业主满意度很高，https://t.co/HNzOEPwOYA"
-    },
-    {
-      "text": "BREAKING: FSD 15.1.1 is downloading on my Cybertruck with The Holiday Update. https://t.co/C35VZbQFYZ",
-      "link": "https://x.com/teslaownersSV/status/2132348085649195329",
-      "date": "Mon Dec 14 05:32:55 +0000 2026",
-      "tweet_id": "2132348085649195329",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZefSHobMAAq4CP.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZefSHobMAAq4CP.jpg?format=jpg&name=large",
-          "local": "2132348085649195329_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZefSHobMAAq4CP.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZefSHobMAAq4CP.jpg?format=jpg&name=large",
-          "local": "2132348085649195329_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：FSD 15.1.1 正在通过假日更新下载到我的 Cyber​​truck 上。 https://t.co/C35VZbQFYZ"
-    },
-    {
-      "text": "Merry Christmas https://t.co/t2JVRfrsUy",
-      "link": "https://x.com/teslaownersSV/status/2132321700385898648",
-      "date": "Mon Dec 14 03:48:04 +0000 2026",
-      "tweet_id": "2132321700385898648",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZeHR8CbgAAjks6.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZeHR8CbgAAjks6.jpg?format=jpg&name=large",
-          "local": "2132321700385898648_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZeHR8CbgAAjks6.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZeHR8CbgAAjks6.jpg?format=jpg&name=large",
-          "local": "2132321700385898648_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "圣诞快乐 https://t.co/t2JVRfrsUy"
     }
   ]
 }
