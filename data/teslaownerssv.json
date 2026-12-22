@@ -1,8 +1,459 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-22T06:16:14Z",
+  "updated_at": "2026-12-22T09:36:05Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Grok @bot use cases are endless. \n\nI’m unlocking unfathomable productivity. You have to try it.",
+      "link": "https://x.com/teslaownersSV/status/2135307365771796669",
+      "date": "Tue Dec 22 09:32:02 +0000 2026",
+      "tweet_id": "2135307365771796669",
+      "ctx_done": 1,
+      "text_zh": "Grok @bot 用例是无穷无尽的。 \n\n我正在释放不可思议的生产力。你必须尝试一下。"
+    },
+    {
+      "text": "Would you fly on Starship if Elon invited you? https://t.co/CPtdvaVjhB",
+      "link": "https://x.com/teslaownersSV/status/2135304641206161566",
+      "date": "Tue Dec 22 09:21:13 +0000 2026",
+      "tweet_id": "2135304641206161566",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaIgQWXWAAA3MyE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaIgQWXWAAA3MyE.jpg?format=jpg&name=large",
+          "local": "2135304641206161566_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaIgQWXWAAA3MyE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaIgQWXWAAA3MyE.jpg?format=jpg&name=large",
+          "local": "2135304641206161566_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "如果埃隆邀请你，你会乘坐星际飞船吗？ https://t.co/CPtdvaVjhB"
+    },
+    {
+      "text": "Tesla FSD (Supervised) v15.1.2 reportedly raises the speed limit in Mad Max mode to 90 mph (145 km/h), up from the previous 85 mph.\n\nThe update requires more precise AI decisions when judging gaps, changing lanes, and braking at higher speeds.\n\nA demonstration shows the system https://t.co/FKfUilRoYK",
+      "link": "https://x.com/teslaownersSV/status/2135286282779509102",
+      "date": "Tue Dec 22 08:08:16 +0000 2026",
+      "tweet_id": "2135286282779509102",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaIPjU-bMAAefBE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaIPjU-bMAAefBE.jpg?format=jpg&name=large",
+          "local": "2135286282779509102_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaIPjU-bMAAefBE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaIPjU-bMAAefBE.jpg?format=jpg&name=large",
+          "local": "2135286282779509102_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "据报道，特斯拉 FSD（受监督）v15.1.2 将“疯狂麦克斯”模式下的速度限制从之前的 85 英里/小时提高到 90 英里/小时（145 公里/小时）。\n\n此次更新需要人工智能在判断间隙、变道和高速制动时做出更精确的决策。\n\n演示展示了该系统 https://t.co/FKfUilRoYK"
+    },
+    {
+      "text": "RT @teslaownersSV: I can’t believe I just found the Tesla Roadster https://t.co/pk5aBm5ALn",
+      "link": "https://x.com/teslaownersSV/status/2135276397354737925",
+      "date": "Tue Dec 22 07:28:59 +0000 2026",
+      "tweet_id": "2135276397354737925",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135248005389512704/vid/avc1/2160x3840/g1CSxk7EmvkchI50.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135248005389512704/img/i5NSRlPBQsFifrm2.jpg",
+          "local": "2135276397354737925_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135248005389512704/vid/avc1/2160x3840/g1CSxk7EmvkchI50.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135248005389512704/img/i5NSRlPBQsFifrm2.jpg",
+          "local": "2135276397354737925_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：我不敢相信我刚刚找到了 Tesla Roadster https://t.co/pk5aBm5ALn"
+    },
+    {
+      "text": "RT @TeslaOwnersFL: It's been a real pleasure bringing Diana (@Diana99) onto the Tesla Owners Florida Board of Directors.\n\nDiana moved to Ta…",
+      "link": "https://x.com/teslaownersSV/status/2135270813196816775",
+      "date": "Tue Dec 22 07:06:47 +0000 2026",
+      "tweet_id": "2135270813196816775",
+      "quoted": {
+        "user": "TeslaOwnersFL",
+        "text": "She brings great energy, real leadership experience, and a genuine love for bringing Tesla owners together. I'm super excited for the future of the club with her on the board and can't wait to see where we go together in 2027.",
+        "text_zh": "她带来了巨大的能量、真正的领导经验以及将特斯拉车主聚集在一起的真诚热爱。我对她加入董事会后俱乐部的未来感到非常兴奋，迫不及待地想看看 2027 年我们将一起走向何方。"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @TeslaOwnersFL：很高兴将戴安娜 (@Diana99) 引入特斯拉车主佛罗里达州董事会。\n\n戴安娜搬到了塔…"
+    },
+    {
+      "text": "Rapidly Reusable rockets are the holy grail of rocketry. \n\nI can’t believe we are living in a time where this is happening. https://t.co/ZMRcVStFoT",
+      "link": "https://x.com/teslaownersSV/status/2135257419991400527",
+      "date": "Tue Dec 22 06:13:34 +0000 2026",
+      "tweet_id": "2135257419991400527",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135257332707979264/vid/avc1/3840x2160/4-YakaCJtEUh32A2.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135257332707979264/img/9lTLCnybDVEp_lqV.jpg",
+          "local": "2135257419991400527_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135257332707979264/vid/avc1/3840x2160/4-YakaCJtEUh32A2.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135257332707979264/img/9lTLCnybDVEp_lqV.jpg",
+          "local": "2135257419991400527_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
+        "text_zh": "捕捉星舰及其助推器之所以如此重要，是因为完全可重复使用性是人类成为多行星物种所必需的根本性突破"
+      },
+      "ctx_done": 1,
+      "text_zh": "快速可重复使用的火箭是火箭技术的圣杯。 \n\n我不敢相信我们生活在这样的时代。 https://t.co/ZMRcVStFoT"
+    },
+    {
+      "text": "Every Starship launch, Flight 1 to Flight 16. https://t.co/3RcgSTuwn5",
+      "link": "https://x.com/teslaownersSV/status/2135253274672734380",
+      "date": "Tue Dec 22 05:57:06 +0000 2026",
+      "tweet_id": "2135253274672734380",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125593234583552/pu/vid/avc1/1280x720/GPDju-UHnIJ7CbWY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125593234583552/pu/img/cRzl5QuhNpdg0y6I.jpg",
+          "local": "2135253274672734380_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135125593234583552/pu/vid/avc1/1280x720/GPDju-UHnIJ7CbWY.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135125593234583552/pu/img/cRzl5QuhNpdg0y6I.jpg",
+          "local": "2135253274672734380_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "每次 Starship 发射，从 1 号航班到 16 号航班。 https://t.co/3RcgSTuwn5"
+    },
+    {
+      "text": "I can’t believe I just found the Tesla Roadster https://t.co/pk5aBm5ALn",
+      "link": "https://x.com/teslaownersSV/status/2135248192585527428",
+      "date": "Tue Dec 22 05:36:54 +0000 2026",
+      "tweet_id": "2135248192585527428",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135248005389512704/vid/avc1/2160x3840/g1CSxk7EmvkchI50.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135248005389512704/img/i5NSRlPBQsFifrm2.jpg",
+          "local": "2135248192585527428_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135248005389512704/vid/avc1/2160x3840/g1CSxk7EmvkchI50.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135248005389512704/img/i5NSRlPBQsFifrm2.jpg",
+          "local": "2135248192585527428_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我不敢相信我刚刚找到了 Tesla Roadster https://t.co/pk5aBm5ALn"
+    },
+    {
+      "text": "Every day I’m becoming more efficient and productive because of Grok @bot",
+      "link": "https://x.com/teslaownersSV/status/2135246820578386162",
+      "date": "Tue Dec 22 05:31:27 +0000 2026",
+      "tweet_id": "2135246820578386162",
+      "ctx_done": 1,
+      "text_zh": "因为 Grok @bot，我每天都变得更有效率和生产力"
+    },
+    {
+      "text": "Elon Musk on why rockets have to be reusable, the same way every other form of transport is:\n\n\"You have to achieve reusability. We have reusability in cars, we have it in airplanes, we have it in bicycles, horses. It's bizarre to not have reusability in any other form of https://t.co/jxrWUPY3Wu",
+      "link": "https://x.com/teslaownersSV/status/2135230254167839054",
+      "date": "Tue Dec 22 04:25:37 +0000 2026",
+      "tweet_id": "2135230254167839054",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230236434345984/pu/vid/avc1/1280x720/DDybGYwq-cLnG6Rv.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230236434345984/pu/img/Xth1p9i5GRvEv5ef.jpg",
+          "local": "2135230254167839054_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230236434345984/pu/vid/avc1/1280x720/DDybGYwq-cLnG6Rv.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230236434345984/pu/img/Xth1p9i5GRvEv5ef.jpg",
+          "local": "2135230254167839054_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 解释了为什么火箭必须可重复使用，就像所有其他形式的运输一样：\n\n“你必须实现可重用性。我们在汽车、飞机、自行车、马匹上都有可重用性。如果没有任何其他形式的可重用性，那就很奇怪了 https://t.co/jxrWUPY3Wu"
+    },
+    {
+      "text": "Elon Musk on why full reusability matters so much for becoming multiplanetary:\n\n\"But we're in uncharted territory with Starship, so it's not like... nobody's ever made a fully reusable orbital rocket. And that's really the critical breakthrough necessary for life to become https://t.co/uT7V3h1kfW",
+      "link": "https://x.com/teslaownersSV/status/2135230226175005065",
+      "date": "Tue Dec 22 04:25:31 +0000 2026",
+      "tweet_id": "2135230226175005065",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230208508559360/pu/vid/avc1/1280x720/t7XNDstFXEwXBCEK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230208508559360/pu/img/7UQ0-iMyCI9Bg-N6.jpg",
+          "local": "2135230226175005065_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230208508559360/pu/vid/avc1/1280x720/t7XNDstFXEwXBCEK.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230208508559360/pu/img/7UQ0-iMyCI9Bg-N6.jpg",
+          "local": "2135230226175005065_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 阐述了为什么完全可重用性对于成为多行星如此重要：\n\n“但是我们正处于星际飞船的未知领域，所以这不像......没有人制造过完全可重复使用的轨道火箭。这确实是生命成为必要的关键突破https://t.co/uT7V3h1kfW"
+    },
+    {
+      "text": "Elon Musk explains why full reusability is such a big deal with an aircraft:\n\n\"As an example of the difference between reusability and expendability in aircraft, and this you could actually use any form of transport, you could say a car, bicycle, horse, if they were single use, https://t.co/GC5ZZ9Er0p",
+      "link": "https://x.com/teslaownersSV/status/2135230198605836372",
+      "date": "Tue Dec 22 04:25:24 +0000 2026",
+      "tweet_id": "2135230198605836372",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230181530800128/pu/vid/avc1/1280x720/wNmUeuoiNGrRPcNu.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230181530800128/pu/img/DSuiWfL0LRfWonxn.jpg",
+          "local": "2135230198605836372_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135230181530800128/pu/vid/avc1/1280x720/wNmUeuoiNGrRPcNu.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230181530800128/pu/img/DSuiWfL0LRfWonxn.jpg",
+          "local": "2135230198605836372_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克解释了为什么完全可重复使用对于飞机来说如此重要：\n\n“作为飞机可重复使用性和可消耗性之间差异的一个例子，你实际上可以使用任何形式的交通工具，你可以说汽车、自行车、马，如果它们是一次性的，https://t.co/GC5ZZ9Er0p"
+    },
+    {
+      "text": "JUST IN: @elonmusk gifted 10 million SpaceX shares for Trump Accounts.\n\nA Form 4 filed with the SEC today shows the Elon Musk Revocable Trust gifted 10,000,000 SpaceX Class A shares on December 18 toward his Invest America pledge.\n\n- Transaction: 10,000,000 SPCX Class A shares https://t.co/UWrUXKn81x",
+      "link": "https://x.com/teslaownersSV/status/2135213712969527371",
+      "date": "Tue Dec 22 03:19:54 +0000 2026",
+      "tweet_id": "2135213712969527371",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=large",
+          "local": "2135213712969527371_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=large",
+          "local": "2135213712969527371_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚：@elonmusk 为特朗普账户赠送了 1000 万股 SpaceX 股票。\n\n今天向 SEC 提交的表格 4 显示，埃隆·马斯克可撤销信托公司于 12 月 18 日向其投资美国承诺赠送了 10,000,000 股 SpaceX A 类股票。\n\n- 交易：10,000,000 SPCX A 类股票 https://t.co/UWrUXKn81x"
+    },
+    {
+      "text": "President Donald Trump calls Elon Musk \"a very spectacular man, a great man\" as he thanks Elon, SpaceX, and Gwynne Shotwell for donating SpaceX shares to children's Trump Accounts.\n\n\"And we also have to thank a very spectacular man, a great man, in my opinion, Elon Musk and https://t.co/uFcWJG4GhS",
+      "link": "https://x.com/teslaownersSV/status/2135206936043753499",
+      "date": "Tue Dec 22 02:52:58 +0000 2026",
+      "tweet_id": "2135206936043753499",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135206916905218049/pu/vid/avc1/1280x720/WgYbaZgJiiuYLjO2.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206916905218049/pu/img/hfrneL2w38_rCAZ9.jpg",
+          "local": "2135206936043753499_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135206916905218049/pu/vid/avc1/1280x720/WgYbaZgJiiuYLjO2.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206916905218049/pu/img/hfrneL2w38_rCAZ9.jpg",
+          "local": "2135206936043753499_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "唐纳德·特朗普总统称埃隆·马斯克为“一位非常了不起的人，一位伟大的人”，并感谢埃隆、SpaceX 和格温·肖特韦尔将 SpaceX 股票捐赠给孩子们的特朗普账户。\n\n“我们还必须感谢一位非常了不起的人，一位伟大的人，在我看来，埃隆·马斯克和 https://t.co/uFcWJG4GhS"
+    },
+    {
+      "text": "In April 2023, Elon Musk brought 2-year-old Lil X to the POSSIBLE conference in Miami, and right before his interview, Lil X took over the giant \"O\" on stage.\n\nWhen the announcer called him out, Elon crouched down, took him by the hand, and carried him across the stage to the https://t.co/aka2REcBhP",
+      "link": "https://x.com/teslaownersSV/status/2135206686428151854",
+      "date": "Tue Dec 22 02:51:58 +0000 2026",
+      "tweet_id": "2135206686428151854",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135206663535702016/pu/vid/avc1/720x828/ECmQhtdgq3QgTpWW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206663535702016/pu/img/Ou3W9h4-rrsL3d1M.jpg",
+          "local": "2135206686428151854_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135206663535702016/pu/vid/avc1/720x828/ECmQhtdgq3QgTpWW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206663535702016/pu/img/Ou3W9h4-rrsL3d1M.jpg",
+          "local": "2135206686428151854_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2023 年 4 月，埃隆·马斯克带着 2 岁的 Lil X 参加了在迈阿密举行的 POSSIBLE 会议，就在接受采访之前，Lil X 接管了舞台上的巨型“O”。\n\n当播音员叫他出局时，Elon 蹲下来，拉着他的手，带他穿过舞台，来到 https://t.co/aka2REcBhP"
+    },
+    {
+      "text": "RT @muskonomy: BREAKING: Trump says we have to thank Elon Musk, a spectacular and great man, for the SpaceX gift\n\nHe said Elon Musk and Spa…",
+      "link": "https://x.com/teslaownersSV/status/2135178388214350253",
+      "date": "Tue Dec 22 00:59:32 +0000 2026",
+      "tweet_id": "2135178388214350253",
+      "ctx_done": 1,
+      "text_zh": "RT @muskonomy：突发新闻：特朗普说我们必须感谢埃隆·马斯克（Elon Musk），他是一位了不起的伟人，为 SpaceX 提供了礼物\n\n他说埃隆·马斯克和斯帕……"
+    },
+    {
+      "text": "BREAKING: Trump says we have to thank Elon Musk, a spectacular and great man, for the SpaceX gift\n\nHe said Elon Musk and SpaceX donated 2 shares of the company to every active Trump Account. https://t.co/NSOcYJzhAA",
+      "link": "https://x.com/muskonomy/status/2135175708540621087",
+      "date": "Tue Dec 22 00:48:53 +0000 2026",
+      "tweet_id": "2135175708540621087",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135175614529466368/vid/avc1/1920x1080/iKWqc3Erqvihq_hm.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135175614529466368/img/yVAgGOm88m1S0Qx3.jpg",
+          "local": "2135175708540621087_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135175614529466368/vid/avc1/1920x1080/iKWqc3Erqvihq_hm.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135175614529466368/img/yVAgGOm88m1S0Qx3.jpg",
+          "local": "2135175708540621087_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：特朗普表示，我们必须感谢埃隆·马斯克 (Elon Musk)，他是一位了不起的伟人，为 SpaceX 提供了礼物\n\n他表示，埃隆·马斯克和 SpaceX 向每个活跃的特朗普账户捐赠了 2 股该公司股票。 https://t.co/NSocYJzhAA"
+    },
+    {
+      "text": "Inside SpaceX's Bastrop, Texas factory, where Starlink builds its user terminals and where its future SI satellites will be made.\n\nVideo: SpaceX https://t.co/p1oGdQvYcZ",
+      "link": "https://x.com/teslaownersSV/status/2135168813620469914",
+      "date": "Tue Dec 22 00:21:29 +0000 2026",
+      "tweet_id": "2135168813620469914",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168760730300416/pu/vid/avc1/1280x720/TR1oxCmMA5G7IBZ5.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168760730300416/pu/img/SjHb4TEpKvG9jAiH.jpg",
+          "local": "2135168813620469914_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168760730300416/pu/vid/avc1/1280x720/TR1oxCmMA5G7IBZ5.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168760730300416/pu/img/SjHb4TEpKvG9jAiH.jpg",
+          "local": "2135168813620469914_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "SpaceX 位于德克萨斯州巴斯特罗普的工厂内部，Starlink 在那里建造用户终端，未来的 SI 卫星也将在这里生产。\n\n视频：SpaceX https://t.co/p1oGdQvYcZ"
+    },
+    {
+      "text": "December 21, 1968 and December 21, 2026. Apollo 8 and Starship Flight 16 lift off on the same date, 58 years apart.\n\nVideo: NASA, SpaceX https://t.co/Gct5eNKPht",
+      "link": "https://x.com/teslaownersSV/status/2135168747023245670",
+      "date": "Tue Dec 22 00:21:13 +0000 2026",
+      "tweet_id": "2135168747023245670",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168726974574592/pu/vid/avc1/1280x720/hXrhF177-NGEQ5mW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168726974574592/pu/img/QRWitfj70hCXNBaX.jpg",
+          "local": "2135168747023245670_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168726974574592/pu/vid/avc1/1280x720/hXrhF177-NGEQ5mW.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168726974574592/pu/img/QRWitfj70hCXNBaX.jpg",
+          "local": "2135168747023245670_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "1968 年 12 月 21 日和 2026 年 12 月 21 日。阿波罗 8 号和星舰 16 号航班在同一天升空，相隔 58 年。\n\n视频：NASA、SpaceX https://t.co/Gct5eNKPht"
+    },
+    {
+      "text": "Slow motion of Super Heavy Booster 23 coming down into the tower arms and being caught on Starship Flight 16.\n\nVideo: SpaceX https://t.co/QYbIcMYXJF",
+      "link": "https://x.com/teslaownersSV/status/2135168717403111927",
+      "date": "Tue Dec 22 00:21:06 +0000 2026",
+      "tweet_id": "2135168717403111927",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168698176438272/pu/vid/avc1/1280x720/GluShZn-7B-OI1ef.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168698176438272/pu/img/Q2tUibZoxuNc6J76.jpg",
+          "local": "2135168717403111927_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168698176438272/pu/vid/avc1/1280x720/GluShZn-7B-OI1ef.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168698176438272/pu/img/Q2tUibZoxuNc6J76.jpg",
+          "local": "2135168717403111927_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "超重型助推器 23 落入塔臂并被星舰 16 号航班抓住的慢镜头。\n\n视频：SpaceX https://t.co/QYbIcMYXJF"
+    },
+    {
+      "text": "Sped-up view of Starship Flight 16 deploying its 24 Starlink V3 satellites from the payload bay, ending with deployment complete in orbit.\n\nVideo: SpaceX https://t.co/0Db75TuRtK",
+      "link": "https://x.com/teslaownersSV/status/2135168686524670305",
+      "date": "Tue Dec 22 00:20:59 +0000 2026",
+      "tweet_id": "2135168686524670305",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168648826302465/pu/vid/avc1/1280x720/IOa1ymKQDNzpfjYT.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168648826302465/pu/img/NH3Ff98py6qZ80iL.jpg",
+          "local": "2135168686524670305_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2135168648826302465/pu/vid/avc1/1280x720/IOa1ymKQDNzpfjYT.mp4?tag=12",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168648826302465/pu/img/NH3Ff98py6qZ80iL.jpg",
+          "local": "2135168686524670305_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Starship Flight 16 从有效载荷舱部署 24 颗 Starlink V3 卫星的加速视图，最终在轨道上完成部署。\n\n视频：SpaceX https://t.co/0Db75TuRtK"
+    },
+    {
+      "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
+      "link": "https://x.com/elonmusk/status/2135148038163190229",
+      "date": "Mon Dec 21 22:58:56 +0000 2026",
+      "tweet_id": "2135148038163190229",
+      "ctx_done": 1,
+      "text_zh": "捕捉星舰及其助推器之所以如此重要，是因为完全可重复使用性是人类成为多行星物种所必需的根本性突破"
+    },
+    {
+      "text": "It's been a real pleasure bringing Diana (@Diana99) onto the Tesla Owners Florida Board of Directors.\n\nDiana moved to Tampa from Colorado, where she served as President of the Denver Tesla Club and helped organize the unforgettable Tesla light show atop Pikes Peak. https://t.co/r499f2huGT",
+      "link": "https://x.com/TeslaOwnersFL/status/2135143577474711707",
+      "date": "Mon Dec 21 22:41:12 +0000 2026",
+      "tweet_id": "2135143577474711707",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=large",
+          "local": "2135143577474711707_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=large",
+          "local": "2135143577474711707_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "TeslaOwnersFL",
+        "text": "She brings great energy, real leadership experience, and a genuine love for bringing Tesla owners together. I'm super excited for the future of the club with her on the board and can't wait to see where we go together in 2027.",
+        "text_zh": "她带来了巨大的能量、真正的领导经验以及将特斯拉车主聚集在一起的真诚热爱。我对她加入董事会后俱乐部的未来感到非常兴奋，迫不及待地想看看 2027 年我们将一起走向何方。"
+      },
+      "ctx_done": 1,
+      "text_zh": "很高兴将戴安娜 (@Diana99) 引入特斯拉车主佛罗里达州董事会。\n\n戴安娜从科罗拉多州搬到坦帕，在那里她担任丹佛特斯拉俱乐部主席，并帮助组织了派克峰山顶令人难忘的特斯拉灯光秀。 https://t.co/r499f2huGT"
+    },
     {
       "text": "Starship Flight 16 views from orbit, with Ship 43 flying above Earth.\n\nVideo: SpaceX https://t.co/6x29EsCUC3",
       "link": "https://x.com/teslaownersSV/status/2135138473837240612",
@@ -3618,465 +4069,6 @@
       "tweet_id": "2133044273943896485",
       "ctx_done": 1,
       "text_zh": "RT @teslaownersSV：FSD 15.1.2 加上假期更新就在这里。第二天早上，我在雾里和小雨中开着 Cyber​​truck 出去玩了整整……"
-    },
-    {
-      "text": "FSD 15.1.2 plus the holiday update is here. I took the Cybertruck out the next morning in fog and light rain for a full drive through downtown Los Gatos.\n\nGrok planned a 20 minute loop, and FSD handled Old Town, three way stops, pedestrians, a semi in the road and a park ranger https://t.co/jowrAni0ri",
-      "link": "https://x.com/teslaownersSV/status/2133040173265092833",
-      "date": "Wed Dec 16 03:23:01 +0000 2026",
-      "tweet_id": "2133040173265092833",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2133037074924326913/vid/avc1/2560x1440/dcsTUO-uWoVaTNRM.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133037074924326913/img/0PWrTNuAgBqSlnX5.jpg",
-          "local": "2133040173265092833_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2133037074924326913/vid/avc1/2560x1440/dcsTUO-uWoVaTNRM.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133037074924326913/img/0PWrTNuAgBqSlnX5.jpg",
-          "local": "2133040173265092833_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "FSD 15.1.2 加假期更新就在这里。第二天早上，我在雾和小雨中开着赛博卡车出发，穿过洛斯加托斯市中心。\n\nGrok 计划了 20 分钟的环路，FSD 负责处理老城区、三路停靠站、行人、路上的半挂车和公园管理员 https://t.co/jowrAni0ri"
-    },
-    {
-      "text": "Elon Musk in 2022, delivering the first production Tesla Semi five years after unveiling it.\n\nBill Gates had said electric vehicles would \"probably never be a practical solution\" for 18-wheelers. Elon says that when Gates visited him at Giga Texas, Gates told him a long-range https://t.co/jYOsSgNgnC",
-      "link": "https://x.com/teslaownersSV/status/2133035420988461209",
-      "date": "Wed Dec 16 03:04:08 +0000 2026",
-      "tweet_id": "2133035420988461209",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2133035390797811712/pu/vid/avc1/1280x720/i51BC5_SZEyWQAMt.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133035390797811712/pu/img/uCrdD9yeai8n3x4t.jpg",
-          "local": "2133035420988461209_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2133035390797811712/pu/vid/avc1/1280x720/i51BC5_SZEyWQAMt.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133035390797811712/pu/img/uCrdD9yeai8n3x4t.jpg",
-          "local": "2133035420988461209_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 将于 2022 年交付第一辆量产版 Tesla Semi，距离发布五年后。\n\n比尔·盖茨曾表示，电动汽车“可能永远不会成为 18 轮汽车的实际解决方案”。埃隆说，当盖茨在 Giga Texas 拜访他时，盖茨告诉他一个远程 https://t.co/jYOsSgNgnC"
-    },
-    {
-      "text": "On this day in 2025: Elon Musk became the first person ever worth $600 billion, after a SpaceX share sale valued the company at $800 billion. At the time, no one else had ever been worth even $500 billion.\n\nIn June, SpaceX went public and he became the world's first trillionaire. https://t.co/1zie3hWfEj",
-      "link": "https://x.com/teslaownersSV/status/2133032363026235815",
-      "date": "Wed Dec 16 02:51:59 +0000 2026",
-      "tweet_id": "2133032363026235815",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2133032335800930304/pu/vid/avc1/1280x720/tMWGMkljJSaFyHLZ.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133032335800930304/pu/img/cGGAzCS1QeB7Q-Me.jpg",
-          "local": "2133032363026235815_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2133032335800930304/pu/vid/avc1/1280x720/tMWGMkljJSaFyHLZ.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133032335800930304/pu/img/cGGAzCS1QeB7Q-Me.jpg",
-          "local": "2133032363026235815_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2025 年的今天：埃隆·马斯克 (Elon Musk) 成为有史以来身家达到 6000 亿美元的第一人，此前 SpaceX 的股票出售使该公司估值达到 8000 亿美元。当时，没有人身价达到过 5000 亿美元。\n\n6月，SpaceX上市，他成为世界上第一位万亿富翁。 https://t.co/1zie3hWfEj"
-    },
-    {
-      "text": "RT @TeslaClubAT: Came in right before christmas 😍🔔 https://t.co/i6ozp0Z3uw",
-      "link": "https://x.com/teslaownersSV/status/2133003500439355615",
-      "date": "Wed Dec 16 00:57:18 +0000 2026",
-      "tweet_id": "2133003500439355615",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132928418769412096/vid/avc1/576x1024/VXAkoKWiPlv6jxCX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132928418769412096/img/NlSyZ3Tbw8-weVaW.jpg",
-          "local": "2133003500439355615_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132928418769412096/vid/avc1/576x1024/VXAkoKWiPlv6jxCX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132928418769412096/img/NlSyZ3Tbw8-weVaW.jpg",
-          "local": "2133003500439355615_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @TeslaClubAT：圣诞节前就来了😍🔔 https://t.co/i6ozp0Z3uw"
-    },
-    {
-      "text": "Elon Musk in 2010, answering reader questions for TIME, weeks after the first Falcon 9 reached orbit.\n\nTesla was only selling the Roadster. SpaceX had never landed a rocket.\n\nHe said a majority of new cars would be pure electric within 20 years, and that SpaceX would not be a https://t.co/Y6gRBe7pGB",
-      "link": "https://x.com/teslaownersSV/status/2132999922354110929",
-      "date": "Wed Dec 16 00:43:05 +0000 2026",
-      "tweet_id": "2132999922354110929",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132999782570586112/vid/avc1/1920x1080/sQai2uuKbmLqQaQD.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132999782570586112/img/XhHzQyPIo6ZRIch7.jpg",
-          "local": "2132999922354110929_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132999782570586112/vid/avc1/1920x1080/sQai2uuKbmLqQaQD.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132999782570586112/img/XhHzQyPIo6ZRIch7.jpg",
-          "local": "2132999922354110929_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2010 年，第一架猎鹰 9 号发射器进入轨道几周后，埃隆·马斯克回答《时代》杂志的读者问题。\n\n特斯拉只销售 Roadster。 SpaceX 从未实现过火箭着陆。\n\n他表示，20 年内大多数新车将是纯电动的，而 SpaceX 不会成为一家 https://t.co/Y6gRBe7pGB"
-    },
-    {
-      "text": "With FSD v15 I bring my whole Grok @bot army on my drive. I’ve never been so efficient. It’s an absolute game changer. https://t.co/rsjnPU8Adq",
-      "link": "https://x.com/teslaownersSV/status/2132996505959321742",
-      "date": "Wed Dec 16 00:29:30 +0000 2026",
-      "tweet_id": "2132996505959321742",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132996026990825472/vid/avc1/2160x3840/bQA-ddZAS8Cjk5-O.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132996026990825472/img/LyNijx004xvItXoC.jpg",
-          "local": "2132996505959321742_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132996026990825472/vid/avc1/2160x3840/bQA-ddZAS8Cjk5-O.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132996026990825472/img/LyNijx004xvItXoC.jpg",
-          "local": "2132996505959321742_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "借助 FSD v15，我将我的整个 Grok @bot 军队带到了我的驱动器上。我从来没有这么高效过。这绝对是游戏规则的改变者。 https://t.co/rsjnPU8Adq"
-    },
-    {
-      "text": "Alex used to build with his hands. After a spinal cord injury, he now builds using only his thoughts with his Neuralink implant.\n\nVideo: @neuralink https://t.co/KjznLrJFqF",
-      "link": "https://x.com/teslaownersSV/status/2132994985603612901",
-      "date": "Wed Dec 16 00:23:28 +0000 2026",
-      "tweet_id": "2132994985603612901",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2132994913444810752/pu/vid/avc1/1280x720/YiKWQkqRu1W6jXK7.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2132994913444810752/pu/img/GYTEyh46Rv-vuxBF.jpg",
-          "local": "2132994985603612901_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2132994913444810752/pu/vid/avc1/1280x720/YiKWQkqRu1W6jXK7.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2132994913444810752/pu/img/GYTEyh46Rv-vuxBF.jpg",
-          "local": "2132994985603612901_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "亚历克斯过去常常用手建造。脊髓损伤后，他现在只能用自己的想法通过 Neuralink 植入物进行建造。\n\n视频：@neuralink https://t.co/KjznLrJFqF"
-    },
-    {
-      "text": "Elon hopes to start distributing SpaceX shares to kids in America this week.\n\n\"Important to give kids a stake in the future.\" https://t.co/QlO1cJbhto",
-      "link": "https://x.com/teslaownersSV/status/2132994015062561096",
-      "date": "Wed Dec 16 00:19:36 +0000 2026",
-      "tweet_id": "2132994015062561096",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZnqwLGXAAArlW5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZnqwLGXAAArlW5.jpg?format=jpg&name=large",
-          "local": "2132994015062561096_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZnqwLGXAAArlW5.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZnqwLGXAAArlW5.jpg?format=jpg&name=large",
-          "local": "2132994015062561096_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "elonmusk",
-        "text": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!\n\nhttps://t.co/imnop8x2Mr",
-        "text_zh": "希望本周开始向美国的孩子们分发@SpaceX 的股票。 \n\n请务必尽快为您的孩子报名！\n\nhttps://t.co/imnop8x2Mr"
-      },
-      "ctx_done": 1,
-      "text_zh": "埃隆希望本周开始向美国的孩子们分发 SpaceX 股票。\n\n“让孩子们拥有未来的股份很重要。” https://t.co/QlO1cJbhto"
-    },
-    {
-      "text": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!\n\nhttps://t.co/imnop8x2Mr",
-      "link": "https://x.com/elonmusk/status/2132973758302548014",
-      "date": "Tue Dec 15 22:59:07 +0000 2026",
-      "tweet_id": "2132973758302548014",
-      "ctx_done": 1,
-      "text_zh": "希望本周开始向美国的孩子们分发@SpaceX 的股票。 \n\n请务必尽快为您的孩子报名！\n\nhttps://t.co/imnop8x2Mr"
-    },
-    {
-      "text": "JUST IN: The FAA has approved Starship Flight 16.\nSpaceX is targeting Sunday, December 20, and plans to catch both the Super Heavy booster and the ship for the first time.\nVideo: @SpaceX https://t.co/OgF9r1GYgD",
-      "link": "https://x.com/teslaownersSV/status/2132948745868513664",
-      "date": "Tue Dec 15 21:19:43 +0000 2026",
-      "tweet_id": "2132948745868513664",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132948695519985665/vid/avc1/1920x1080/NzYhoFvGkT4bhJP2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132948695519985665/img/nkLJpd0aVgS6ZR3y.jpg",
-          "local": "2132948745868513664_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132948695519985665/vid/avc1/1920x1080/NzYhoFvGkT4bhJP2.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132948695519985665/img/nkLJpd0aVgS6ZR3y.jpg",
-          "local": "2132948745868513664_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：美国联邦航空局 (FAA) 已批准星舰 16 号航班。\nSpaceX 的目标是 12 月 20 日星期日，并计划首次捕获超重型助推器和飞船。\n视频：@SpaceX https://t.co/OgF9r1GYgD"
-    },
-    {
-      "text": "Cybertruck stops for Cat. The cat actually had no idea which way it was gonna go and FSDV 15 waited for it.🐈‍⬛ https://t.co/pK8evLOQ3U",
-      "link": "https://x.com/teslaownersSV/status/2132945499313627341",
-      "date": "Tue Dec 15 21:06:49 +0000 2026",
-      "tweet_id": "2132945499313627341",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132945402198683649/vid/avc1/1080x1920/KxQ0tu948pC2CxH1.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132945402198683649/img/vDYNHif37iSu2RtS.jpg",
-          "local": "2132945499313627341_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132945402198683649/vid/avc1/1080x1920/KxQ0tu948pC2CxH1.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132945402198683649/img/vDYNHif37iSu2RtS.jpg",
-          "local": "2132945499313627341_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Cyber​​truck 为 Cat 停下来。这只猫实际上不知道它要走哪条路，FSDV 15 等待着它。🐈‍⬛ https://t.co/pK8evLOQ3U"
-    },
-    {
-      "text": "Omg FSD in the holiday season is heaven sent I swear 🙏🏼😵‍💫 just sit back relax. Traffic no longer stresses me out. Which in the holiday season to be less stressed is highly needed 😂🤣",
-      "link": "https://x.com/LaceyPresley/status/2132943065232941449",
-      "date": "Tue Dec 15 20:57:09 +0000 2026",
-      "tweet_id": "2132943065232941449",
-      "ctx_done": 1,
-      "text_zh": "天哪，假期里的 FSD 真是天赐之物，我发誓🙏🏼😵‍💫，坐下来放松一下。交通不再给我带来压力。在假期里减轻压力是非常需要的😂🤣"
-    },
-    {
-      "text": "Came in right before christmas 😍🔔 https://t.co/i6ozp0Z3uw",
-      "link": "https://x.com/TeslaClubAT/status/2132928434468958427",
-      "date": "Tue Dec 15 19:59:01 +0000 2026",
-      "tweet_id": "2132928434468958427",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132928418769412096/vid/avc1/576x1024/VXAkoKWiPlv6jxCX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132928418769412096/img/NlSyZ3Tbw8-weVaW.jpg",
-          "local": "2132928434468958427_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZmvGJ2W8AACF0F.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZmvGJ2W8AACF0F.jpg?format=jpg&name=large",
-          "local": "2132928434468958427_1.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132928418769412096/vid/avc1/576x1024/VXAkoKWiPlv6jxCX.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132928418769412096/img/NlSyZ3Tbw8-weVaW.jpg",
-          "local": "2132928434468958427_2.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZmvGJ2W8AACF0F.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZmvGJ2W8AACF0F.jpg?format=jpg&name=large",
-          "local": "2132928434468958427_3.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "圣诞节前就来了😍🔔 https://t.co/i6ozp0Z3uw"
-    },
-    {
-      "text": "https://t.co/yflMw6TTg5",
-      "link": "https://x.com/teslaownersSV/status/2132926320321663377",
-      "date": "Tue Dec 15 19:50:37 +0000 2026",
-      "tweet_id": "2132926320321663377",
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "https://t.co/yflMw6TTg5"
-    },
-    {
-      "text": "kinda crazy..\n\nhow does the public simultaneously think we're in an AI bubble.. that's about to pop.. yet AI stocks are pretty much all at an ATH ??\n\nthe math ain't mathin' https://t.co/RQiTankkTX",
-      "link": "https://x.com/teslaownersSV/status/2132926317993607669",
-      "date": "Tue Dec 15 19:50:36 +0000 2026",
-      "tweet_id": "2132926317993607669",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZmsqBfXcAEDJzd.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZmsqBfXcAEDJzd.jpg?format=jpg&name=large",
-          "local": "2132926317993607669_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZmsqBfXcAEDJzd.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZmsqBfXcAEDJzd.jpg?format=jpg&name=large",
-          "local": "2132926317993607669_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "有点疯狂..\n\n公众如何同时认为我们正处于人工智能泡沫之中……泡沫即将破裂……但人工智能股票几乎都处于最高水平？\n\n数学不是数学 https://t.co/RQiTankkTX"
-    },
-    {
-      "text": "Hey @mehul 👀\n\nDoes this look pretty close to what we'll get from the @maticrobots ? https://t.co/GvyKqczEUw",
-      "link": "https://x.com/teslaownersSV/status/2132923323327947007",
-      "date": "Tue Dec 15 19:38:42 +0000 2026",
-      "tweet_id": "2132923323327947007",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132922972587368448/vid/avc1/1280x704/pYSO3DL8cs83__2-.mp4?tag=25",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132922972587368448/img/opVKBYWSOsYgzKJl.jpg",
-          "local": "2132923323327947007_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132922972587368448/vid/avc1/1280x704/pYSO3DL8cs83__2-.mp4?tag=25",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132922972587368448/img/opVKBYWSOsYgzKJl.jpg",
-          "local": "2132923323327947007_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "嘿@mehul👀\n\n这看起来与我们从 @maticrobots 得到的非常接近吗？ https://t.co/GvyKqczEUw"
-    },
-    {
-      "text": "RT @maticrobots: We're excited to announce Tiptoe mode.\n\nMatic now moves quietly while you sleep. https://t.co/4tBsGhlTMs",
-      "link": "https://x.com/teslaownersSV/status/2132921960732717322",
-      "date": "Tue Dec 15 19:33:17 +0000 2026",
-      "tweet_id": "2132921960732717322",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132688691412045825/vid/avc1/1920x1080/_hh6O3Yj8u1xkUYc.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZjVELqbMAAQBUS.jpg",
-          "local": "2132921960732717322_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132688691412045825/vid/avc1/1920x1080/_hh6O3Yj8u1xkUYc.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZjVELqbMAAQBUS.jpg",
-          "local": "2132921960732717322_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @maticrobots：我们很高兴宣布踮脚模式。\n\nMatic 现在可以在您睡觉时安静地移动。 https://t.co/4tBsGhlTMs"
-    },
-    {
-      "text": "Tesla FSD passed in the EU today. Member states voted to approve it, the Commission formalizes it in January, and rollout starts after that. \n\nIn Europe it's called Tesla Assisted Driving, capped at 10% over the limit, HW4 and newer. https://t.co/21HN7AvtHO",
-      "link": "https://x.com/teslaownersSV/status/2132894482425430498",
-      "date": "Tue Dec 15 17:44:06 +0000 2026",
-      "tweet_id": "2132894482425430498",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132894356814405632/vid/avc1/1080x1920/TZzLQLUj9A-p7Ugl.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132894356814405632/img/4ot5I_X0omwgGvEo.jpg",
-          "local": "2132894482425430498_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132894356814405632/vid/avc1/1080x1920/TZzLQLUj9A-p7Ugl.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132894356814405632/img/4ot5I_X0omwgGvEo.jpg",
-          "local": "2132894482425430498_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslaeurope",
-        "text": "EU countries have voted to approve Assisted Driving across the continent 🇪🇺",
-        "text_zh": "欧盟国家已投票批准整个大陆的辅助驾驶🇪🇺"
-      },
-      "ctx_done": 1,
-      "text_zh": "特斯拉 FSD 今天在欧盟获得通过。成员国投票批准该计划，委员会于一月份将其正式确定，然后开始推出。 \n\n在欧洲，它被称为 Tesla 辅助驾驶，上限为 HW4 及更新版本的限制 10%。 https://t.co/21HN7AvtHO"
-    },
-    {
-      "text": "We're excited to announce Tiptoe mode.\n\nMatic now moves quietly while you sleep. https://t.co/4tBsGhlTMs",
-      "link": "https://x.com/maticrobots/status/2132883635166736699",
-      "date": "Tue Dec 15 17:01:00 +0000 2026",
-      "tweet_id": "2132883635166736699",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132688691412045825/vid/avc1/1920x1080/_hh6O3Yj8u1xkUYc.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZjVELqbMAAQBUS.jpg",
-          "local": "2132883635166736699_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132688691412045825/vid/avc1/1920x1080/_hh6O3Yj8u1xkUYc.mp4",
-          "thumb": "https://pbs.twimg.com/media/HZjVELqbMAAQBUS.jpg",
-          "local": "2132883635166736699_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我们很高兴宣布推出踮脚模式。\n\nMatic 现在可以在您睡觉时安静地移动。 https://t.co/4tBsGhlTMs"
-    },
-    {
-      "text": "RT @teslaownersSV: FSD v15.1.1 plus the holiday update is a massive leap for Tesla FSD.\n\nI took my Cybertruck on a full drive around Fremon…",
-      "link": "https://x.com/teslaownersSV/status/2132862502853918946",
-      "date": "Tue Dec 15 15:37:02 +0000 2026",
-      "tweet_id": "2132862502853918946",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：FSD v15.1.1 加上假期更新对于特斯拉 FSD 来说是一个巨大的飞跃。\n\n我开着我的 Cyber​​truck 绕着弗里蒙兜了一圈……"
-    },
-    {
-      "text": "RT @nursedanakay: Our son passed his driving exam!!! 🙌 🎉\n\nHe was originally planning to take it in the Model 3, but after chatting with the…",
-      "link": "https://x.com/teslaownersSV/status/2132856547965628532",
-      "date": "Tue Dec 15 15:13:22 +0000 2026",
-      "tweet_id": "2132856547965628532",
-      "ctx_done": 1,
-      "text_zh": "RT @nursedanakay：我们的儿子通过了驾驶考试！ 🙌🎉\n\n他本来打算把它装在 Model 3 上，但在与…"
-    },
-    {
-      "text": "Tesla’s Assisted Driving system has received approval from EU member states for use across all 27 countries, following a qualified majority vote.\n\nThe system, previously branded FSD Supervised, will roll out after the European Commission publishes its formal approval.\nIt enables https://t.co/3PFoppQ9mU",
-      "link": "https://x.com/teslaownersSV/status/2132837140459610405",
-      "date": "Tue Dec 15 13:56:15 +0000 2026",
-      "tweet_id": "2132837140459610405",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZlcChJbcAA5XEZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZlcChJbcAA5XEZ.jpg?format=jpg&name=large",
-          "local": "2132837140459610405_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HZlcChJbcAA5XEZ.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HZlcChJbcAA5XEZ.jpg?format=jpg&name=large",
-          "local": "2132837140459610405_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "经过合格多数投票后，特斯拉的辅助驾驶系统已获得欧盟成员国的批准，可在所有 27 个国家/地区使用。\n\n该系统之前被称为 FSD Supervised，将在欧盟委员会正式批准后推出。\n它启用 https://t.co/3PFoppQ9mU"
-    },
-    {
-      "text": "Our son passed his driving exam!!! 🙌 🎉\n\nHe was originally planning to take it in the Model 3, but after chatting with the instructor, we found out he loved the Cybertruck and had never actually been in one. So, we made a last-minute switch, and our son took his driving test in https://t.co/K4hj4gzVbY",
-      "link": "https://x.com/nursedanakay/status/2132808376690077842",
-      "date": "Tue Dec 15 12:01:57 +0000 2026",
-      "tweet_id": "2132808376690077842",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132808253666885632/vid/avc1/1080x1920/QtvY5l9yHAYeZgwf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132808253666885632/img/z2MiB5LuKNCriFcQ.jpg",
-          "local": "2132808376690077842_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132808253666885632/vid/avc1/1080x1920/QtvY5l9yHAYeZgwf.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132808253666885632/img/z2MiB5LuKNCriFcQ.jpg",
-          "local": "2132808376690077842_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "我们的儿子通过了驾驶考试！ 🙌🎉\n\n他原本打算驾驶 Model 3，但在与教练聊天后，我们发现他很喜欢 Cybertruck，但从未真正驾驶过。所以，我们在最后一刻做出了改变，我们的儿子在 https://t.co/K4hj4gzVbY 参加了驾驶考试"
     }
   ]
 }
