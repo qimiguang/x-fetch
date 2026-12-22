@@ -1,8 +1,30 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-22T16:53:20Z",
-  "count": 1,
+  "updated_at": "2026-12-22T23:07:16Z",
+  "count": 2,
   "tweets": [
+    {
+      "text": "BREAKING: For the first time in history, @SpaceX has just caught both the Starship booster and upper stage, achieving the Holy Grail of rocketry: recovering an entire orbital launch vehicle!\n\nThis is one of the greatest achievements in human history, as it opens the door to https://t.co/sA02VAIvIS",
+      "link": "https://x.com/SawyerMerritt/status/2135461907268243866",
+      "date": "Tue Dec 22 19:46:08 +0000 2026",
+      "tweet_id": "2135461907268243866",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135461851731279872/vid/avc1/1892x1070/DQ6JODSuWUZftEEi.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135461851731279872/img/jXOmcinsFkmmwoBo.jpg",
+          "local": "2135461907268243866_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135461851731279872/vid/avc1/1892x1070/DQ6JODSuWUZftEEi.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135461851731279872/img/jXOmcinsFkmmwoBo.jpg",
+          "local": "2135461907268243866_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：历史上第一次，@SpaceX 刚刚捕获了星舰助推器和上级，实现了火箭技术的圣杯：回收整个轨道运载火箭！\n\n这是人类历史上最伟大的成就之一，因为它打开了通往 https://t.co/sA02VAIvIS 的大门"
+    },
     {
       "text": "Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc.\n\nOverall, V15.1.1 feels polished and confident in my initial drive. https://t.co/Ztbsbo1xDr",
       "link": "https://x.com/SawyerMerritt/status/2132305805550506361",
