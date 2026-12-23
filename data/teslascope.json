@@ -1,8 +1,29 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-23T13:31:44Z",
-  "count": 8,
+  "updated_at": "2026-12-23T20:32:22Z",
+  "count": 10,
   "tweets": [
+    {
+      "text": "Model S and X with AI4 are now receiving Tesla’s Full Self-Driving V15, Reality View, and the Holiday Update for the very first time.\n\nWe’ll be monitoring the continued rollout closely, as always!",
+      "link": "https://x.com/teslascope/status/2135646053164814517",
+      "date": "Wed Dec 23 07:57:52 +0000 2026",
+      "tweet_id": "2135646053164814517",
+      "quoted": {
+        "user": "teslascope",
+        "text": "We noticed a new Tesla software update 2026.44.25.12 on Cybertruck AWD (2024) in Arizona, United States. View the rollout of this update here: https://t.co/IvxjBem2iu",
+        "text_zh": "我们注意到美国亚利桑那州 Cyber​​truck AWD (2024) 上有新的特斯拉软件更新 2026.44.25.12。在此处查看此更新的推出：https://t.co/IvxjBem2iu"
+      },
+      "ctx_done": 1,
+      "text_zh": "配备 AI4 的 Model S 和 X 现已首次接收 Tesla 全自动驾驶 V15、现实视图和假日更新。\n\n我们将一如既往地密切关注后续的推出！"
+    },
+    {
+      "text": "We noticed a new Tesla software update 2026.44.25.12 on Cybertruck AWD (2024) in Arizona, United States. View the rollout of this update here: https://t.co/IvxjBem2iu",
+      "link": "https://x.com/teslascope/status/2135639837759721702",
+      "date": "Wed Dec 23 07:33:10 +0000 2026",
+      "tweet_id": "2135639837759721702",
+      "ctx_done": 1,
+      "text_zh": "我们注意到美国亚利桑那州 Cyber​​truck AWD (2024) 上有新的特斯拉软件更新 2026.44.25.12。在此处查看此更新的推出：https://t.co/IvxjBem2iu"
+    },
     {
       "text": "This initial deployment of Full Self-Driving V15.1.1 + the Holiday Update is only available on Model Y in North America at this time. All other models remain excluded as with prior V15 builds.\n\nSo why don't we include this information in the initial update detection?\n\nWhen Tesla",
       "link": "https://x.com/teslascope/status/2132278976915882463",

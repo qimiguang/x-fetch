@@ -1,8 +1,30 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-23T13:37:24Z",
-  "count": 2,
+  "updated_at": "2026-12-23T20:33:02Z",
+  "count": 3,
   "tweets": [
+    {
+      "text": "BREAKING: Tesla has just officially begun delivering Cybercabs to customers in Austin, marking the world’s first deliveries of fully autonomous cars with no steering wheels or pedals for personal use!\n\n• Cybercab price: $29,990\n• $299/month autonomy subscription required.\n\nThe",
+      "link": "https://x.com/SawyerMerritt/status/2135782468422980040",
+      "date": "Wed Dec 23 16:59:56 +0000 2026",
+      "tweet_id": "2135782468422980040",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+          "local": "2135782468422980040_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
+          "local": "2135782468422980040_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：特斯拉刚刚正式开始向奥斯汀的客户提供 Cyber​​cabs，这是世界上第一批没有方向盘或踏板的个人使用的全自动驾驶汽车！\n\n• Cybercab价格：29,990美元\n• 需要299 美元/月的自主订阅。\n\n这"
+    },
     {
       "text": "BREAKING: For the first time in history, @SpaceX has just caught both the Starship booster and upper stage, achieving the Holy Grail of rocketry: recovering an entire orbital launch vehicle!\n\nThis is one of the greatest achievements in human history, as it opens the door to https://t.co/sA02VAIvIS",
       "link": "https://x.com/SawyerMerritt/status/2135461907268243866",
