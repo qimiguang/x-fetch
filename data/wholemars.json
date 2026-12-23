@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-23T05:45:58Z",
+  "updated_at": "2026-12-23T13:37:24Z",
   "count": 19,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.6 is now rolling out to Model S and X for the first time!\n\nHere are my first impressions on my Model Y. https://t.co/vIHJ5w6i7V",
+      "link": "https://x.com/wholemars/status/2135682621934022975",
+      "date": "Wed Dec 23 10:23:10 +0000 2026",
+      "tweet_id": "2135682621934022975",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135681072331739136/vid/avc1/3840x2160/uVxn-eQ9ejQwJUW0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135681072331739136/img/iGJsosgLkxVnSlXJ.jpg",
+          "local": "2135682621934022975_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135681072331739136/vid/avc1/3840x2160/uVxn-eQ9ejQwJUW0.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135681072331739136/img/iGJsosgLkxVnSlXJ.jpg",
+          "local": "2135682621934022975_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla 自动驾驶 15.1.6 现已首次在 Model S 和 X 上推出！\n\n这是我对 Model Y 的第一印象。https://t.co/vIHJ5w6i7V"
+    },
     {
       "text": "Tesla Self-Driving 15.1.3 drives me from Baldwin Hills Scenic Overlook to Beverly Hills on Santa mode https://t.co/9okuTrdcLE",
       "link": "https://x.com/wholemars/status/2134816920260194536",
@@ -403,28 +425,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "特斯拉自动驾驶 15 带我去比佛利山庄，这样我女朋友就可以去她喜欢的这个冷冻酸奶店\n\n这是一款非常优雅、成熟、精致的驾驶者，即使在拥挤的城市中也能如此自然地共存。 https://t.co/CLgPTYbwhz"
-    },
-    {
-      "text": "Tesla Self-Driving 15 first ride with my Dad! \n\nThe new reality view is insane, and it parked perfectly 4/4 times. You guys are going to love this update. https://t.co/l7dPyGUkjP",
-      "link": "https://x.com/wholemars/status/2124351433076318396",
-      "date": "Sun Nov 22 03:57:04 +0000 2026",
-      "tweet_id": "2124351433076318396",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2124347042252431360/vid/avc1/3840x2160/Zx2p5MTJIEmDQ9Sc.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2124347042252431360/img/rS4lvnflR938Ho49.jpg",
-          "local": "2124351433076318396_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2124347042252431360/vid/avc1/3840x2160/Zx2p5MTJIEmDQ9Sc.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2124347042252431360/img/rS4lvnflR938Ho49.jpg",
-          "local": "2124351433076318396_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉自动驾驶 15 第一次和我爸爸一起骑！ \n\n新的现实视图太疯狂了，它完美地停在了 4/4 次。你们一定会喜欢这个更新的。 https://t.co/l7dPyGUkjP"
     }
   ]
 }
