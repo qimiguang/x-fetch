@@ -1,7 +1,7 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-24T10:04:11Z",
-  "count": 10,
+  "updated_at": "2026-12-24T18:36:33Z",
+  "count": 9,
   "tweets": [
     {
       "text": "Model S and X with AI4 are now receiving Tesla’s Full Self-Driving V15, Reality View, and the Holiday Update for the very first time.\n\nWe’ll be monitoring the continued rollout closely, as always!",
@@ -187,14 +187,6 @@
       "tweet_id": "2127883787417850160",
       "ctx_done": 1,
       "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
-    },
-    {
-      "text": "Here's our Full Self-Driving V15 rollout and general information post:\n\n1️⃣ V15.0.1 is only available on 2025 and newer Model Y. No other models have received it at this time.\n\n2️⃣ The Tesla team has collectively communicated a number of improvements planned including a ~35%",
-      "link": "https://x.com/teslascope/status/2124678796091793419",
-      "date": "Mon Nov 23 01:37:54 +0000 2026",
-      "tweet_id": "2124678796091793419",
-      "ctx_done": 1,
-      "text_zh": "以下是我们的全自动驾驶 V15 推出和一般信息帖子：\n\n1️⃣ V15.0.1 仅适用于 2025 年及更新的 Model Y。目前尚未收到其他型号。\n\n2️⃣ Tesla 团队集体传达了一系列改进计划，包括将现实视图的延迟减少约 35%、修复夜间可视化中的紫色雾霾，以及在车辆启用 FSD 时进行更多控制。\n\n目前尚不清楚团队是否打算在额外的波次之前完成部分（或全部）这些改进，或者波次是否会同时进行。\n\n3️⃣ 根据大多数评论者的报告，V15.0.1 上的停车功能得到了极大改善。我们观察到大量在车道上停车的报告和视频，但在 V14 上没有成功。\n\n对于一般停车场来说，停车也更快、更自信，而且停车位选择似乎也得到了改进（但还不是 100% 完美）。\n\n4️⃣ 根据我们自己的观察，我们认为，如果感恩节前没有出现另一波浪潮，那么直到 12 月我们才会看到任何动静，目标是在圣诞节前广泛推出（> 70% 的合格车辆）。"
     }
   ]
 }
