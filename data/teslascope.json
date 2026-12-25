@@ -1,8 +1,54 @@
 {
   "username": "teslascope",
-  "updated_at": "2026-12-25T10:08:05Z",
-  "count": 9,
+  "updated_at": "2026-12-25T18:36:35Z",
+  "count": 10,
   "tweets": [
+    {
+      "text": "Merry Christmas Eve everyone! 🎄\n\nToday, we’ve submitted a preliminary 1.0.0 release to Apple for intended release on the App Store.\n\nThis update includes dozens of refinements for the iPhone Duo, redesigned Drive and Charging views, and improvements to our Deutsch translations. https://t.co/Q75KITRDUg",
+      "link": "https://x.com/teslascope/status/2136266954050834901",
+      "date": "Fri Dec 25 01:05:06 +0000 2026",
+      "tweet_id": "2136266954050834901",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQJbcAAozw_.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQJbcAAozw_.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQKawAAlc2j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQKawAAlc2j.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQLbsAEZi0c.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQLbsAEZi0c.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQJbcAAozw_.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQJbcAAozw_.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_3.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQKawAAlc2j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQKawAAlc2j.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_4.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HaWLeQLbsAEZi0c.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HaWLeQLbsAEZi0c.jpg?format=jpg&name=large",
+          "local": "2136266954050834901_5.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "大家平安夜快乐！ 🎄\n\n今天，我们已向 Apple 提交了初步的 1.0.0 版本，计划在 App Store 上发布。\n\n此更新包括针对 iPhone Duo 的数十项改进、重新设计的驾驶和充电视图以及对德语翻译的改进。 https://t.co/Q75KITRDUg"
+    },
     {
       "text": "Model S and X with AI4 are now receiving Tesla’s Full Self-Driving V15, Reality View, and the Holiday Update for the very first time.\n\nWe’ll be monitoring the continued rollout closely, as always!",
       "link": "https://x.com/teslascope/status/2135646053164814517",
