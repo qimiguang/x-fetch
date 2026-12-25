@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-25T01:24:20Z",
-  "count": 19,
+  "updated_at": "2026-12-25T10:16:26Z",
+  "count": 20,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.1.6 on Mulholland Drive https://t.co/ISCG1ARE7B",
+      "link": "https://x.com/wholemars/status/2136306473135403212",
+      "date": "Fri Dec 25 03:42:08 +0000 2026",
+      "tweet_id": "2136306473135403212",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136305886310400000/vid/avc1/3840x2160/VTISCVEgmZms7Iz2.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136305886310400000/img/u2K6mZFhhOtdBkkA.jpg",
+          "local": "2136306473135403212_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136305886310400000/vid/avc1/3840x2160/VTISCVEgmZms7Iz2.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136305886310400000/img/u2K6mZFhhOtdBkkA.jpg",
+          "local": "2136306473135403212_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "穆赫兰道上的特斯拉自动驾驶 15.1.6 https://t.co/ISCG1ARE7B"
+    },
     {
       "text": "Tesla Self-Driving 15.1.6 is now rolling out to Model S and X for the first time!\n\nHere are my first impressions on my Model Y. https://t.co/vIHJ5w6i7V",
       "link": "https://x.com/wholemars/status/2135682621934022975",
