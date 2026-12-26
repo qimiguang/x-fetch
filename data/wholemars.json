@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-26T01:11:18Z",
-  "count": 20,
+  "updated_at": "2026-12-26T09:39:44Z",
+  "count": 21,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2 lets you start and control self-driving with your voice for the first time! You can also tap in the reality view to tell your car where to go and how to park.\n\nHere are my first impressions of the new software update, rolling out now. https://t.co/qyL0y5U3ad",
+      "link": "https://x.com/wholemars/status/2136669851645358561",
+      "date": "Sat Dec 26 03:46:04 +0000 2026",
+      "tweet_id": "2136669851645358561",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136667615460524032/vid/avc1/3840x2160/x9eIabDwp5J4Fqw5.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136667615460524032/img/NJuNdO6Mw5nqctmj.jpg",
+          "local": "2136669851645358561_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136667615460524032/vid/avc1/3840x2160/x9eIabDwp5J4Fqw5.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136667615460524032/img/NJuNdO6Mw5nqctmj.jpg",
+          "local": "2136669851645358561_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2 让您首次用语音启动和控制自动驾驶！您还可以点击现实视图来告诉您的汽车要去哪里以及如何停车。\n\n以下是我对现已推出的新软件更新的第一印象。 https://t.co/qyL0y5U3ad"
+    },
     {
       "text": "Tesla Self-Driving 15.1.6 on Mulholland Drive https://t.co/ISCG1ARE7B",
       "link": "https://x.com/wholemars/status/2136306473135403212",
