@@ -1,8 +1,30 @@
 {
   "username": "SawyerMerritt",
-  "updated_at": "2026-12-26T09:39:44Z",
-  "count": 3,
+  "updated_at": "2026-12-26T17:45:34Z",
+  "count": 4,
   "tweets": [
+    {
+      "text": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. https://t.co/dbvQjo0R9G",
+      "link": "https://x.com/SawyerMerritt/status/2136759466611589575",
+      "date": "Sat Dec 26 09:42:10 +0000 2026",
+      "tweet_id": "2136759466611589575",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136757323402022912/vid/avc1/3840x2160/S1-hTj5UuqlUPUBy.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg",
+          "local": "2136759466611589575_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136757323402022912/vid/avc1/3840x2160/S1-hTj5UuqlUPUBy.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg",
+          "local": "2136759466611589575_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "这是我今晚在 @Tesla FSD V15.2 上的第一次 18 分钟驾驶。我介绍了一些新功能，包括停车位选择、新的 Grok FSD 导航控制等等。\n\nV15.2是一个很大的升级。有史以来第一次，您的特斯拉现在可以仅通过语音进行自动驾驶和导航。 https://t.co/dbvQjo0R9G"
+    },
     {
       "text": "BREAKING: Tesla has just officially begun delivering Cybercabs to customers in Austin, marking the world’s first deliveries of fully autonomous cars with no steering wheels or pedals for personal use!\n\n• Cybercab price: $29,990\n• $299/month autonomy subscription required.\n\nThe",
       "link": "https://x.com/SawyerMerritt/status/2135782468422980040",
