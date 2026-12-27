@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-27T13:08:01Z",
+  "updated_at": "2026-12-27T19:42:40Z",
   "count": 22,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2 drives me from South Central Los Angeles to the Piñata District https://t.co/IvFMHEOFwx",
+      "link": "https://x.com/wholemars/status/2137243562580594808",
+      "date": "Sun Dec 27 17:45:48 +0000 2026",
+      "tweet_id": "2137243562580594808",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137241298142928896/vid/avc1/3840x2160/5lN-FGtCmqfyhnib.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137241298142928896/img/q4Cany901LMn3epO.jpg",
+          "local": "2137243562580594808_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137241298142928896/vid/avc1/3840x2160/5lN-FGtCmqfyhnib.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137241298142928896/img/q4Cany901LMn3epO.jpg",
+          "local": "2137243562580594808_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2 载我从洛杉矶中南部到皮纳塔区 https://t.co/IvFMHEOFwx"
+    },
     {
       "text": "Can Tesla Self-Driving 15.2 find parking at Silverlake Trader Joe's? I went there today to find out. https://t.co/Gz8JzJBcrR",
       "link": "https://x.com/wholemars/status/2137074074996343129",
@@ -469,28 +491,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "特斯拉自动驾驶 15 带我沿着日落大道前往马尔蒙城堡 https://t.co/9djCjnkLGS"
-    },
-    {
-      "text": "Tesla Self-Driving 15 drove me to Beverly Hills so my girlfriend could go to this frozen yogurt place she likes\n\nIt's a very elegant, sophisticated, and refined driver that coexists so naturally even in a crowded city. https://t.co/CLgPTYbwhz",
-      "link": "https://x.com/wholemars/status/2126002492542509426",
-      "date": "Thu Nov 26 17:17:48 +0000 2026",
-      "tweet_id": "2126002492542509426",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125999185795432448/vid/avc1/3840x2160/c1Oh7aUwcXPc00xt.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125999185795432448/img/YhPPT06JXNlasD4M.jpg",
-          "local": "2126002492542509426_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125999185795432448/vid/avc1/3840x2160/c1Oh7aUwcXPc00xt.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2125999185795432448/img/YhPPT06JXNlasD4M.jpg",
-          "local": "2126002492542509426_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉自动驾驶 15 带我去比佛利山庄，这样我女朋友就可以去她喜欢的这个冷冻酸奶店\n\n这是一款非常优雅、成熟、精致的驾驶者，即使在拥挤的城市中也能如此自然地共存。 https://t.co/CLgPTYbwhz"
     }
   ]
 }
