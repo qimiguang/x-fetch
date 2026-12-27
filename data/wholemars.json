@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-27T05:18:58Z",
-  "count": 21,
+  "updated_at": "2026-12-27T13:08:01Z",
+  "count": 22,
   "tweets": [
+    {
+      "text": "Can Tesla Self-Driving 15.2 find parking at Silverlake Trader Joe's? I went there today to find out. https://t.co/Gz8JzJBcrR",
+      "link": "https://x.com/wholemars/status/2137074074996343129",
+      "date": "Sun Dec 27 06:32:19 +0000 2026",
+      "tweet_id": "2137074074996343129",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137070589957574656/vid/avc1/3840x2160/58BnzhivtZgkopJL.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137070589957574656/img/PMMlYR1FKENIDFzk.jpg",
+          "local": "2137074074996343129_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137070589957574656/vid/avc1/3840x2160/58BnzhivtZgkopJL.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137070589957574656/img/PMMlYR1FKENIDFzk.jpg",
+          "local": "2137074074996343129_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2 可以在 Silverlake Trader Joe's 找到停车位吗？我今天去那里一探究竟。 https://t.co/Gz8JzJBcrR"
+    },
     {
       "text": "Tesla Self-Driving 15.2 lets you start and control self-driving with your voice for the first time! You can also tap in the reality view to tell your car where to go and how to park.\n\nHere are my first impressions of the new software update, rolling out now. https://t.co/qyL0y5U3ad",
       "link": "https://x.com/wholemars/status/2136669851645358561",
