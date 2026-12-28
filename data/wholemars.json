@@ -1,7 +1,7 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-28T11:16:13Z",
-  "count": 22,
+  "updated_at": "2026-12-28T22:25:12Z",
+  "count": 21,
   "tweets": [
     {
       "text": "Tesla Self-Driving 15.2 drives me from South Central Los Angeles to the Piñata District https://t.co/IvFMHEOFwx",
@@ -469,28 +469,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "Tesla 自动驾驶 15 轻松应对今天洛杉矶的暴风雨 https://t.co/06LsVnVMdk"
-    },
-    {
-      "text": "Tesla Self-Driving 15 took me down the Sunset Strip to Chateau Marmont https://t.co/9djCjnkLGS",
-      "link": "https://x.com/wholemars/status/2126363527510184039",
-      "date": "Fri Nov 27 17:12:25 +0000 2026",
-      "tweet_id": "2126363527510184039",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126012502571941888/vid/avc1/3840x2160/x-MyxL64PmPn1Aln.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126012502571941888/img/ld-AalGU4wRV_mYB.jpg",
-          "local": "2126363527510184039_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2126012502571941888/vid/avc1/3840x2160/x-MyxL64PmPn1Aln.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126012502571941888/img/ld-AalGU4wRV_mYB.jpg",
-          "local": "2126363527510184039_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉自动驾驶 15 带我沿着日落大道前往马尔蒙城堡 https://t.co/9djCjnkLGS"
     }
   ]
 }
