@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-29T06:56:16Z",
-  "count": 21,
+  "updated_at": "2026-12-29T17:16:12Z",
+  "count": 22,
   "tweets": [
+    {
+      "text": "In honor of Tesla Self-Driving starting to roll out globally, I invite all new self-driving users around the world to join the @fsd_database / @Carshep self-driving leaderboard. \n\nWe're also lowering prices so everyone can join. $4.99 a month or $49.99 a year to use the full app, https://t.co/NYbysS8Z0g",
+      "link": "https://x.com/wholemars/status/2137750294079713783",
+      "date": "Tue Dec 29 03:19:22 +0000 2026",
+      "tweet_id": "2137750294079713783",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HarJFQVboAA8P93.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HarJFQVboAA8P93.jpg?format=jpg&name=large",
+          "local": "2137750294079713783_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HarJFQVboAA8P93.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HarJFQVboAA8P93.jpg?format=jpg&name=large",
+          "local": "2137750294079713783_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "为了纪念 Tesla 自动驾驶开始在全球推出，我邀请世界各地所有新的自动驾驶用户加入 @fsd_database / @Carshep 自动驾驶排行榜。 \n\n我们还降低了价格，以便每个人都可以加入。使用完整应用程序每月 4.99 美元或每年 49.99 美元，https://t.co/NYbysS8Z0g"
+    },
     {
       "text": "Tesla Self-Driving 15.2 drives me from South Central Los Angeles to the Piñata District https://t.co/IvFMHEOFwx",
       "link": "https://x.com/wholemars/status/2137243562580594808",
