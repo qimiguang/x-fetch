@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-29T23:34:49Z",
-  "count": 22,
+  "updated_at": "2026-12-30T05:49:07Z",
+  "count": 23,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2 is still a little nervous when there are people standing in the middle of the road https://t.co/uIwRl6geJY",
+      "link": "https://x.com/wholemars/status/2138039714280259771",
+      "date": "Tue Dec 29 22:29:25 +0000 2026",
+      "tweet_id": "2138039714280259771",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137979663398088704/vid/avc1/3840x2160/W1aLiZUrZaTQ_yi_.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137979663398088704/img/pi2dmSWx0jHxA0Ej.jpg",
+          "local": "2138039714280259771_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137979663398088704/vid/avc1/3840x2160/W1aLiZUrZaTQ_yi_.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137979663398088704/img/pi2dmSWx0jHxA0Ej.jpg",
+          "local": "2138039714280259771_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2 当有人站在路中间时还是有点紧张 https://t.co/uIwRl6geJY"
+    },
     {
       "text": "In honor of Tesla Self-Driving starting to roll out globally, I invite all new self-driving users around the world to join the @fsd_database / @Carshep self-driving leaderboard. \n\nWe're also lowering prices so everyone can join. $4.99 a month or $49.99 a year to use the full app, https://t.co/NYbysS8Z0g",
       "link": "https://x.com/wholemars/status/2137750294079713783",

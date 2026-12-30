@@ -1,8 +1,419 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-29T23:23:48Z",
+  "updated_at": "2026-12-30T05:49:00Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "On this day in 2019: @elonmusk shared an animation of what SpaceX's first crewed flight would look like.\n\nIt was only a simulation. No astronaut had launched from American soil since the Space Shuttle retired in 2011, and NASA crews were riding Russian Soyuz rockets to the space https://t.co/7FMSmjNS6b",
+      "link": "https://x.com/teslaownersSV/status/2138139293172355325",
+      "date": "Wed Dec 30 05:05:06 +0000 2026",
+      "tweet_id": "2138139293172355325",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138139268568461312/pu/vid/avc1/1280x532/i5JLHLHR_ML2m7MT.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138139268568461312/pu/img/GSb0BBTnvHFK6fWu.jpg",
+          "local": "2138139293172355325_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138139268568461312/pu/vid/avc1/1280x532/i5JLHLHR_ML2m7MT.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138139268568461312/pu/img/GSb0BBTnvHFK6fWu.jpg",
+          "local": "2138139293172355325_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2019 年的这一天：@elonmusk 分享了 SpaceX 首次载人飞行的动画。\n\n这只是一个模拟。自 2011 年航天飞机退役以来，没有宇航员从美国本土升空，NASA 工作人员乘坐俄罗斯联盟号火箭前往太空 https://t.co/7FMSmjNS6b"
+    },
+    {
+      "text": "BREAKING: Tesla says FSD (Supervised) V14 is coming soon to Malaysia.\n\nMalaysia drives on the left, so it's another right-hand-drive market for @elonmusk's camera-only FSD. Skeptics said it would never work outside the US. It keeps expanding.\n\nSource: Tesla Malaysia https://t.co/NI64g3THyJ",
+      "link": "https://x.com/teslaownersSV/status/2138131303488704551",
+      "date": "Wed Dec 30 04:33:21 +0000 2026",
+      "tweet_id": "2138131303488704551",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawrFyWXIAA5ys5.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawrFyWXIAA5ys5.jpg?format=jpg&name=large",
+          "local": "2138131303488704551_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawrFyWXIAA5ys5.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawrFyWXIAA5ys5.jpg?format=jpg&name=large",
+          "local": "2138131303488704551_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "Tesla_Malaysia",
+        "text": "FSD (Supervised) V14 coming soon in Malaysia 🇲🇾",
+        "text_zh": "FSD（监督）V14 即将在马来西亚推出🇲🇾"
+      },
+      "ctx_done": 1,
+      "text_zh": "突发新闻：特斯拉表示 FSD（受监督）V14 即将登陆马来西亚。\n\n马来西亚靠左行驶，因此这是 @elonmusk 的仅摄像头 FSD 的另一个右驾市场。怀疑论者表示，它在美国以外的地区永远行不通。它不断扩大。\n\n来源：特斯拉马来西亚 https://t.co/NI64g3THyJ"
+    },
+    {
+      "text": "2026 was the year @elonmusk's companies turned a lot of \"someday\" into reality. Tesla put Cybercab and Optimus into production and built its 10 millionth car, while Neuralink won FDA approval for its LINK pivotal trial.\n\nCritics spent years saying Starship would never be fully https://t.co/gvnTcGg30D",
+      "link": "https://x.com/teslaownersSV/status/2138130561260544053",
+      "date": "Wed Dec 30 04:30:25 +0000 2026",
+      "tweet_id": "2138130561260544053",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138130527152435202/pu/vid/avc1/1920x1080/9WIM0RozgWiToIrZ.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138130527152435202/pu/img/OLXLJFiHUFHKtE6G.jpg",
+          "local": "2138130561260544053_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138130527152435202/pu/vid/avc1/1920x1080/9WIM0RozgWiToIrZ.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138130527152435202/pu/img/OLXLJFiHUFHKtE6G.jpg",
+          "local": "2138130561260544053_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2026 年，@elonmusk 的公司将许多“有一天”变成了现实。 Tesla 将 Cyber​​cab 和 Optimus 投入生产，并制造了其第 1000 万辆汽车，而 Neuralink 的 LINK 关键试验获得了 FDA 的批准。\n\n批评者多年来一直说星舰永远不会完全 https://t.co/gvnTcGg30D"
+    },
+    {
+      "text": "FSD (Supervised) V14 coming soon in Malaysia 🇲🇾",
+      "link": "https://x.com/Tesla_Malaysia/status/2138122914746478609",
+      "date": "Wed Dec 30 04:00:01 +0000 2026",
+      "tweet_id": "2138122914746478609",
+      "ctx_done": 1,
+      "text_zh": "FSD（监督）V14 即将在马来西亚推出🇲🇾"
+    },
+    {
+      "text": "Elon Musk in 2016: \"What kind of future do we want? Do we want a future where we are forever confined to one planet until some eventual extinction event... Or do we want to become a multi-planet species?\"\n\nCritics argued @elonmusk should spend his money fixing problems on Earth https://t.co/qaRO3KSlUH",
+      "link": "https://x.com/teslaownersSV/status/2138121677221314909",
+      "date": "Wed Dec 30 03:55:06 +0000 2026",
+      "tweet_id": "2138121677221314909",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138121655419387904/pu/vid/avc1/1920x1080/1kHtg8JJ4l54S-3c.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138121655419387904/pu/img/D_LzfN9Clwf9gtWs.jpg",
+          "local": "2138121677221314909_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138121655419387904/pu/vid/avc1/1920x1080/1kHtg8JJ4l54S-3c.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138121655419387904/pu/img/D_LzfN9Clwf9gtWs.jpg",
+          "local": "2138121677221314909_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 在 2016 年：“我们想要什么样的未来？我们想要一个永远被限制在一个星球上直到发生某种最终灭绝事件的未来……还是我们想要成为一个多星球物种？”\n\n批评者认为 @elonmusk 应该花钱解决地球上的问题 https://t.co/qaRO3KSlUH"
+    },
+    {
+      "text": "MKBHD says he was told his Cybercab avoids highways, stays under 50 mph, and won't drive in heavy rain or below 28 degrees. Then he adds: \"I mean, if you live in Austin, Texas, it'll be fine. They are incredibly locked in and attuned on these roads. There's robotaxis everywhere.\" https://t.co/zr8gjV1BsG",
+      "link": "https://x.com/teslaownersSV/status/2138099061811028144",
+      "date": "Wed Dec 30 02:25:14 +0000 2026",
+      "tweet_id": "2138099061811028144",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138099034459877376/pu/vid/avc1/1080x1920/V21O5bQQyx9MbMy6.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138099034459877376/pu/img/CiLMixGfdSC4mrTG.jpg",
+          "local": "2138099061811028144_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138099034459877376/pu/vid/avc1/1080x1920/V21O5bQQyx9MbMy6.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138099034459877376/pu/img/CiLMixGfdSC4mrTG.jpg",
+          "local": "2138099061811028144_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "MKBHD",
+        "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138099061811028144q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138099061811028144q_1.jpg"
+          }
+        ],
+        "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+      },
+      "ctx_done": 1,
+      "text_zh": "MKBHD 表示，他被告知他的 Cyber​​cab 会避开高速公路，车速保持在 50 英里/小时以下，并且不会在大雨或低于 28 度的情况下行驶。然后他补充道：“我的意思是，如果你住在德克萨斯州奥斯汀，那就没问题了。他们在这些道路上的锁定和协调令人难以置信。到处都有机器人出租车。” https://t.co/zr8gjV1BsG"
+    },
+    {
+      "text": "MKBHD on the third privately owned Cybercab: \"this is a fascinating glimpse into the future because it's such a juxtaposition of, like, incredibly high-tech, really, really futuristic, like, amazing stuff going on with FSD, all vision, it reads the roads, it does a great job, it https://t.co/t5IdQVBBwp",
+      "link": "https://x.com/teslaownersSV/status/2138098492119617656",
+      "date": "Wed Dec 30 02:22:59 +0000 2026",
+      "tweet_id": "2138098492119617656",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138098457759895552/pu/vid/avc1/1080x1920/C4LphjPIF93y-eUW.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138098457759895552/pu/img/3LYjOLYNzxCssGc0.jpg",
+          "local": "2138098492119617656_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138098457759895552/pu/vid/avc1/1080x1920/C4LphjPIF93y-eUW.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138098457759895552/pu/img/3LYjOLYNzxCssGc0.jpg",
+          "local": "2138098492119617656_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "MKBHD",
+        "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138098492119617656q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138098492119617656q_1.jpg"
+          }
+        ],
+        "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+      },
+      "ctx_done": 1,
+      "text_zh": "MKBHD 对第三家私营 Cyber​​cab 的评价：“这是对未来的一次令人着迷的一瞥，因为它是令人难以置信的高科技、真正非常未来主义的并置，就像 FSD 所发生的令人惊奇的事情，所有的视觉，它读取道路，它做得很好，它 https://t.co/t5IdQVBBwp"
+    },
+    {
+      "text": "MKBHD on owning the third privately owned Cybercab, a car with no steering wheel and no pedals: \"you can watch YouTube videos full screen while you're driving because what are you going to do? You're not distracted. Like you can't take the wheel or anything.\"\n\nWith nobody https://t.co/2GFc4sxJDV",
+      "link": "https://x.com/teslaownersSV/status/2138097909497270584",
+      "date": "Wed Dec 30 02:20:40 +0000 2026",
+      "tweet_id": "2138097909497270584",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138097877058572288/pu/vid/avc1/1080x1920/HbZAauIeyDbytG65.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138097877058572288/pu/img/p72DSwybLs_hWqo-.jpg",
+          "local": "2138097909497270584_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138097877058572288/pu/vid/avc1/1080x1920/HbZAauIeyDbytG65.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138097877058572288/pu/img/p72DSwybLs_hWqo-.jpg",
+          "local": "2138097909497270584_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "MKBHD",
+        "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138097909497270584q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138097909497270584q_1.jpg"
+          }
+        ],
+        "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+      },
+      "ctx_done": 1,
+      "text_zh": "MKBHD 谈到拥有第三辆私人拥有的 Cyber​​cab，这是一辆没有方向盘和踏板的汽车：“你可以在开车时全屏观看 YouTube 视频，因为你要做什么？你不会分心。就像你无法控制方向盘或任何东西一样。”\n\n没有人 https://t.co/2GFc4sxJDV"
+    },
+    {
+      "text": "MKBHD has spent years being one of Tesla's toughest reviewers. Now he's riding in the third privately owned Cybercab, with no steering wheel and no pedals, and his verdict on FSD is \"by far the best point-to-point full self-driving tech.\"\n\nCameras and AI only, no lidar. The https://t.co/GBZbEEF97D",
+      "link": "https://x.com/teslaownersSV/status/2138094754302734502",
+      "date": "Wed Dec 30 02:08:07 +0000 2026",
+      "tweet_id": "2138094754302734502",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138094725886361600/pu/vid/avc1/1080x1920/28M3JHl7uZ7O6E4v.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138094725886361600/pu/img/rMtaVyE5SOFcofgH.jpg",
+          "local": "2138094754302734502_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138094725886361600/pu/vid/avc1/1080x1920/28M3JHl7uZ7O6E4v.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138094725886361600/pu/img/rMtaVyE5SOFcofgH.jpg",
+          "local": "2138094754302734502_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "MKBHD",
+        "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138094754302734502q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138094754302734502q_1.jpg"
+          }
+        ],
+        "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+      },
+      "ctx_done": 1,
+      "text_zh": "MKBHD 多年来一直是特斯拉最严厉的审查者之一。现在，他乘坐的是第三辆私人拥有的 Cyber​​cab，没有方向盘，也没有踏板，他对 FSD 的评价是“迄今为止最好的点对点全自动驾驶技术”。\n\n只有摄像头和人工智能，没有激光雷达。 https://t.co/GBZbEEF97D"
+    },
+    {
+      "text": "In 2018, @elonmusk explained to MKBHD how he fixed Tesla's battery production: \"the best part is no part, best part of the process is no process.\"\n\nCritics were predicting Tesla would go bankrupt during the Model 3 ramp. Elon was on the factory floor questioning every part and https://t.co/gngkGvJpsl",
+      "link": "https://x.com/teslaownersSV/status/2138092669087662445",
+      "date": "Wed Dec 30 01:59:50 +0000 2026",
+      "tweet_id": "2138092669087662445",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138092633612283904/pu/vid/avc1/1920x1080/o5IHpz5fJIwCfg4i.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138092633612283904/pu/img/ErUzpf4_jtRsXVcN.jpg",
+          "local": "2138092669087662445_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138092633612283904/pu/vid/avc1/1920x1080/o5IHpz5fJIwCfg4i.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138092633612283904/pu/img/ErUzpf4_jtRsXVcN.jpg",
+          "local": "2138092669087662445_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "MKBHD",
+        "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138092669087662445q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+            "local": "2138092669087662445q_1.jpg"
+          }
+        ],
+        "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+      },
+      "ctx_done": 1,
+      "text_zh": "2018 年，@elonmusk 向 MKBHD 解释了他如何修复特斯拉的电池生产：“最好的部分就是没有部分，过程中最好的部分就是没有过程。”\n\n批评者预测特斯拉将在 Model 3 上市期间破产。 Elon 在工厂车间询问每个零件，https://t.co/gngkGvJpsl"
+    },
+    {
+      "text": "The FCC raised the maximum listed altitude for SpaceX's Starmind data center satellites from 1,002 km to 2,000 km. SpaceX can still deploy up to 1 million of them.\n\nCritics said AI data centers in space would never be economical. SpaceX is now building a way to run AI computing https://t.co/60shtRT0NH",
+      "link": "https://x.com/teslaownersSV/status/2138085179138695275",
+      "date": "Wed Dec 30 01:30:05 +0000 2026",
+      "tweet_id": "2138085179138695275",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawBI-8XMAAhSNG.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawBI-8XMAAhSNG.jpg?format=jpg&name=large",
+          "local": "2138085179138695275_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawBI-8XMAAhSNG.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawBI-8XMAAhSNG.jpg?format=jpg&name=large",
+          "local": "2138085179138695275_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "FCC 将 SpaceX Starmind 数据中心卫星的最大高度从 1,002 公里提高到 2,000 公里。 SpaceX 仍可部署多达 100 万个。\n\n批评者表示，太空中的人工智能数据中心永远不经济。 SpaceX 现在正在构建一种运行 AI 计算的方法 https://t.co/60shtRT0NH"
+    },
+    {
+      "text": "The state of the third privately owned Cybercab https://t.co/JaGrcMQkAn",
+      "link": "https://x.com/MKBHD/status/2138068379009491227",
+      "date": "Wed Dec 30 00:23:19 +0000 2026",
+      "tweet_id": "2138068379009491227",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+          "local": "2138068379009491227_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138066735068594176/vid/avc1/2160x3840/yyXqyWbRoQBJzK6W.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138066735068594176/img/BusYJCbavg_xJmz1.jpg",
+          "local": "2138068379009491227_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@MKBHD Hope you’re enjoying your new Cybercab",
+        "text_zh": "@MKBHD 希望您喜欢新的 Cyber​​cab"
+      },
+      "ctx_done": 1,
+      "text_zh": "第三家私营 Cyber​​cab 的状况 https://t.co/JaGrcMQkAn"
+    },
+    {
+      "text": "Australian car journalist Toby Hagon named the six-seat Tesla Model Y L his best electric car of 2026, calling it \"one of the best-driving electric SUVs on the market.\"\n\nWhen Tesla dropped the right-hand-drive Model X, critics said it had given up on bigger families. The Model Y https://t.co/iI2HkKxnsZ",
+      "link": "https://x.com/teslaownersSV/status/2138063025261223992",
+      "date": "Wed Dec 30 00:02:03 +0000 2026",
+      "tweet_id": "2138063025261223992",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Havs_dGWAAAhVi7.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Havs_dGWAAAhVi7.jpg?format=jpg&name=large",
+          "local": "2138063025261223992_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Havs_c-WsAAtde8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Havs_c-WsAAtde8.jpg?format=jpg&name=large",
+          "local": "2138063025261223992_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Havs_dGWAAAhVi7.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Havs_dGWAAAhVi7.jpg?format=jpg&name=large",
+          "local": "2138063025261223992_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Havs_c-WsAAtde8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Havs_c-WsAAtde8.jpg?format=jpg&name=large",
+          "local": "2138063025261223992_3.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "澳大利亚汽车记者 Toby Hagon 将六座特斯拉 Model Y L 评为 2026 年最佳电动汽车，称其为“市场上驾驶性能最佳的电动 SUV 之一”。\n\n当特斯拉放弃右驾 Model X 时，批评者称它已经放弃了大家庭。 Y 型 https://t.co/iI2HkKxnsZ"
+    },
+    {
+      "text": "Elon Musk at SpaceX in Hawthorne on May 31, 2012, hours after Dragon returned from the International Space Station, the first commercial spacecraft to make that trip.\n\nMany people doubted commercial spaceflight at the time, including some astronauts who had inspired @elonmusk. https://t.co/eRyj8T6Chr",
+      "link": "https://x.com/teslaownersSV/status/2138061817519694326",
+      "date": "Tue Dec 29 23:57:15 +0000 2026",
+      "tweet_id": "2138061817519694326",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138061793851215872/pu/vid/avc1/1920x1080/zBbT0vabSm4aLyB4.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138061793851215872/pu/img/P6ue9IOsr8H0rinu.jpg",
+          "local": "2138061817519694326_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138061793851215872/pu/vid/avc1/1920x1080/zBbT0vabSm4aLyB4.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138061793851215872/pu/img/P6ue9IOsr8H0rinu.jpg",
+          "local": "2138061817519694326_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2012 年 5 月 31 日，埃隆·马斯克 (Elon Musk) 在位于霍桑的 SpaceX 公司，此时距离龙飞船从国际空间站返回几小时后，龙飞船是第一艘完成这一旅程的商业航天器。\n\n当时许多人对商业航天表示怀疑，其中包括一些启发@elonmusk 的宇航员。 https://t.co/eRyj8T6Chr"
+    },
     {
       "text": "Terafab is the chip factory Tesla and SpaceX are building in Texas to make AI chips for Optimus, Cybercab and SpaceX's space data centers.\n\nCritics doubted a carmaker could build the world's largest chip fab. @elonmusk said all fabs on Earth combined make only about 2% of what https://t.co/HjVtpsOKSC",
       "link": "https://x.com/teslaownersSV/status/2138036318122729626",
@@ -3862,291 +4273,6 @@
       "tweet_id": "2135246820578386162",
       "ctx_done": 1,
       "text_zh": "因为 Grok @bot，我每天都变得更有效率和生产力"
-    },
-    {
-      "text": "Elon Musk on why rockets have to be reusable, the same way every other form of transport is:\n\n\"You have to achieve reusability. We have reusability in cars, we have it in airplanes, we have it in bicycles, horses. It's bizarre to not have reusability in any other form of https://t.co/jxrWUPY3Wu",
-      "link": "https://x.com/teslaownersSV/status/2135230254167839054",
-      "date": "Tue Dec 22 04:25:37 +0000 2026",
-      "tweet_id": "2135230254167839054",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230236434345984/pu/vid/avc1/1280x720/DDybGYwq-cLnG6Rv.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230236434345984/pu/img/Xth1p9i5GRvEv5ef.jpg",
-          "local": "2135230254167839054_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230236434345984/pu/vid/avc1/1280x720/DDybGYwq-cLnG6Rv.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230236434345984/pu/img/Xth1p9i5GRvEv5ef.jpg",
-          "local": "2135230254167839054_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 解释了为什么火箭必须可重复使用，就像所有其他形式的运输一样：\n\n“你必须实现可重用性。我们在汽车、飞机、自行车、马匹上都有可重用性。如果没有任何其他形式的可重用性，那就很奇怪了 https://t.co/jxrWUPY3Wu"
-    },
-    {
-      "text": "Elon Musk on why full reusability matters so much for becoming multiplanetary:\n\n\"But we're in uncharted territory with Starship, so it's not like... nobody's ever made a fully reusable orbital rocket. And that's really the critical breakthrough necessary for life to become https://t.co/uT7V3h1kfW",
-      "link": "https://x.com/teslaownersSV/status/2135230226175005065",
-      "date": "Tue Dec 22 04:25:31 +0000 2026",
-      "tweet_id": "2135230226175005065",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230208508559360/pu/vid/avc1/1280x720/t7XNDstFXEwXBCEK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230208508559360/pu/img/7UQ0-iMyCI9Bg-N6.jpg",
-          "local": "2135230226175005065_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230208508559360/pu/vid/avc1/1280x720/t7XNDstFXEwXBCEK.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230208508559360/pu/img/7UQ0-iMyCI9Bg-N6.jpg",
-          "local": "2135230226175005065_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 阐述了为什么完全可重用性对于成为多行星如此重要：\n\n“但是我们正处于星际飞船的未知领域，所以这不像......没有人制造过完全可重复使用的轨道火箭。这确实是生命成为必要的关键突破https://t.co/uT7V3h1kfW"
-    },
-    {
-      "text": "Elon Musk explains why full reusability is such a big deal with an aircraft:\n\n\"As an example of the difference between reusability and expendability in aircraft, and this you could actually use any form of transport, you could say a car, bicycle, horse, if they were single use, https://t.co/GC5ZZ9Er0p",
-      "link": "https://x.com/teslaownersSV/status/2135230198605836372",
-      "date": "Tue Dec 22 04:25:24 +0000 2026",
-      "tweet_id": "2135230198605836372",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230181530800128/pu/vid/avc1/1280x720/wNmUeuoiNGrRPcNu.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230181530800128/pu/img/DSuiWfL0LRfWonxn.jpg",
-          "local": "2135230198605836372_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135230181530800128/pu/vid/avc1/1280x720/wNmUeuoiNGrRPcNu.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135230181530800128/pu/img/DSuiWfL0LRfWonxn.jpg",
-          "local": "2135230198605836372_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克解释了为什么完全可重复使用对于飞机来说如此重要：\n\n“作为飞机可重复使用性和可消耗性之间差异的一个例子，你实际上可以使用任何形式的交通工具，你可以说汽车、自行车、马，如果它们是一次性的，https://t.co/GC5ZZ9Er0p"
-    },
-    {
-      "text": "JUST IN: @elonmusk gifted 10 million SpaceX shares for Trump Accounts.\n\nA Form 4 filed with the SEC today shows the Elon Musk Revocable Trust gifted 10,000,000 SpaceX Class A shares on December 18 toward his Invest America pledge.\n\n- Transaction: 10,000,000 SPCX Class A shares https://t.co/UWrUXKn81x",
-      "link": "https://x.com/teslaownersSV/status/2135213712969527371",
-      "date": "Tue Dec 22 03:19:54 +0000 2026",
-      "tweet_id": "2135213712969527371",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=large",
-          "local": "2135213712969527371_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaHNjqBWsAA3xEj.jpg?format=jpg&name=large",
-          "local": "2135213712969527371_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "刚刚：@elonmusk 为特朗普账户赠送了 1000 万股 SpaceX 股票。\n\n今天向 SEC 提交的表格 4 显示，埃隆·马斯克可撤销信托公司于 12 月 18 日向其投资美国承诺赠送了 10,000,000 股 SpaceX A 类股票。\n\n- 交易：10,000,000 SPCX A 类股票 https://t.co/UWrUXKn81x"
-    },
-    {
-      "text": "President Donald Trump calls Elon Musk \"a very spectacular man, a great man\" as he thanks Elon, SpaceX, and Gwynne Shotwell for donating SpaceX shares to children's Trump Accounts.\n\n\"And we also have to thank a very spectacular man, a great man, in my opinion, Elon Musk and https://t.co/uFcWJG4GhS",
-      "link": "https://x.com/teslaownersSV/status/2135206936043753499",
-      "date": "Tue Dec 22 02:52:58 +0000 2026",
-      "tweet_id": "2135206936043753499",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135206916905218049/pu/vid/avc1/1280x720/WgYbaZgJiiuYLjO2.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206916905218049/pu/img/hfrneL2w38_rCAZ9.jpg",
-          "local": "2135206936043753499_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135206916905218049/pu/vid/avc1/1280x720/WgYbaZgJiiuYLjO2.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206916905218049/pu/img/hfrneL2w38_rCAZ9.jpg",
-          "local": "2135206936043753499_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "唐纳德·特朗普总统称埃隆·马斯克为“一位非常了不起的人，一位伟大的人”，并感谢埃隆、SpaceX 和格温·肖特韦尔将 SpaceX 股票捐赠给孩子们的特朗普账户。\n\n“我们还必须感谢一位非常了不起的人，一位伟大的人，在我看来，埃隆·马斯克和 https://t.co/uFcWJG4GhS"
-    },
-    {
-      "text": "In April 2023, Elon Musk brought 2-year-old Lil X to the POSSIBLE conference in Miami, and right before his interview, Lil X took over the giant \"O\" on stage.\n\nWhen the announcer called him out, Elon crouched down, took him by the hand, and carried him across the stage to the https://t.co/aka2REcBhP",
-      "link": "https://x.com/teslaownersSV/status/2135206686428151854",
-      "date": "Tue Dec 22 02:51:58 +0000 2026",
-      "tweet_id": "2135206686428151854",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135206663535702016/pu/vid/avc1/720x828/ECmQhtdgq3QgTpWW.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206663535702016/pu/img/Ou3W9h4-rrsL3d1M.jpg",
-          "local": "2135206686428151854_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135206663535702016/pu/vid/avc1/720x828/ECmQhtdgq3QgTpWW.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135206663535702016/pu/img/Ou3W9h4-rrsL3d1M.jpg",
-          "local": "2135206686428151854_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2023 年 4 月，埃隆·马斯克带着 2 岁的 Lil X 参加了在迈阿密举行的 POSSIBLE 会议，就在接受采访之前，Lil X 接管了舞台上的巨型“O”。\n\n当播音员叫他出局时，Elon 蹲下来，拉着他的手，带他穿过舞台，来到 https://t.co/aka2REcBhP"
-    },
-    {
-      "text": "RT @muskonomy: BREAKING: Trump says we have to thank Elon Musk, a spectacular and great man, for the SpaceX gift\n\nHe said Elon Musk and Spa…",
-      "link": "https://x.com/teslaownersSV/status/2135178388214350253",
-      "date": "Tue Dec 22 00:59:32 +0000 2026",
-      "tweet_id": "2135178388214350253",
-      "ctx_done": 1,
-      "text_zh": "RT @muskonomy：突发新闻：特朗普说我们必须感谢埃隆·马斯克（Elon Musk），他是一位了不起的伟人，为 SpaceX 提供了礼物\n\n他说埃隆·马斯克和斯帕……"
-    },
-    {
-      "text": "BREAKING: Trump says we have to thank Elon Musk, a spectacular and great man, for the SpaceX gift\n\nHe said Elon Musk and SpaceX donated 2 shares of the company to every active Trump Account. https://t.co/NSOcYJzhAA",
-      "link": "https://x.com/muskonomy/status/2135175708540621087",
-      "date": "Tue Dec 22 00:48:53 +0000 2026",
-      "tweet_id": "2135175708540621087",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135175614529466368/vid/avc1/1920x1080/iKWqc3Erqvihq_hm.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135175614529466368/img/yVAgGOm88m1S0Qx3.jpg",
-          "local": "2135175708540621087_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135175614529466368/vid/avc1/1920x1080/iKWqc3Erqvihq_hm.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135175614529466368/img/yVAgGOm88m1S0Qx3.jpg",
-          "local": "2135175708540621087_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：特朗普表示，我们必须感谢埃隆·马斯克 (Elon Musk)，他是一位了不起的伟人，为 SpaceX 提供了礼物\n\n他表示，埃隆·马斯克和 SpaceX 向每个活跃的特朗普账户捐赠了 2 股该公司股票。 https://t.co/NSocYJzhAA"
-    },
-    {
-      "text": "Inside SpaceX's Bastrop, Texas factory, where Starlink builds its user terminals and where its future SI satellites will be made.\n\nVideo: SpaceX https://t.co/p1oGdQvYcZ",
-      "link": "https://x.com/teslaownersSV/status/2135168813620469914",
-      "date": "Tue Dec 22 00:21:29 +0000 2026",
-      "tweet_id": "2135168813620469914",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168760730300416/pu/vid/avc1/1280x720/TR1oxCmMA5G7IBZ5.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168760730300416/pu/img/SjHb4TEpKvG9jAiH.jpg",
-          "local": "2135168813620469914_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168760730300416/pu/vid/avc1/1280x720/TR1oxCmMA5G7IBZ5.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168760730300416/pu/img/SjHb4TEpKvG9jAiH.jpg",
-          "local": "2135168813620469914_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "SpaceX 位于德克萨斯州巴斯特罗普的工厂内部，Starlink 在那里建造用户终端，未来的 SI 卫星也将在这里生产。\n\n视频：SpaceX https://t.co/p1oGdQvYcZ"
-    },
-    {
-      "text": "December 21, 1968 and December 21, 2026. Apollo 8 and Starship Flight 16 lift off on the same date, 58 years apart.\n\nVideo: NASA, SpaceX https://t.co/Gct5eNKPht",
-      "link": "https://x.com/teslaownersSV/status/2135168747023245670",
-      "date": "Tue Dec 22 00:21:13 +0000 2026",
-      "tweet_id": "2135168747023245670",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168726974574592/pu/vid/avc1/1280x720/hXrhF177-NGEQ5mW.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168726974574592/pu/img/QRWitfj70hCXNBaX.jpg",
-          "local": "2135168747023245670_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168726974574592/pu/vid/avc1/1280x720/hXrhF177-NGEQ5mW.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168726974574592/pu/img/QRWitfj70hCXNBaX.jpg",
-          "local": "2135168747023245670_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "1968 年 12 月 21 日和 2026 年 12 月 21 日。阿波罗 8 号和星舰 16 号航班在同一天升空，相隔 58 年。\n\n视频：NASA、SpaceX https://t.co/Gct5eNKPht"
-    },
-    {
-      "text": "Slow motion of Super Heavy Booster 23 coming down into the tower arms and being caught on Starship Flight 16.\n\nVideo: SpaceX https://t.co/QYbIcMYXJF",
-      "link": "https://x.com/teslaownersSV/status/2135168717403111927",
-      "date": "Tue Dec 22 00:21:06 +0000 2026",
-      "tweet_id": "2135168717403111927",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168698176438272/pu/vid/avc1/1280x720/GluShZn-7B-OI1ef.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168698176438272/pu/img/Q2tUibZoxuNc6J76.jpg",
-          "local": "2135168717403111927_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168698176438272/pu/vid/avc1/1280x720/GluShZn-7B-OI1ef.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168698176438272/pu/img/Q2tUibZoxuNc6J76.jpg",
-          "local": "2135168717403111927_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "超重型助推器 23 落入塔臂并被星舰 16 号航班抓住的慢镜头。\n\n视频：SpaceX https://t.co/QYbIcMYXJF"
-    },
-    {
-      "text": "Sped-up view of Starship Flight 16 deploying its 24 Starlink V3 satellites from the payload bay, ending with deployment complete in orbit.\n\nVideo: SpaceX https://t.co/0Db75TuRtK",
-      "link": "https://x.com/teslaownersSV/status/2135168686524670305",
-      "date": "Tue Dec 22 00:20:59 +0000 2026",
-      "tweet_id": "2135168686524670305",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168648826302465/pu/vid/avc1/1280x720/IOa1ymKQDNzpfjYT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168648826302465/pu/img/NH3Ff98py6qZ80iL.jpg",
-          "local": "2135168686524670305_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135168648826302465/pu/vid/avc1/1280x720/IOa1ymKQDNzpfjYT.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135168648826302465/pu/img/NH3Ff98py6qZ80iL.jpg",
-          "local": "2135168686524670305_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Starship Flight 16 从有效载荷舱部署 24 颗 Starlink V3 卫星的加速视图，最终在轨道上完成部署。\n\n视频：SpaceX https://t.co/0Db75TuRtK"
-    },
-    {
-      "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
-      "link": "https://x.com/elonmusk/status/2135148038163190229",
-      "date": "Mon Dec 21 22:58:56 +0000 2026",
-      "tweet_id": "2135148038163190229",
-      "ctx_done": 1,
-      "text_zh": "捕捉星舰及其助推器之所以如此重要，是因为完全可重复使用性是人类成为多行星物种所必需的根本性突破"
-    },
-    {
-      "text": "It's been a real pleasure bringing Diana (@Diana99) onto the Tesla Owners Florida Board of Directors.\n\nDiana moved to Tampa from Colorado, where she served as President of the Denver Tesla Club and helped organize the unforgettable Tesla light show atop Pikes Peak. https://t.co/r499f2huGT",
-      "link": "https://x.com/TeslaOwnersFL/status/2135143577474711707",
-      "date": "Mon Dec 21 22:41:12 +0000 2026",
-      "tweet_id": "2135143577474711707",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=large",
-          "local": "2135143577474711707_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaGNxMrXoAAmjME.jpg?format=jpg&name=large",
-          "local": "2135143577474711707_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "TeslaOwnersFL",
-        "text": "She brings great energy, real leadership experience, and a genuine love for bringing Tesla owners together. I'm super excited for the future of the club with her on the board and can't wait to see where we go together in 2027.",
-        "text_zh": "她带来了巨大的能量、真正的领导经验以及将特斯拉车主聚集在一起的真诚热爱。我对她加入董事会后俱乐部的未来感到非常兴奋，迫不及待地想看看 2027 年我们将一起走向何方。"
-      },
-      "ctx_done": 1,
-      "text_zh": "很高兴将戴安娜 (@Diana99) 引入特斯拉车主佛罗里达州董事会。\n\n戴安娜从科罗拉多州搬到坦帕，在那里她担任丹佛特斯拉俱乐部主席，并帮助组织了派克峰山顶令人难忘的特斯拉灯光秀。 https://t.co/r499f2huGT"
     }
   ]
 }
