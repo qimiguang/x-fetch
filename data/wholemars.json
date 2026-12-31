@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-30T23:51:29Z",
-  "count": 23,
+  "updated_at": "2026-12-31T05:51:42Z",
+  "count": 24,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2 navigates Los Angeles International Airport (LAX) post-holiday traffic https://t.co/1NmC7l2fst",
+      "link": "https://x.com/wholemars/status/2138480186526150979",
+      "date": "Thu Dec 31 03:39:42 +0000 2026",
+      "tweet_id": "2138480186526150979",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138412213975273472/vid/avc1/3840x2160/vSoKL1LtNAbqvMVF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138412213975273472/img/21Ct4IPEREXgJa6K.jpg",
+          "local": "2138480186526150979_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138412213975273472/vid/avc1/3840x2160/vSoKL1LtNAbqvMVF.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138412213975273472/img/21Ct4IPEREXgJa6K.jpg",
+          "local": "2138480186526150979_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla 自动驾驶 15.2 导航洛杉矶国际机场 (LAX) 节后交通 https://t.co/1NmC7l2fst"
+    },
     {
       "text": "Tesla Self-Driving 15.2 is still a little nervous when there are people standing in the middle of the road https://t.co/uIwRl6geJY",
       "link": "https://x.com/wholemars/status/2138039714280259771",

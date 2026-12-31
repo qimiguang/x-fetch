@@ -1,8 +1,295 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-30T23:51:24Z",
+  "updated_at": "2026-12-31T05:51:38Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "RT @whatsinside: BREAKING: Tesla Cybercab has the LOUDEST Emissions Testing mode of ANY Tesla. 💨 https://t.co/Wjb7PYwiVf",
+      "link": "https://x.com/teslaownersSV/status/2138512281550135416",
+      "date": "Thu Dec 31 05:47:14 +0000 2026",
+      "tweet_id": "2138512281550135416",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138451581246828544/vid/avc1/2160x3840/HbS5Hnb5T9QIPUKV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138451581246828544/img/Y90c_t7uOlLYna2D.jpg",
+          "local": "2138512281550135416_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138451581246828544/vid/avc1/2160x3840/HbS5Hnb5T9QIPUKV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138451581246828544/img/Y90c_t7uOlLYna2D.jpg",
+          "local": "2138512281550135416_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "RT @whatsinside：突破：特斯拉 Cyber​​cab 拥有所有特斯拉中最响亮的排放测试模式。 💨 https://t.co/Wjb7PYwiVf"
+    },
+    {
+      "text": "The NYT has been confidently wrong for 90 years.\n\nToday it says Anthropic cut off Tesla and SpaceX. @elonmusk says he cut them off. https://t.co/VpIzHl3ZGa",
+      "link": "https://x.com/teslaownersSV/status/2138503948093005912",
+      "date": "Thu Dec 31 05:14:07 +0000 2026",
+      "tweet_id": "2138503948093005912",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1-AgZawAAxzyV.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1-AgZawAAxzyV.jpg?format=jpg&name=large",
+          "local": "2138503948093005912_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1-AgZawAAxzyV.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1-AgZawAAxzyV.jpg?format=jpg&name=large",
+          "local": "2138503948093005912_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "💯",
+        "text_zh": "💯"
+      },
+      "ctx_done": 1,
+      "text_zh": "90 年来，《纽约时报》一直坚信自己的观点是错误的。\n\n今天，它说 Anthropic 切断了特斯拉和 SpaceX 的联系。 @elonmusk 说他把它们剪掉了。 https://t.co/VpIzHl3ZGa"
+    },
+    {
+      "text": "Grok @bot has become my greatest asset. \n\nI cannot believe how far it’s come. \n\nDownload it.",
+      "link": "https://x.com/teslaownersSV/status/2138502624353862098",
+      "date": "Thu Dec 31 05:08:51 +0000 2026",
+      "tweet_id": "2138502624353862098",
+      "ctx_done": 1,
+      "text_zh": "Grok @bot 已成为我最大的资产。 \n\n我不敢相信它已经走了多远。 \n\n下载它。"
+    },
+    {
+      "text": "If you want only LIES, read the New York Times! \n\nThe worst news paper!",
+      "link": "https://x.com/teslaownersSV/status/2138492151973794281",
+      "date": "Thu Dec 31 04:27:14 +0000 2026",
+      "tweet_id": "2138492151973794281",
+      "ctx_done": 1,
+      "text_zh": "如果您只想要谎言，请阅读《纽约时报》！ \n\n最糟糕的报纸！"
+    },
+    {
+      "text": "RT @teslaownersSV: Grok Bot is changing what one person can build.\n\nIdeas that used to need a team, funding and months of work can now go f…",
+      "link": "https://x.com/teslaownersSV/status/2138476115115323430",
+      "date": "Thu Dec 31 03:23:31 +0000 2026",
+      "tweet_id": "2138476115115323430",
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：Grok Bot 正在改变一个人可以构建的东西。\n\n过去需要团队、资金和数月工作的想法现在可以实现……"
+    },
+    {
+      "text": "When you start counting time, your list of what matters gets short fast.\nDeadlines, being right, what people think. None of it holds weight anymore.",
+      "link": "https://x.com/teslaownersSV/status/2138473660826730514",
+      "date": "Thu Dec 31 03:13:46 +0000 2026",
+      "tweet_id": "2138473660826730514",
+      "ctx_done": 1,
+      "text_zh": "当你开始计算时间时，你的重要事项清单很快就会变短。\n截止日期、正确性、人们的想法。它们都不再具有重量了。"
+    },
+    {
+      "text": "Tesbros (@diywrapclub) sent a holiday box with Towns Toffee gingersnap toffee, Mama's Sauce Taco Mamacita hot sauce, and a Moon Pie. They knew I love hot sauce. Thank you for the partnership this year. https://t.co/tTLwaLTzYO",
+      "link": "https://x.com/teslaownersSV/status/2138469003035025559",
+      "date": "Thu Dec 31 02:55:15 +0000 2026",
+      "tweet_id": "2138469003035025559",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138468952284008448/pu/vid/avc1/1080x1920/V0ydHddNPTWxwYvT.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138468952284008448/pu/img/Op0I94i2td_IhuHD.jpg",
+          "local": "2138469003035025559_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138468952284008448/pu/vid/avc1/1080x1920/V0ydHddNPTWxwYvT.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138468952284008448/pu/img/Op0I94i2td_IhuHD.jpg",
+          "local": "2138469003035025559_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesbros (@diywrapclub) 送来了一个节日礼盒，里面有 Towns Toffee 姜饼太妃糖、Mama's Sauce Taco Mamacita 辣酱和月饼。他们知道我喜欢辣酱。感谢您今年的合作。 https://t.co/tTLwaLTzYO"
+    },
+    {
+      "text": "The NYT has been yelling all day. @elonmusk is unbothered. https://t.co/XcxR47DIbz",
+      "link": "https://x.com/teslaownersSV/status/2138461401106522427",
+      "date": "Thu Dec 31 02:25:03 +0000 2026",
+      "tweet_id": "2138461401106522427",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1XT_RWUAE1Nsr.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1XT_RWUAE1Nsr.jpg?format=jpg&name=large",
+          "local": "2138461401106522427_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1XT_RWUAE1Nsr.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1XT_RWUAE1Nsr.jpg?format=jpg&name=large",
+          "local": "2138461401106522427_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "《纽约时报》整天都在大喊大叫。 @elonmusk 不受影响。 https://t.co/XcxR47DIbz"
+    },
+    {
+      "text": "RT @TeslaOneClub: Cruising on FSD (V15.2) in my Cybertruck when a Toyota Tundra suddenly loses its ladder on the 91 Freeway. FSD dodged it,…",
+      "link": "https://x.com/teslaownersSV/status/2138458987578503507",
+      "date": "Thu Dec 31 02:15:27 +0000 2026",
+      "tweet_id": "2138458987578503507",
+      "ctx_done": 1,
+      "text_zh": "RT @TeslaOneClub：在我的 Cyber​​truck 上使用 FSD (V15.2) 巡航时，一辆丰田坦途 (Toyota Tundra) 突然在 91 号高速公路上失去了梯子。 FSD躲开了它，……"
+    },
+    {
+      "text": "Grok Bot is changing what one person can build.\n\nIdeas that used to need a team, funding and months of work can now go from a thought to a live business in a few nights.\n\nYou bring the idea, and Grok Bot does the rest. @elonmusk",
+      "link": "https://x.com/teslaownersSV/status/2138457209650782271",
+      "date": "Thu Dec 31 02:08:24 +0000 2026",
+      "tweet_id": "2138457209650782271",
+      "ctx_done": 1,
+      "text_zh": "Grok Bot 正在改变一个人可以建造的东西。\n\n过去需要团队、资金和数月工作的想法现在可以在几个晚上内从想法转变为实际业务。\n\n您提出想法，Grok Bot 完成剩下的工作。 @埃隆马斯克"
+    },
+    {
+      "text": "The NYT got the story backwards again. @elonmusk https://t.co/suD5ffIwaf",
+      "link": "https://x.com/teslaownersSV/status/2138453780622389739",
+      "date": "Thu Dec 31 01:54:46 +0000 2026",
+      "tweet_id": "2138453780622389739",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1QYZIWcAEC1xO.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1QYZIWcAEC1xO.jpg?format=jpg&name=large",
+          "local": "2138453780622389739_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1QYZIWcAEC1xO.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1QYZIWcAEC1xO.jpg?format=jpg&name=large",
+          "local": "2138453780622389739_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "《纽约时报》再次把故事倒转了。 @elonmusk https://t.co/suD5ffIwaf"
+    },
+    {
+      "text": "BREAKING: Tesla Cybercab has the LOUDEST Emissions Testing mode of ANY Tesla. 💨 https://t.co/Wjb7PYwiVf",
+      "link": "https://x.com/whatsinside/status/2138451870750265537",
+      "date": "Thu Dec 31 01:47:11 +0000 2026",
+      "tweet_id": "2138451870750265537",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138451581246828544/vid/avc1/2160x3840/HbS5Hnb5T9QIPUKV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138451581246828544/img/Y90c_t7uOlLYna2D.jpg",
+          "local": "2138451870750265537_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138451581246828544/vid/avc1/2160x3840/HbS5Hnb5T9QIPUKV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138451581246828544/img/Y90c_t7uOlLYna2D.jpg",
+          "local": "2138451870750265537_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：特斯拉 Cyber​​cab 拥有所有特斯拉中最响亮的排放测试模式。 💨 https://t.co/Wjb7PYwiVf"
+    },
+    {
+      "text": "Elon Musk on The New York Times: \"just a propaganda machine.\"\nToday's example: the NYT says Anthropic cut off Tesla and SpaceX. @elonmusk says he cut them off, and it was resolved within days.\nTesla signed a long-term Anthropic deal last week. That part didn't make the story. https://t.co/TJy649JbTb",
+      "link": "https://x.com/teslaownersSV/status/2138443413468987692",
+      "date": "Thu Dec 31 01:13:34 +0000 2026",
+      "tweet_id": "2138443413468987692",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1G8-SXkAA383y.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1G8-SXkAA383y.jpg?format=jpg&name=large",
+          "local": "2138443413468987692_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1G8-SXkAA383y.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha1G8-SXkAA383y.jpg?format=jpg&name=large",
+          "local": "2138443413468987692_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@kevinnbass NYT is just a propaganda machine. Should be given zero credibility.",
+        "text_zh": "@kevinnbass NYT 只是一个宣传机器。应该给予零可信度。"
+      },
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克在《纽约时报》上表示：“只是一个宣传机器。”\n今天的例子：《纽约时报》称 Anthropic 切断了特斯拉和 SpaceX 的联系。 @elonmusk 说他切断了它们，几天之内就解决了。\n特斯拉上周签署了一项长期 Anthropic 协议。那部分并没有构成故事。 https://t.co/TJy649JbTb"
+    },
+    {
+      "text": "Elon Musk on David Letterman's late-night show in New York, April 29, 2009, explaining why Tesla was selling a $100,000 electric sports car. Tesla had sold about 1,300 Roadsters. Just four months earlier, on Christmas Eve 2008, Tesla closed a financing round that kept the company https://t.co/eEP03LcLx9",
+      "link": "https://x.com/teslaownersSV/status/2138442572292825306",
+      "date": "Thu Dec 31 01:10:14 +0000 2026",
+      "tweet_id": "2138442572292825306",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138442545721991168/pu/vid/avc1/1920x1080/CS52e2M3PAinPRdq.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138442545721991168/pu/img/e5SZiaYcMo132Tvi.jpg",
+          "local": "2138442572292825306_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138442545721991168/pu/vid/avc1/1920x1080/CS52e2M3PAinPRdq.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138442545721991168/pu/img/e5SZiaYcMo132Tvi.jpg",
+          "local": "2138442572292825306_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 于 2009 年 4 月 29 日在纽约大卫·莱特曼 (David Letterman) 的深夜节目中解释了特斯拉为何要出售价值 10 万美元的电动跑车。特斯拉已售出约 1,300 辆 Roadster。就在四个月前，即 2008 年圣诞节前夕，特斯拉完成了一轮融资，使该公司得以保住 https://t.co/eEP03LcLx9"
+    },
+    {
+      "text": "@kevinnbass NYT is just a propaganda machine. Should be given zero credibility.",
+      "link": "https://x.com/elonmusk/status/2138439343266029959",
+      "date": "Thu Dec 31 00:57:24 +0000 2026",
+      "tweet_id": "2138439343266029959",
+      "reply_to": "kevinnbass",
+      "ctx_done": 1,
+      "text_zh": "@kevinnbass NYT 只是一个宣传机器。应该给予零可信度。"
+    },
+    {
+      "text": "In 1920, The New York Times claimed rockets couldn't work in space and mocked Robert Goddard for lacking high school knowledge. It took them 49 years to print a correction, after Apollo 11 was already on its way to the Moon.\n\nNow SpaceX is catching boosters out of the sky, and https://t.co/x1OYxz4mHb",
+      "link": "https://x.com/teslaownersSV/status/2138434840147931382",
+      "date": "Thu Dec 31 00:39:30 +0000 2026",
+      "tweet_id": "2138434840147931382",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha0_J7mWAAAy-lM.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha0_J7mWAAAy-lM.jpg?format=jpg&name=large",
+          "local": "2138434840147931382_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha0_J7mWAAAy-lM.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha0_J7mWAAAy-lM.jpg?format=jpg&name=large",
+          "local": "2138434840147931382_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "1920年，《纽约时报》声称火箭无法在太空中工作，并嘲笑罗伯特·戈达德缺乏高中知识。在阿波罗 11 号已经踏上月球之旅后，他们花了 49 年才打印出更正版。\n\n现在 SpaceX 正在从天上捕获助推器，https://t.co/x1OYxz4mHb"
+    },
+    {
+      "text": "BREAKING: FSD 15.2.1 is downloading on my Cybertruck https://t.co/4teBusvAU8",
+      "link": "https://x.com/teslaownersSV/status/2138425204875620766",
+      "date": "Thu Dec 31 00:01:13 +0000 2026",
+      "tweet_id": "2138425204875620766",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha02ZAgbsAA8DaE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha02ZAgbsAA8DaE.jpg?format=jpg&name=large",
+          "local": "2138425204875620766_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha02ZAgbsAA8DaE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha02ZAgbsAA8DaE.jpg?format=jpg&name=large",
+          "local": "2138425204875620766_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发事件：FSD 15.2.1 正在我的 Cyber​​truck 上下载 https://t.co/4teBusvAU8"
+    },
     {
       "text": "Humanity can keep making life better, and history gives us good reason to be optimistic as another year comes to a close.\n\n@elonmusk in 2019: \"If you're a student of history, when else would you really want to be alive? Now's the best time, pretty much.\"\n\nHe said that at https://t.co/CY2EL1ErCs",
       "link": "https://x.com/teslaownersSV/status/2138396670060564754",
@@ -37,6 +324,27 @@
       },
       "ctx_done": 1,
       "text_zh": "RT @mayemusk：20 年来，《纽约时报》和大多数 MSM 一直对埃隆和他的公司充满仇恨和不诚实。我在我的书中写到了这一点……"
+    },
+    {
+      "text": "💯",
+      "link": "https://x.com/elonmusk/status/2138387477874213348",
+      "date": "Wed Dec 30 21:31:18 +0000 2026",
+      "tweet_id": "2138387477874213348",
+      "quoted": {
+        "user": "TheRabbitHole",
+        "text": "The New York Times is captured by the Woke Mind Virus",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HazeQStbgAAKISU.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/HazeQStbgAAKISU.jpg?name=orig",
+            "local": "2138387477874213348q_0.jpg"
+          }
+        ],
+        "text_zh": "《纽约时报》被“觉醒病毒”占领"
+      },
+      "ctx_done": 1,
+      "text_zh": "💯"
     },
     {
       "text": "RT @parisofprairie: https://t.co/t9yKHqdwPp",
@@ -478,6 +786,64 @@
       ],
       "ctx_done": 1,
       "text_zh": "2026 年，@elonmusk 的公司将许多“有一天”变成了现实。 Tesla 将 Cyber​​cab 和 Optimus 投入生产，并制造了其第 1000 万辆汽车，而 Neuralink 的 LINK 关键试验获得了 FDA 的批准。\n\n批评者多年来一直说星舰永远不会完全 https://t.co/gvnTcGg30D"
+    },
+    {
+      "text": "Cruising on FSD (V15.2) in my Cybertruck when a Toyota Tundra suddenly loses its ladder on the 91 Freeway. FSD dodged it, missing it by what looked like just inches. 😳\nYou can't make this stuff up. https://t.co/AjIGpaOvip",
+      "link": "https://x.com/TeslaOneClub/status/2138123171589149121",
+      "date": "Wed Dec 30 04:01:03 +0000 2026",
+      "tweet_id": "2138123171589149121",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138123065691385856/vid/avc1/2160x3840/qSbNye3lyF5SifsI.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138123065691385856/img/TEjQRLJQSQGXbf5Z.jpg",
+          "local": "2138123171589149121_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZaaQAAt3JT.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZaaQAAt3JT.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZdbUAADpwB.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZdbUAADpwB.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZca4AAXKz-.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZca4AAXKz-.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_3.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138123065691385856/vid/avc1/2160x3840/qSbNye3lyF5SifsI.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138123065691385856/img/TEjQRLJQSQGXbf5Z.jpg",
+          "local": "2138123171589149121_4.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZaaQAAt3JT.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZaaQAAt3JT.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_5.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZdbUAADpwB.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZdbUAADpwB.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_6.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HawjmZca4AAXKz-.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/HawjmZca4AAXKz-.jpg?format=jpg&name=large",
+          "local": "2138123171589149121_7.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "在我的 Cyber​​truck 上使用 FSD (V15.2) 巡航时，一辆丰田坦途 (Toyota Tundra) 突然在 91 号高速公路上失去了梯子。 FSD 躲开了它，但距离看起来只有几英寸。 😳\n你无法编造这些东西。 https://t.co/AjIGpaOvip"
     },
     {
       "text": "Dear Tesla family\nThese guy slammed this door into a Tesla at Target Sunnyvale parking\nDespite having plenty of room\nAnd kept doing stuff while their door kept rubbing against the Tesla \nLet’s help the owner if they are here and their car didn’t get the plate of those guys. \n\nI https://t.co/zKfBso1382",
@@ -3874,364 +4240,6 @@
       },
       "ctx_done": 1,
       "text_zh": "有史以来第一辆 Cyber​​cab 交付给客户"
-    },
-    {
-      "text": "Manual drive! https://t.co/jmMNfJxl3l",
-      "link": "https://x.com/MattHolm3/status/2135783128459313567",
-      "date": "Wed Dec 23 17:02:33 +0000 2026",
-      "tweet_id": "2135783128459313567",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135782608931893249/vid/avc1/1080x1920/MgCM3FXN-ZGyD1cm.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135782608931893249/img/qID5QrRnBuK9RK8P.jpg",
-          "local": "2135783128459313567_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135782608931893249/vid/avc1/1080x1920/MgCM3FXN-ZGyD1cm.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135782608931893249/img/qID5QrRnBuK9RK8P.jpg",
-          "local": "2135783128459313567_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "手动驾驶！ https://t.co/jmMNfJxl3l"
-    },
-    {
-      "text": "Arrived! https://t.co/8vTTqO9Duy",
-      "link": "https://x.com/MattHolm3/status/2135781925860110636",
-      "date": "Wed Dec 23 16:57:46 +0000 2026",
-      "tweet_id": "2135781925860110636",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
-          "local": "2135781925860110636_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135781798172925952/vid/avc1/1080x1920/_zsaDq_2HnaghyjH.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg",
-          "local": "2135781925860110636_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "到达的！ https://t.co/8vTTqO9Duy"
-    },
-    {
-      "text": "The world’s first Tesla Cybercab. A historic moment. Grab some gear!\nShop the exclusive CYBR ONE collection: https://t.co/mL5FdCgeJh\nThe beginning of a new era in transportation with commemorative gear inspired by the world’s first Cybercab delivery in Austin,TX.\nP.S. A special https://t.co/TLdOlY8D7I",
-      "link": "https://x.com/MattHolm3/status/2135781328251412559",
-      "date": "Wed Dec 23 16:55:24 +0000 2026",
-      "tweet_id": "2135781328251412559",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135781182750990336/vid/avc1/1080x1920/JcaNQ7AWUuOnOod-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781182750990336/img/7C68_I_N1bPpSRXW.jpg",
-          "local": "2135781328251412559_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135781182750990336/vid/avc1/1080x1920/JcaNQ7AWUuOnOod-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135781182750990336/img/7C68_I_N1bPpSRXW.jpg",
-          "local": "2135781328251412559_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "世界上第一辆特斯拉 Cyber​​cab。一个历史性的时刻。拿一些装备！\n购买独家 CYBR ONE 系列：https://t.co/mL5FdCgeJh\n交通运输新时代的开始，纪念装备的灵感源自德克萨斯州奥斯汀全球首个网约车交付。\n附：特别的 https://t.co/TLdOlY8D7I"
-    },
-    {
-      "text": "AOC on Elon Musk: \"This dude is probably one of the most unintelligent billionaires I have ever met or seen or witnessed.\"\n\nFate loves irony 🤪🤡 https://t.co/me42BhSIzg",
-      "link": "https://x.com/teslaownersSV/status/2135780068265758877",
-      "date": "Wed Dec 23 16:50:23 +0000 2026",
-      "tweet_id": "2135780068265758877",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135780043901034496/pu/vid/avc1/1280x720/AFnzWNf7UHMv7ZEB.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135780043901034496/pu/img/B4h7yPa7s5wTE96r.jpg",
-          "local": "2135780068265758877_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135780043901034496/pu/vid/avc1/1280x720/AFnzWNf7UHMv7ZEB.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135780043901034496/pu/img/B4h7yPa7s5wTE96r.jpg",
-          "local": "2135780068265758877_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "AOC 评价埃隆·马斯克：“这个家伙可能是我见过、见过或目睹过的最愚蠢的亿万富翁之一。”\n\n命运喜欢讽刺🤪🤡 https://t.co/me42BhSIzg"
-    },
-    {
-      "text": "RT @teslaownersSV: Starship Double Catch? Switzerland FSD &amp; Tesla's $25B Texas Bet | Tesla Beat #175 w/ @sjvtesla @matthewdr https://t.co/s…",
-      "link": "https://x.com/teslaownersSV/status/2135773680487850430",
-      "date": "Wed Dec 23 16:25:00 +0000 2026",
-      "tweet_id": "2135773680487850430",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：星舰双重捕获？瑞士 FSD 和特斯拉在德克萨斯州的 $25B 赌注 | Tesla Beat #175 w/ @sjvtesla @matthewdr https://t.co/s…"
-    },
-    {
-      "text": "RT @MatthewDR: LIMITED EDITION WEDNESDAY POD!\n\nTesla Beat is live: first cybercab deliveries, Swiss FSD, Dual Rocket Catch $SPCX $TSLA",
-      "link": "https://x.com/teslaownersSV/status/2135770835432665186",
-      "date": "Wed Dec 23 16:13:42 +0000 2026",
-      "tweet_id": "2135770835432665186",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Starship Double Catch? Switzerland FSD & Tesla's $25B Texas Bet | Tesla Beat #175 w/ @sjvtesla @matthewdr https://x.com/i/broadcasts/2LPEmvmBzmmoEJ",
-        "text_zh": "星舰双抓？瑞士 FSD 和特斯拉在德克萨斯州的 $25B 赌注 | Tesla Beat #175 w/ @sjvtesla @matthewdr https://x.com/i/broadcasts/2LPEmvmBzmmoEJ"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @MatthewDR：限量版周三播客！\n\nTesla Beat 上线：首批网约车交付、Swiss FSD、Dual Rocket Catch $SPCX $TSLA"
-    },
-    {
-      "text": "LIMITED EDITION WEDNESDAY POD!\n\nTesla Beat is live: first cybercab deliveries, Swiss FSD, Dual Rocket Catch $SPCX $TSLA",
-      "link": "https://x.com/MatthewDR/status/2135768135194251413",
-      "date": "Wed Dec 23 16:02:58 +0000 2026",
-      "tweet_id": "2135768135194251413",
-      "ctx_done": 1,
-      "text_zh": "周三限量版 Pod！\n\nTesla Beat 上线：首批网约车交付、Swiss FSD、Dual Rocket Catch $SPCX $TSLA"
-    },
-    {
-      "text": "Starship Double Catch? Switzerland FSD &amp; Tesla's $25B Texas Bet | Tesla Beat #175 w/ @sjvtesla @matthewdr https://t.co/sJYbosBY5U",
-      "link": "https://x.com/teslaownersSV/status/2135767689872224326",
-      "date": "Wed Dec 23 16:01:12 +0000 2026",
-      "tweet_id": "2135767689872224326",
-      "ctx_done": 1,
-      "text_zh": "星舰双抓？瑞士 FSD 和特斯拉在德克萨斯州的 $25B 赌注 | Tesla Beat #175 w/ @sjvtesla @matthewdr https://t.co/sJYbosBY5U"
-    },
-    {
-      "text": "2017: Boeing's CEO said Boeing would beat SpaceX to Mars. @elonmusk replied \"Do it.\"\n2026: SpaceX just caught Booster 23 and Ship 43 back at the tower on the same flight.\nArticle: CNBC, Dec 8, 2017 https://t.co/S5JnJ8BOY0",
-      "link": "https://x.com/teslaownersSV/status/2135583654651035840",
-      "date": "Wed Dec 23 03:49:55 +0000 2026",
-      "tweet_id": "2135583654651035840",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135583630567284736/vid/avc1/1920x1080/eDhJ-TWxi7vAGjHI.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135583630567284736/img/fDX5DAdPAauR7mCe.jpg",
-          "local": "2135583654651035840_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135583630567284736/vid/avc1/1920x1080/eDhJ-TWxi7vAGjHI.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135583630567284736/img/fDX5DAdPAauR7mCe.jpg",
-          "local": "2135583654651035840_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2017 年：波音公司首席执行官表示，波音公司将击败 SpaceX 登上火星。 @elonmusk 回复“做吧”。\n2026 年：SpaceX 刚刚在同一次航班上将 Booster 23 和 Ship 43 送回了塔楼。\n文章：CNBC，2017 年 12 月 8 日 https://t.co/S5JnJ8BOY0"
-    },
-    {
-      "text": "Starship Flight 16, from liftoff to the Ship 43 catch at Starbase. https://t.co/7FLnOGR5P0",
-      "link": "https://x.com/teslaownersSV/status/2135581308772589654",
-      "date": "Wed Dec 23 03:40:35 +0000 2026",
-      "tweet_id": "2135581308772589654",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135581257501401088/vid/avc1/1080x1920/TwtPBVpKm-JZNqN_.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135581257501401088/img/ygmdBT3Dvfc91ub-.jpg",
-          "local": "2135581308772589654_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135581257501401088/vid/avc1/1080x1920/TwtPBVpKm-JZNqN_.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135581257501401088/img/ygmdBT3Dvfc91ub-.jpg",
-          "local": "2135581308772589654_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "星舰 16 号航班，从升空到 Starbase 的 43 号飞船。 https://t.co/7FLnOGR5P0"
-    },
-    {
-      "text": "2017: Boeing's CEO said Boeing would beat SpaceX to Mars. Elon replied \"Do it.\"\n\n2026: SpaceX just caught Booster 23 and Ship 43 back at the tower on the same flight.\n\nArticle: CNBC, Dec 8, 2017\nVideo: SpaceX https://t.co/34yObu6LiU",
-      "link": "https://x.com/teslaownersSV/status/2135576848771788821",
-      "date": "Wed Dec 23 03:22:52 +0000 2026",
-      "tweet_id": "2135576848771788821",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135576827322089472/pu/vid/avc1/1280x720/DcPZvH5sWEcCZw3l.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135576827322089472/pu/img/jNeJE2qE3kL9oOHA.jpg",
-          "local": "2135576848771788821_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135576827322089472/pu/vid/avc1/1280x720/DcPZvH5sWEcCZw3l.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135576827322089472/pu/img/jNeJE2qE3kL9oOHA.jpg",
-          "local": "2135576848771788821_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2017 年：波音公司首席执行官表示，波音公司将击败 SpaceX 登上火星。埃隆回答说：“做吧。”\n\n2026 年：SpaceX 刚刚在同一次航班上将 Booster 23 和 Ship 43 送回了塔楼。\n\n文章：CNBC，2017 年 12 月 8 日\n视频：SpaceX https://t.co/34yObu6LiU"
-    },
-    {
-      "text": "BREAKING: Personal Cybercab deliveries are happening tomorrow. Let’s go.",
-      "link": "https://x.com/teslaownersSV/status/2135573842378785226",
-      "date": "Wed Dec 23 03:10:55 +0000 2026",
-      "tweet_id": "2135573842378785226",
-      "quoted": {
-        "user": "MattHolm3",
-        "text": "Santa’s coming down the chimney early!!!!! https://t.co/AqzLUL48cp",
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135570988502822912/vid/avc1/1080x1920/wfa9weW_CKibZTuh.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135570988502822912/img/JYQ3f0jhNkxJ_N2j.jpg",
-            "local": "2135573842378785226q_0.jpg"
-          },
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135570988502822912/vid/avc1/1080x1920/wfa9weW_CKibZTuh.mp4",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135570988502822912/img/JYQ3f0jhNkxJ_N2j.jpg",
-            "local": "2135573842378785226q_1.jpg"
-          }
-        ],
-        "text_zh": "圣诞老人提早从烟囱下来了！！！！ https://t.co/AqzLUL48cp"
-      },
-      "ctx_done": 1,
-      "text_zh": "突发新闻：明天将进行个人网约车送货。我们走吧。"
-    },
-    {
-      "text": "RT @sa_futurist: Delivery confirmed for tomorrow. https://t.co/P2Q6nMbfsg",
-      "link": "https://x.com/teslaownersSV/status/2135573626800021570",
-      "date": "Wed Dec 23 03:10:04 +0000 2026",
-      "tweet_id": "2135573626800021570",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=large",
-          "local": "2135573626800021570_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=large",
-          "local": "2135573626800021570_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @sa_futurist：明天发货已确认。 https://t.co/P2Q6nMbfsg"
-    },
-    {
-      "text": "Delivery confirmed for tomorrow. https://t.co/P2Q6nMbfsg",
-      "link": "https://x.com/sa_futurist/status/2135572027159548033",
-      "date": "Wed Dec 23 03:03:42 +0000 2026",
-      "tweet_id": "2135572027159548033",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=large",
-          "local": "2135572027159548033_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaMTaYtb0AAJGwI.jpg?format=jpg&name=large",
-          "local": "2135572027159548033_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "已确认明天发货。 https://t.co/P2Q6nMbfsg"
-    },
-    {
-      "text": "ALTIMETER CAPITAL CEO BRAD GERSTNER: \nSays @elonmusk and Gwynne Shotwell made the impossible possible for 10 million kids\n\"Now we find out yesterday, two shares of SpaceX. Imagine this. People told me for two years this was impossible, but with the help of Elon and Gwynne https://t.co/7OobEDIRFa",
-      "link": "https://x.com/teslaownersSV/status/2135571130828369966",
-      "date": "Wed Dec 23 03:00:09 +0000 2026",
-      "tweet_id": "2135571130828369966",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135571115980517376/vid/avc1/1280x720/AmxI_6UlalZdnwH-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135571115980517376/img/P_MrqzOun8uEXSMq.jpg",
-          "local": "2135571130828369966_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135571115980517376/vid/avc1/1280x720/AmxI_6UlalZdnwH-.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135571115980517376/img/P_MrqzOun8uEXSMq.jpg",
-          "local": "2135571130828369966_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "ALTIMETER CAPITAL 首席执行官布拉德·格斯特纳： \n说 @elonmusk 和 Gwynne Shotwell 让 1000 万孩子将不可能变为可能\n“现在我们昨天发现了 SpaceX 的两股。想象一下。两年来人们告诉我这是不可能的，但在埃隆和格温的帮助下 https://t.co/7OobEDIRFa"
-    },
-    {
-      "text": "Santa’s coming down the chimney early!!!!! https://t.co/AqzLUL48cp",
-      "link": "https://x.com/MattHolm3/status/2135571054772805990",
-      "date": "Wed Dec 23 02:59:51 +0000 2026",
-      "tweet_id": "2135571054772805990",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135570988502822912/vid/avc1/1080x1920/wfa9weW_CKibZTuh.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135570988502822912/img/JYQ3f0jhNkxJ_N2j.jpg",
-          "local": "2135571054772805990_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135570988502822912/vid/avc1/1080x1920/wfa9weW_CKibZTuh.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135570988502822912/img/JYQ3f0jhNkxJ_N2j.jpg",
-          "local": "2135571054772805990_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "圣诞老人提早从烟囱下来了！！！！ https://t.co/AqzLUL48cp"
-    },
-    {
-      "text": "\"Is there a greater patriot in America than @elonmusk ? I mean, first, he dedicates the first half of last year to DOGE and finding all, exposing all the billions, if not trillions of dollars of waste in the government. And then he's vilified by the left for doing that. You'd https://t.co/THpjdox7XF",
-      "link": "https://x.com/teslaownersSV/status/2135564950089367793",
-      "date": "Wed Dec 23 02:35:35 +0000 2026",
-      "tweet_id": "2135564950089367793",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135564935300313088/vid/avc1/1280x720/uaUWRHxfcwDbK5Mn.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135564935300313088/img/U6bIYheAgOEKtMrG.jpg",
-          "local": "2135564950089367793_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135564935300313088/vid/avc1/1280x720/uaUWRHxfcwDbK5Mn.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135564935300313088/img/U6bIYheAgOEKtMrG.jpg",
-          "local": "2135564950089367793_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“美国还有比@elonmusk更伟大的爱国者吗？我的意思是，首先，他把去年上半年的时间奉献给了DOGE，并发现并揭露了政府中所有数十亿甚至数万亿美元的浪费。然后他因为这样做而受到左派的诽谤。你会https://t.co/THpjdox7XF"
-    },
-    {
-      "text": "Up close with the Tesla Roadster Thrust at Santana Row. \n\nFour rear cold-gas thrusters and underbody suction fans built for over 2 G cornering and 0 to 60 in under 0.9 seconds. \n\nNot fire, literally gas. https://t.co/33VMBJ0imW",
-      "link": "https://x.com/teslaownersSV/status/2135562352900841859",
-      "date": "Wed Dec 23 02:25:16 +0000 2026",
-      "tweet_id": "2135562352900841859",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135562295719915520/vid/avc1/1080x1920/LOQCxhcKTM_UBfJw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135562295719915520/img/QO2Hh1iWZfw-u0r-.jpg",
-          "local": "2135562352900841859_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135562295719915520/vid/avc1/1080x1920/LOQCxhcKTM_UBfJw.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135562295719915520/img/QO2Hh1iWZfw-u0r-.jpg",
-          "local": "2135562352900841859_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在 Santana Row 近距离观看 Tesla Roadster Thrust。 \n\n四个后冷气推进器和车底吸风风扇专为超过 2 G 转弯而设计，并可在 0.9 秒内从 0 加速到 60 英里。 \n\n不是火，而是气体。 https://t.co/33VMBJ0imW"
-    },
-    {
-      "text": "RT @SjvTesla: Seeing the actual Roadster in person is inspiring and even though I can't afford it I loved watching how wide-eyed even adult…",
-      "link": "https://x.com/teslaownersSV/status/2135559211031671021",
-      "date": "Wed Dec 23 02:12:47 +0000 2026",
-      "tweet_id": "2135559211031671021",
-      "ctx_done": 1,
-      "text_zh": "RT @SjvTesla：亲眼目睹真正的 Roadster 是鼓舞人心的，尽管我买不起，但我喜欢看成年人如何睁大眼睛……"
     }
   ]
 }
