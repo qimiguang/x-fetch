@@ -1,8 +1,428 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2027-01-01T06:11:48Z",
+  "updated_at": "2027-01-01T17:18:48Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Grok 5 Max ranks #1 in life sciences on Artificial Analysis' Terminal-Bench-Science with 80.7%, ahead of GPT-6.3 Astra at 71.9%.\n\nCritics said xAI started years late, yet Grok 5 jumped from 13% for Grok 4.7 to 79% across all of this benchmark's science tasks, where it ranks #3. https://t.co/yKPZlCeNaI",
+      "link": "https://x.com/teslaownersSV/status/2139047536480370783",
+      "date": "Fri Jan 01 17:14:08 +0000 2027",
+      "tweet_id": "2139047536480370783",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9sZkMWAAE55zU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9sZkMWAAE55zU.jpg?format=jpg&name=large",
+          "local": "2139047536480370783_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9sZkMWAAE55zU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9sZkMWAAE55zU.jpg?format=jpg&name=large",
+          "local": "2139047536480370783_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 Max 在人工分析终端基准科学的生命科学领域以 80.7% 的得票率排名第一，领先于 GPT-6.3 Astra 的 71.9%。\n\n批评者称 xAI 起步较晚，但 Grok 5 在所有基准科学任务中的占比从 Grok 4.7 的 13% 跃升至 79%，排名第三。 https://t.co/yKPZlCeNAI"
+    },
+    {
+      "text": "Grok 5 Max is in the 97th percentile for truthfulness on Artificial Analysis' AA-PersonalityBench, ahead of Claude Opus 5.6 at the 89th and GPT-6.3 Astra at the 77th.\n\nCritics doubted that Grok would give reliable factual answers, but this test rewards responses that are accurate https://t.co/5zp5UCXJEq",
+      "link": "https://x.com/teslaownersSV/status/2139038458832163087",
+      "date": "Fri Jan 01 16:38:04 +0000 2027",
+      "tweet_id": "2139038458832163087",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9kJLEWoAAC8XZ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9kJLEWoAAC8XZ.jpg?format=jpg&name=large",
+          "local": "2139038458832163087_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9kJLEWoAAC8XZ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9kJLEWoAAC8XZ.jpg?format=jpg&name=large",
+          "local": "2139038458832163087_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "在人工分析的 AA-PersonalityBench 上，Grok 5 Max 的真实性排在第 97 位，领先于第 89 位的 Claude Opus 5.6 和第 77 位的 GPT-6.3 Astra。\n\n批评者怀疑 Grok 能否给出可靠的事实答案，但该测试奖励准确的回答 https://t.co/5zp5UCXJEq"
+    },
+    {
+      "text": "NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kernels leaderboard with a score of 107.56 out of 150.\n\nClaude Opus 5.6 ranks second with 89.45.\nGemini 4 Neon follows with 71.80.\nGPT-6.3 Astra scores 71.48.\n\nGrok 5 leads the benchmark by a significant margin, showcasing https://t.co/RZKIT3yWLI",
+      "link": "https://x.com/teslaownersSV/status/2139033279944966372",
+      "date": "Fri Jan 01 16:17:29 +0000 2027",
+      "tweet_id": "2139033279944966372",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9fYw8bcAAG0ng.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9fYw8bcAAG0ng.jpg?format=jpg&name=large",
+          "local": "2139033279944966372_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9fYw8bcAAG0ng.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9fYw8bcAAG0ng.jpg?format=jpg&name=large",
+          "local": "2139033279944966372_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：Grok 5 在 FrontierRSI v1.2 Kernels 排行榜上以 107.56 分（满分 150 分）位居榜首。\n\nClaude Opus 5.6 以 89.45 排名第二。\nGemini 4 Neon 紧随其后，得分为 71.80。\nGPT-6.3 Astra 得分 71.48。\n\nGrok 5 大幅领先基准测试，展示 https://t.co/RZKIT3yWLI"
+    },
+    {
+      "text": "NEWS: Grok 5 takes the lead on the FrontierRSI v1.2 leaderboard, outperforming competing AI models in research tasks focused on improving AI systems.\n\nGrok 5 scored 83.44, ahead of GPT-6.3 Astra at 80.41 and Claude Opus 5.6 at 63.45.\nThe benchmark evaluates 24 open-ended research https://t.co/stRQVIhYcQ",
+      "link": "https://x.com/teslaownersSV/status/2139031830942961864",
+      "date": "Fri Jan 01 16:11:44 +0000 2027",
+      "tweet_id": "2139031830942961864",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9dr1Ka0AAyl4j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9dr1Ka0AAyl4j.jpg?format=jpg&name=large",
+          "local": "2139031830942961864_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9dr1Ka0AAyl4j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9dr1Ka0AAyl4j.jpg?format=jpg&name=large",
+          "local": "2139031830942961864_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：Grok 5 在 FrontierRSI v1.2 排行榜上处于领先地位，在专注于改进人工智能系统的研究任务中优于竞争的人工智能模型。\n\nGrok 5 得分为 83.44，领先于 GPT-6.3 Astra（80.41）和 Claude Opus 5.6（63.45）。\n该基准评估了 24 项开放式研究 https://t.co/stRQVIhYcQ"
+    },
+    {
+      "text": "NEWS: Tesla Model Y became France’s best-selling vehicle across all powertrains in December 2026.\n\nTesla recorded 13,750 new-car registrations in France, a 608% year-over-year increase.\nThis set a new monthly record, surpassing the previous peak of 9,572 registrations.\n\nA strong https://t.co/qQXcsg5CY0",
+      "link": "https://x.com/teslaownersSV/status/2139025425359852029",
+      "date": "Fri Jan 01 15:46:17 +0000 2027",
+      "tweet_id": "2139025425359852029",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9YRKubIAAfpDu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9YRKubIAAfpDu.jpg?format=jpg&name=large",
+          "local": "2139025425359852029_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9YRKubIAAfpDu.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9YRKubIAAfpDu.jpg?format=jpg&name=large",
+          "local": "2139025425359852029_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：2026 年 12 月，特斯拉 Model Y 成为法国所有动力系统中最畅销的汽车。\n\n特斯拉在法国的新车注册量为 13,750 辆，同比增长 608%。\n这创下了新的月度记录，超过了之前 9,572 人的注册峰值。\n\n强大的https://t.co/qQXcsg5CY0"
+    },
+    {
+      "text": "Grok 5 scores 84.0% on Mercor's APEX-Agents 1.1, up from 70.0% for Grok 4.7, just behind Gemini 4 Carbon at 84.2%.\n\nCritics said xAI trailed other labs, yet Adam Sadovsky found Grok 5 \"really strong\" on LAB 2.0 legal tasks that haven't been made public.\n\nDatabricks also reports a https://t.co/eHupHpwXMk",
+      "link": "https://x.com/teslaownersSV/status/2139025056931975292",
+      "date": "Fri Jan 01 15:44:49 +0000 2027",
+      "tweet_id": "2139025056931975292",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9X9FqXAAA19nk.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9X9FqXAAA19nk.jpg?format=jpg&name=large",
+          "local": "2139025056931975292_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9X9FqXAAA19nk.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9X9FqXAAA19nk.jpg?format=jpg&name=large",
+          "local": "2139025056931975292_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 Mercor 的 APEX-Agents 1.1 上的得分为 84.0%，高于 Grok 4.7 的 70.0%，仅落后于 Gemini 4 Carbon 的 84.2%。\n\n批评者称 xAI 落后于其他实验室，但 Adam Sadovsky 发现 Grok 5 在尚未公开的 LAB 2.0 法律任务上“非常强大”。\n\nDatabricks 还报告了 https://t.co/eHupHpwXMk"
+    },
+    {
+      "text": "Grok 5 Max ranks #1 on threejseval, where blind votes judge the 3D scenes AI models build with code.\n\nCritics said xAI started years late, yet Grok 5 Max is ahead of Claude Opus 5.6 High at $0.69 per eval versus $1.90, and leads 8 of the 16 scenes.\n\nBuilders can now generate https://t.co/WuR7PmPkc0",
+      "link": "https://x.com/teslaownersSV/status/2139024647093997978",
+      "date": "Fri Jan 01 15:43:11 +0000 2027",
+      "tweet_id": "2139024647093997978",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9XlNSXMAAHuog.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9XlNSXMAAHuog.jpg?format=jpg&name=large",
+          "local": "2139024647093997978_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9XlNSXMAAHuog.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha9XlNSXMAAHuog.jpg?format=jpg&name=large",
+          "local": "2139024647093997978_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 Max 在 Threejseval 上排名第一，其中盲投票评判用代码构建的 3D 场景 AI 模型。\n\n批评者称 xAI 起步晚了几年，但 Grok 5 Max 领先于 Claude Opus 5.6 High，每次评估为 0.69 美元，而每次评估为 1.90 美元，并且在 16 个场景中领先 8 个。\n\n构建者现在可以生成 https://t.co/WuR7PmPkc0"
+    },
+    {
+      "text": "RT @TeslaOwners_JP: 🎍あけましておめでとうございます\n\n昨年のX Takeover Japan 2026は延べ2,374名がご参加🎉\nご来場・出展の皆さま、国内外のオーナーズクラブ、ボランティアの皆さまに感謝を込めて公式ダイジェストを贈ります🎬\n\nhttps…",
+      "link": "https://x.com/teslaownersSV/status/2139021565916549279",
+      "date": "Fri Jan 01 15:30:57 +0000 2027",
+      "tweet_id": "2139021565916549279",
+      "ctx_done": 1,
+      "text_zh": "RT @TeslaOwners_JP：🎍新年快乐\n\n去年的X Takeover Japan 2026共有2,374名参与者🎉\n我们谨通过一份官方摘要向所有参观者和参展商、国内外业主俱乐部和志愿者表示感谢。\n\nhttps…"
+    },
+    {
+      "text": "On October 5, 2012, @elonmusk joined NASA Administrator Charles Bolden for a Google+ Hangout, two days before SpaceX launched its first official cargo resupply mission to the International Space Station. Asked about sending people rather than robots to Mars, he described a much https://t.co/6KEwRaMfzd",
+      "link": "https://x.com/teslaownersSV/status/2138994938855473555",
+      "date": "Fri Jan 01 13:45:08 +0000 2027",
+      "tweet_id": "2138994938855473555",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138994920211767296/pu/vid/avc1/1920x1080/_izrX8RAsnBj6PXo.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138994920211767296/pu/img/bmd2Pd4eifTTuNGx.jpg",
+          "local": "2138994938855473555_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138994920211767296/pu/vid/avc1/1920x1080/_izrX8RAsnBj6PXo.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138994920211767296/pu/img/bmd2Pd4eifTTuNGx.jpg",
+          "local": "2138994938855473555_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "2012 年 10 月 5 日，@elonmusk 与 NASA 局长查尔斯·博尔登 (Charles Bolden) 一起参加了 Google+ 环聊，两天前，SpaceX 向国际空间站发射了首次正式货物补给任务。当被问及将人而不是机器人送往火星时，他描述了很多 https://t.co/6KEwRaMfzd"
+    },
+    {
+      "text": "At SXSW 2018, @elonmusk explained how he splits his time at SpaceX, spending most of it on engineering and design while Gwynne Shotwell runs the business side. His point was that decisions depend on understanding the details, which is easy to overlook once people move into https://t.co/I91ocaxqWi",
+      "link": "https://x.com/teslaownersSV/status/2138979938141138974",
+      "date": "Fri Jan 01 12:45:32 +0000 2027",
+      "tweet_id": "2138979938141138974",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138979920495710208/pu/vid/avc1/1920x1080/8tapcwY2oxf9wlBd.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138979920495710208/pu/img/eLPH5kgLUK6-hWhH.jpg",
+          "local": "2138979938141138974_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138979920495710208/pu/vid/avc1/1920x1080/8tapcwY2oxf9wlBd.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138979920495710208/pu/img/eLPH5kgLUK6-hWhH.jpg",
+          "local": "2138979938141138974_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "在 SXSW 2018 上，@elonmusk 解释了他如何分配在 SpaceX 的时间，将大部分时间花在工程和设计上，而 Gwynne Shotwell 负责业务方面。他的观点是，决策取决于对细节的理解，一旦人们进入 https://t.co/I91ocaxqWi，这一点很容易被忽视"
+    },
+    {
+      "text": "NEWS: Grok 5 is pushing AI capabilities further, with impressive results across engineering, coding, science, and creative generation.\n\nAchieved 85.3% on TeslaBench and 85% on SWE-Marathon.\nScored 60 on the Artificial Analysis Intelligence Index.\nCompetes across coding, knowledge https://t.co/eSrcJZ97NK",
+      "link": "https://x.com/teslaownersSV/status/2138964341303152885",
+      "date": "Fri Jan 01 11:43:33 +0000 2027",
+      "tweet_id": "2138964341303152885",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8gOFZaIAAgdCj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8gOFZaIAAgdCj.jpg?format=jpg&name=large",
+          "local": "2138964341303152885_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8gOFZaIAAgdCj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8gOFZaIAAgdCj.jpg?format=jpg&name=large",
+          "local": "2138964341303152885_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：Grok 5 正在进一步推动人工智能功能，在工程、编码、科学和创意生成方面取得了令人印象深刻的成果。\n\n在 TeslaBench 上达到 85.3%，在 SWE-Marathon 上达到 85%。\n人工智能分析智能指数得分为 60。\n跨编码、知识竞赛 https://t.co/eSrcJZ97NK"
+    },
+    {
+      "text": "Grok 5 Beta is setting a new cost-performance benchmark, delivering leading results across CodeBench 4.1 effort levels while maintaining strong efficiency.\n\nScored 85.3% on TeslaBench and 85% on SWE-Marathon v1.2.\n\nAchieved an overall score of 60 on the Artificial Analysis https://t.co/5wUD4PTuuV",
+      "link": "https://x.com/teslaownersSV/status/2138956870153105441",
+      "date": "Fri Jan 01 11:13:52 +0000 2027",
+      "tweet_id": "2138956870153105441",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8Z5y9bkAAkUc3.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8Z5y9bkAAkUc3.jpg?format=jpg&name=large",
+          "local": "2138956870153105441_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8Z5y9bkAAkUc3.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8Z5y9bkAAkUc3.jpg?format=jpg&name=large",
+          "local": "2138956870153105441_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 Beta 正在设定新的性价比基准，在 CodeBench 4.1 工作水平上提供领先的结果，同时保持强大的效率。\n\n在 TeslaBench 上得分为 85.3%，在 SWE-Marathon v1.2 上得分为 85%。\n\n人工分析总分达到 60 分 https://t.co/5wUD4PTuuV"
+    },
+    {
+      "text": "One Hawaii homeowner cut his monthly power bill from $920 to $93 with solar and Powerwall.\n\nRooftop solar charges the Powerwall by day, and the house runs on that stored energy at night instead of buying it from the utility. Hawaii homes paid 49.68 cents per kWh in October 2026, https://t.co/Oqk1MejgQB",
+      "link": "https://x.com/teslaownersSV/status/2138949689797931142",
+      "date": "Fri Jan 01 10:45:20 +0000 2027",
+      "tweet_id": "2138949689797931142",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138949661922664448/pu/vid/avc1/1920x1080/i9PNOXwkVkGb3CAn.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138949661922664448/pu/img/buu0oqbx_tPzQziw.jpg",
+          "local": "2138949689797931142_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138949661922664448/pu/vid/avc1/1920x1080/i9PNOXwkVkGb3CAn.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138949661922664448/pu/img/buu0oqbx_tPzQziw.jpg",
+          "local": "2138949689797931142_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "一位夏威夷房主使用太阳能和 Powerwall 将每月的电费从 920 美元减少到 93 美元。\n\n屋顶太阳能白天为 Powerwall 充电，晚上房屋使用储存的能量运行，而不是从公用事业公司购买能量。 2026 年 10 月，夏威夷家庭支付的电价为每千瓦时 49.68 美分，https://t.co/Oqk1MejgQB"
+    },
+    {
+      "text": "🎍あけましておめでとうございます\n\n昨年のX Takeover Japan 2026は延べ2,374名がご参加🎉\nご来場・出展の皆さま、国内外のオーナーズクラブ、ボランティアの皆さまに感謝を込めて公式ダイジェストを贈ります🎬\n\nhttps://t.co/rMEU9LdDuO\n\n@teslaownersSV @TeslaClubAT @TeslaOwnersSG @3Wautolifejp https://t.co/b24FYRlZ5I",
+      "link": "https://x.com/TeslaOwners_JP/status/2138948897376788600",
+      "date": "Fri Jan 01 10:42:11 +0000 2027",
+      "tweet_id": "2138948897376788600",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138948623518007296/vid/avc1/3840x2160/5TpULBcVGjdw6Lbl.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138948623518007296/img/Ff3gA5qJw6ytAyFE.jpg",
+          "local": "2138948897376788600_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138948623518007296/vid/avc1/3840x2160/5TpULBcVGjdw6Lbl.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138948623518007296/img/Ff3gA5qJw6ytAyFE.jpg",
+          "local": "2138948897376788600_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "🎍新年快乐\n\n去年的X Takeover Japan 2026共有2,374名参与者🎉\n我们谨通过一份官方摘要向所有参观者和参展商、国内外业主俱乐部和志愿者表示感谢。\n\nhttps://t.co/rMEU9LdDuO\n\n@teslaownersSV @TeslaClubAT @TeslaOwnersSG @3Wautolifejp https://t.co/b24FYRlZ5I"
+    },
+    {
+      "text": "NEWS: Grok 5 beta is now rolling out to Ultra subscribers and invited testers.\n\nAlongside the rollout, users can also get two free weeks of Grok Bot, xAI’s persistent AI agents designed to:\n\nHandle recurring tasks and retain useful memory.\nWork across emails, calendars, files, https://t.co/hT6Fe0ANqT",
+      "link": "https://x.com/teslaownersSV/status/2138943145190805891",
+      "date": "Fri Jan 01 10:19:20 +0000 2027",
+      "tweet_id": "2138943145190805891",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8NVUkbkAAcKGN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8NVUkbkAAcKGN.jpg?format=jpg&name=large",
+          "local": "2138943145190805891_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha8NVUkbkAAcKGN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha8NVUkbkAAcKGN.jpg?format=jpg&name=large",
+          "local": "2138943145190805891_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "新闻：Grok 5 beta 现已向 Ultra 订阅者和受邀测试者推出。\n\n除了推出之外，用户还可以免费获得两周的 Grok Bot，这是 xAI 的持久人工智能代理，旨在：\n\n处理重复性任务并保留有用的记忆。\n跨电子邮件、日历、文件工作，https://t.co/hT6Fe0ANqT"
+    },
+    {
+      "text": "It started with a person in a suit on stage in 2021.\nGen 1 learned to walk and sort objects. Gen 2 got faster, lighter and steadier.\nGen 3 now runs, plays soccer and carries furniture as a team.\nDoubters said Tesla's robot would never work. Now Optimus brings useful autonomous https://t.co/abwbXo28uS",
+      "link": "https://x.com/teslaownersSV/status/2138927065915093487",
+      "date": "Fri Jan 01 09:15:26 +0000 2027",
+      "tweet_id": "2138927065915093487",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138927041193857024/pu/vid/avc1/1080x1920/kdW6We15QiI9Y1Vn.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138927041193857024/pu/img/UQ3fP-qonOM-RE3G.jpg",
+          "local": "2138927065915093487_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138927041193857024/pu/vid/avc1/1080x1920/kdW6We15QiI9Y1Vn.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138927041193857024/pu/img/UQ3fP-qonOM-RE3G.jpg",
+          "local": "2138927065915093487_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "事情要从2021年舞台上一个穿着西装的人开始。\n第一代学会了走路和分类物体。 Gen 2 变得更快、更轻、更稳定。\nGen 3 现在可以作为团队一起跑步、踢足球和搬运家具。\n怀疑者称特斯拉的机器人永远无法工作。现在 Optimus 带来了有用的自主 https://t.co/abwbXo28uS"
+    },
+    {
+      "text": "Epoch AI ranks Colossus 2 as the #1 AI data center in the world, at an estimated 1.475 million H100-equivalents. @elonmusk says even that undercounts it: over 1.2 million Blackwell GPUs are now operational, and 1 million of them are GB300s.\n\nIt went from zero compute in early https://t.co/qTXuk3rhkO",
+      "link": "https://x.com/teslaownersSV/status/2138919420407775508",
+      "date": "Fri Jan 01 08:45:03 +0000 2027",
+      "tweet_id": "2138919420407775508",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha734OFWgAAYQky.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha734OFWgAAYQky.jpg?format=jpg&name=large",
+          "local": "2138919420407775508_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha734OFWgAAYQky.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha734OFWgAAYQky.jpg?format=jpg&name=large",
+          "local": "2138919420407775508_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Epoch AI 将 Colossus 2 列为全球排名第一的人工智能数据中心，估计有 147.5 万 H100 等量。 @elonmusk 表示，即使这样也低估了这一点：目前有超过 120 万个 Blackwell GPU 正在运行，其中 100 万个是 GB300。\n\n它从早期的零计算开始 https://t.co/qTXuk3rhkO"
+    },
+    {
+      "text": "RT @Diana99: Happy New Year everyone!! 2026 was filled with so much great things!! Got to see the sunrise over America’s Mountain on the 25…",
+      "link": "https://x.com/teslaownersSV/status/2138913266734936252",
+      "date": "Fri Jan 01 08:20:36 +0000 2027",
+      "tweet_id": "2138913266734936252",
+      "ctx_done": 1,
+      "text_zh": "RT @Diana99：大家新年快乐！！ 2026 年充满了很多伟大的事情！ 25号去看了美国山上的日出……"
+    },
+    {
+      "text": "HAPPY NEW YEAR! GRATEFUL FOR EACH ONE OF YOU",
+      "link": "https://x.com/teslaownersSV/status/2138912506714394975",
+      "date": "Fri Jan 01 08:17:35 +0000 2027",
+      "tweet_id": "2138912506714394975",
+      "ctx_done": 1,
+      "text_zh": "新年快乐！感谢你们每一个人"
+    },
+    {
+      "text": "Engineering is magic.\n\n@elonmusk https://t.co/yHb5BR1KJo",
+      "link": "https://x.com/teslaownersSV/status/2138911009276383238",
+      "date": "Fri Jan 01 08:11:38 +0000 2027",
+      "tweet_id": "2138911009276383238",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7wOoVW8AEEqV0.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7wOoVW8AEEqV0.jpg?format=jpg&name=large",
+          "local": "2138911009276383238_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7wOoVW8AEEqV0.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7wOoVW8AEEqV0.jpg?format=jpg&name=large",
+          "local": "2138911009276383238_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "工程是魔法。\n\n@elonmusk https://t.co/yHb5BR1KJo"
+    },
+    {
+      "text": "Tesla Singapore is offering a limited-time vehicle financing rate of 1.38% p.a. until January 10, 2027.\n\nThe promotion gives Singapore customers an opportunity to purchase a Tesla with lower financing costs for a limited period. https://t.co/XuztPrzt9w",
+      "link": "https://x.com/teslaownersSV/status/2138907045118259665",
+      "date": "Fri Jan 01 07:55:53 +0000 2027",
+      "tweet_id": "2138907045118259665",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7skD5bMAAxH6U.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7skD5bMAAxH6U.jpg?format=jpg&name=large",
+          "local": "2138907045118259665_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7skD5bMAAxH6U.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7skD5bMAAxH6U.jpg?format=jpg&name=large",
+          "local": "2138907045118259665_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Tesla Singapore 提供年利率 1.38% 的限时汽车融资利率直至 2027 年 1 月 10 日。\n\n此次促销活动让新加坡客户有机会在有限期限内以较低的融资成本购买特斯拉。 https://t.co/XuztPrzt9w"
+    },
     {
       "text": "What are you hoping for in 2027?",
       "link": "https://x.com/teslaownersSV/status/2138877730259406871",
@@ -235,6 +655,256 @@
       },
       "ctx_done": 1,
       "text_zh": "我们迄今为止最重要的一年。 2026 谢谢你。"
+    },
+    {
+      "text": "Happy New Year everyone!! 2026 was filled with so much great things!! Got to see the sunrise over America’s Mountain on the 250th of this Nation with my friends! @MstrHappyJustin and I started Charged by Grace, I went to @theXtakeover taking a cross country trip with https://t.co/n2AuewzpTR",
+      "link": "https://x.com/Diana99/status/2138822483973181790",
+      "date": "Fri Jan 01 02:19:52 +0000 2027",
+      "tweet_id": "2138822483973181790",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mrXoAA_nJT.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mrXoAA_nJT.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mqWIAEMlSU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mqWIAEMlSU.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m1XkAAhUbZ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m1XkAAhUbZ.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mzWEAA4j5j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mzWEAA4j5j.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_3.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5myW4AAfFnX.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5myW4AAfFnX.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_4.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5msXYAAQQ3O.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5msXYAAQQ3O.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_5.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mzXIAABh6E.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mzXIAABh6E.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_6.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mxWUAA8CVU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mxWUAA8CVU.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_7.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9X0AIN9_x.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9X0AIN9_x.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_8.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m1XIAAuyNA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m1XIAAuyNA.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_9.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mxWEAAyFdt.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mxWEAAyFdt.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_10.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9X0AAmKww.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9X0AAmKww.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_11.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mwXAAAtZHx.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mwXAAAtZHx.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_12.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m0XoAA6WV9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m0XoAA6WV9.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_13.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9W4AABkWE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9W4AABkWE.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_14.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m8WkAINr17.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m8WkAINr17.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_15.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5myXUAAGI_G.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5myXUAAGI_G.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_16.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m8XoAAEDGB.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m8XoAAEDGB.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_17.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m_XoAAh2FA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m_XoAAh2FA.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_18.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5nBWsAAkMum.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5nBWsAAkMum.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_19.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mrXoAA_nJT.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mrXoAA_nJT.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_20.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mqWIAEMlSU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mqWIAEMlSU.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_21.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m1XkAAhUbZ.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m1XkAAhUbZ.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_22.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mzWEAA4j5j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mzWEAA4j5j.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_23.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5myW4AAfFnX.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5myW4AAfFnX.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_24.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5msXYAAQQ3O.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5msXYAAQQ3O.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_25.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mzXIAABh6E.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mzXIAABh6E.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_26.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mxWUAA8CVU.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mxWUAA8CVU.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_27.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9X0AIN9_x.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9X0AIN9_x.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_28.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m1XIAAuyNA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m1XIAAuyNA.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_29.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mxWEAAyFdt.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mxWEAAyFdt.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_30.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9X0AAmKww.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9X0AAmKww.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_31.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5mwXAAAtZHx.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5mwXAAAtZHx.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_32.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m0XoAA6WV9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m0XoAA6WV9.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_33.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m9W4AABkWE.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m9W4AABkWE.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_34.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m8WkAINr17.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m8WkAINr17.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_35.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5myXUAAGI_G.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5myXUAAGI_G.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_36.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m8XoAAEDGB.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m8XoAAEDGB.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_37.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5m_XoAAh2FA.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5m_XoAAh2FA.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_38.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6e5nBWsAAkMum.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6e5nBWsAAkMum.jpg?format=jpg&name=large",
+          "local": "2138822483973181790_39.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "大家新年快乐！！ 2026 年充满了很多伟大的事情！和我的朋友们一起在国庆 250 日观看了美国山上的日出！ @MstrHappyJustin 和我开始了 Charged by Grace，我去了 @theXtakeover，通过 https://t.co/n2AuewzpTR 进行了一次越野旅行"
     },
     {
       "text": "JUST IN: President Trump shouts out @elonmusk and his son X from the Mar-a-Lago New Year's Eve stage\n\n\"We have a man that loves sending rockets up... Elon Musk!\"\n\nThe crowd erupted. What a way to close out a year of 141 SpaceX launches.\n\nVideo: @EricLDaugh https://t.co/X6twsNlVsU",
@@ -3797,398 +4467,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "1996 年平安夜，埃隆·马斯克 (Elon Musk) 与家人在美国度过的第一个圣诞节。\n照片：Maye Musk https://t.co/bukt8ZTfBN"
-    },
-    {
-      "text": "Merry Christmas from Elon, Maye, Kimbal, and Tosca Musk.\nPhoto: Maye Musk https://t.co/82MMOP4lNQ",
-      "link": "https://x.com/teslaownersSV/status/2136376771226243421",
-      "date": "Fri Dec 25 08:21:28 +0000 2026",
-      "tweet_id": "2136376771226243421",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaXvWj3XwAA0lwb.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaXvWj3XwAA0lwb.jpg?format=jpg&name=large",
-          "local": "2136376771226243421_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaXvWj3XwAA0lwb.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaXvWj3XwAA0lwb.jpg?format=jpg&name=large",
-          "local": "2136376771226243421_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆、梅耶、金巴尔和托斯卡·马斯克祝圣诞快乐。\n照片：梅耶·马斯克 https://t.co/82MMOP4lNQ"
-    },
-    {
-      "text": "RT @Newsforce: WHAT IF ROCKETS FLEW LIKE AIRLINERS? | THE STACK\n\n‘Rapidly reusable rockets is the holy grail of rocketry.’\n\n@teslaownersSV…",
-      "link": "https://x.com/teslaownersSV/status/2136376433375383669",
-      "date": "Fri Dec 25 08:20:08 +0000 2026",
-      "tweet_id": "2136376433375383669",
-      "ctx_done": 1,
-      "text_zh": "RT @Newsforce：如果火箭像客机一样飞行会怎样？ |堆栈\n\n“快速可重复使用的火箭是火箭技术的圣杯。”\n\n@特斯拉所有者SV…"
-    },
-    {
-      "text": "WHAT IF ROCKETS FLEW LIKE AIRLINERS? | THE STACK\n\n‘Rapidly reusable rockets is the holy grail of rocketry.’\n\n@teslaownersSV compares throwing away a rocket after one flight to blowing up a brand-new Bentley after one drive. https://t.co/pwLVHTv06r",
-      "link": "https://x.com/Newsforce/status/2136375141084897695",
-      "date": "Fri Dec 25 08:15:00 +0000 2026",
-      "tweet_id": "2136375141084897695",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
-          "local": "2136375141084897695_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
-          "local": "2136375141084897695_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "如果火箭像客机一样飞行会怎样？ |堆栈\n\n“快速可重复使用的火箭是火箭技术的圣杯。”\n\n@teslaownersSV 将一次飞行后扔掉一枚火箭与驾驶一次后炸毁一辆全新宾利进行了比较。 https://t.co/pwLVHTv06r"
-    },
-    {
-      "text": "RT @teslaownersSV: Kids are thanking @elonmusk @spacex for SpaceX Shares. https://t.co/9UD4CXK9tN",
-      "link": "https://x.com/teslaownersSV/status/2136370015201108390",
-      "date": "Fri Dec 25 07:54:38 +0000 2026",
-      "tweet_id": "2136370015201108390",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136343558408073216/vid/avc1/720x1280/2aTdGQIjhQSGx3-6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136343558408073216/img/00-rWDovhDx5ljL3.jpg",
-          "local": "2136370015201108390_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136343558408073216/vid/avc1/720x1280/2aTdGQIjhQSGx3-6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136343558408073216/img/00-rWDovhDx5ljL3.jpg",
-          "local": "2136370015201108390_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：孩子们感谢 @elonmusk @spacex 的 SpaceX 股票。 https://t.co/9UD4CXK9tN"
-    },
-    {
-      "text": "RT @MTSmkts: SITUATION DETECTED: Matt Holm, the first private Tesla Cybercab owner, reveals Tesla shipped his Cybercab suggestions overnigh…",
-      "link": "https://x.com/teslaownersSV/status/2136351086663626929",
-      "date": "Fri Dec 25 06:39:25 +0000 2026",
-      "tweet_id": "2136351086663626929",
-      "ctx_done": 1,
-      "text_zh": "RT @MTSmkts：检测到的情况：特斯拉第一位私人 Cyber​​cab 车主马特·霍尔姆 (Matt Holm) 透露，特斯拉连夜发出了他的 Cyber​​cab 建议……"
-    },
-    {
-      "text": "Kids are thanking @elonmusk @spacex for SpaceX Shares. https://t.co/9UD4CXK9tN",
-      "link": "https://x.com/teslaownersSV/status/2136343585499078915",
-      "date": "Fri Dec 25 06:09:36 +0000 2026",
-      "tweet_id": "2136343585499078915",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136343558408073216/vid/avc1/720x1280/2aTdGQIjhQSGx3-6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136343558408073216/img/00-rWDovhDx5ljL3.jpg",
-          "local": "2136343585499078915_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136343558408073216/vid/avc1/720x1280/2aTdGQIjhQSGx3-6.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136343558408073216/img/00-rWDovhDx5ljL3.jpg",
-          "local": "2136343585499078915_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "孩子们感谢 @elonmusk @spacex 的 SpaceX 股票。 https://t.co/9UD4CXK9tN"
-    },
-    {
-      "text": "Seems like @mkbhd has two choices. \n\n1) Capitulate and contribute to a decades worth of a broken promises from @elonmusk\n\n2) give @tesla's FSD the Humane Pin treatment. \n\nHard to see any middle ground on this one.",
-      "link": "https://x.com/ZacksJerryRig/status/2136250427805221151",
-      "date": "Thu Dec 24 23:59:26 +0000 2026",
-      "tweet_id": "2136250427805221151",
-      "ctx_done": 1,
-      "text_zh": "似乎@mkbhd 有两个选择。 \n\n1）投降并助长了@elonmusk几十年来违背的承诺\n\n2) 对@tesla 的FSD 进行Humane Pin 处理。 \n\n在这一点上很难看到任何中间立场。"
-    },
-    {
-      "text": "Welcome to the future!",
-      "link": "https://x.com/elonmusk/status/2136210994770927956",
-      "date": "Thu Dec 24 21:22:44 +0000 2026",
-      "tweet_id": "2136210994770927956",
-      "quoted": {
-        "user": "digijordan",
-        "text": "Why I bought a Tesla…",
-        "media": [
-          {
-            "type": "video",
-            "url": "",
-            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135819806603407360/img/gCpRstPArJrl8y1f.jpg",
-            "local": "2136210994770927956q_0.jpg"
-          }
-        ],
-        "text_zh": "我为什么买特斯拉..."
-      },
-      "ctx_done": 1,
-      "text_zh": "欢迎来到未来！"
-    },
-    {
-      "text": "\"I look at this as such a historic day because I got the opportunity to be the first car delivered to a person that, truly, I think means the end of private vehicle ownership, unless you have an exotic or a classic car and you like it for the novelty of it. For the average person https://t.co/4cUiMQRRNF",
-      "link": "https://x.com/teslaownersSV/status/2136163754391806186",
-      "date": "Thu Dec 24 18:15:01 +0000 2026",
-      "tweet_id": "2136163754391806186",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136163731147022336/pu/vid/avc1/1080x1920/VViDOsu_ZrSAim-n.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136163731147022336/pu/img/4uni35YL51Rr8U8n.jpg",
-          "local": "2136163754391806186_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136163731147022336/pu/vid/avc1/1080x1920/VViDOsu_ZrSAim-n.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136163731147022336/pu/img/4uni35YL51Rr8U8n.jpg",
-          "local": "2136163754391806186_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“我认为这是历史性的一天，因为我有机会成为第一辆交付给某人的汽车，我认为这实际上意味着私家车所有权的终结，除非你拥有一辆异国情调或经典的汽车，并且你喜欢它的新颖性。对于普通人来说 https://t.co/4cUiMQRRNF"
-    },
-    {
-      "text": "RT @SjvTesla: Surprised but not surprised by @MKBHD gymnastics to avoid the hair cut...must be the source of his follower retention 🤷🏾‍♂️ I…",
-      "link": "https://x.com/teslaownersSV/status/2136162778977366469",
-      "date": "Thu Dec 24 18:11:09 +0000 2026",
-      "tweet_id": "2136162778977366469",
-      "quoted": {
-        "user": "MKBHD",
-        "text": "@robotaxi \"regular person\" doing some heavy lifting here",
-        "text_zh": "@robotaxi “普通人”在这里做一些繁重的工作"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @SjvTesla：对@MKBHD 体操以避免剪发感到惊讶但并不感到惊讶......一定是他的追随者保留的来源🤷🏾‍♂️我......"
-    },
-    {
-      "text": "Surprised but not surprised by @MKBHD gymnastics to avoid the hair cut...must be the source of his follower retention 🤷🏾‍♂️ Imagine really trying to save your hair (that's gonna grow back) \nIf @elonmusk didn't even deliver 1 he would have been there screaming TOLD YOU SO, but he https://t.co/MZWyvV8yyc",
-      "link": "https://x.com/SjvTesla/status/2136162448159994197",
-      "date": "Thu Dec 24 18:09:50 +0000 2026",
-      "tweet_id": "2136162448159994197",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136162345248608256/vid/avc1/1080x1920/83eR1gZg1ngZQVYu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136162345248608256/img/bCEgfTwdQXvO1ak0.jpg",
-          "local": "2136162448159994197_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136162345248608256/vid/avc1/1080x1920/83eR1gZg1ngZQVYu.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136162345248608256/img/bCEgfTwdQXvO1ak0.jpg",
-          "local": "2136162448159994197_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "MKBHD",
-        "text": "@robotaxi \"regular person\" doing some heavy lifting here",
-        "text_zh": "@robotaxi “普通人”在这里做一些繁重的工作"
-      },
-      "ctx_done": 1,
-      "text_zh": "对@MKBHD 避免剪发的体操感到惊讶但并不惊讶......一定是他的追随者保留的来源🤷🏾‍♂️ 想象一下你真的在努力拯救你的头发（它会重新长出来） \n如果 @elonmusk 甚至没有交付 1，他就会在那里尖叫着告诉你，但他 https://t.co/MZWyvV8yyc"
-    },
-    {
-      "text": "SITUATION DETECTED: Matt Holm, the first private Tesla Cybercab owner, reveals Tesla shipped his Cybercab suggestions overnight and is already making changes based on his feedback this morning.\n\n\"Well, that's the rapid change. You know how Tesla is. I mean, I gave some feedback https://t.co/YZDrVsu882",
-      "link": "https://x.com/MTSmkts/status/2136149698205651392",
-      "date": "Thu Dec 24 17:19:10 +0000 2026",
-      "tweet_id": "2136149698205651392",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136149353685565440/vid/avc1/1920x1080/WRomrr-u26Qgw_he.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136149353685565440/img/h6OObj1_WP5IoYQE.jpg",
-          "local": "2136149698205651392_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136149353685565440/vid/avc1/1920x1080/WRomrr-u26Qgw_he.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136149353685565440/img/h6OObj1_WP5IoYQE.jpg",
-          "local": "2136149698205651392_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "检测到的情况：特斯拉第一位私人 Cyber​​cab 车主马特·霍尔姆 (Matt Holm) 透露，特斯拉连夜提出了他的 Cyber​​cab 建议，并且已经根据今天早上的反馈进行了更改。\n\n“嗯，这就是快速的变化。你知道特斯拉是怎样的。我的意思是，我提供了一些反馈https://t.co/YZDrVsu882"
-    },
-    {
-      "text": "Under the nose of the Tesla Roadster in the showroom. Low camera looking up at the carbon fiber underside, front wheel, and suspension.\n\n#Tesla #TeslaRoadster #Roadster #EV https://t.co/ez80i8ZWBq",
-      "link": "https://x.com/teslaownersSV/status/2136149395598872773",
-      "date": "Thu Dec 24 17:17:58 +0000 2026",
-      "tweet_id": "2136149395598872773",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136149350090711040/pu/vid/avc1/1080x1920/_L2A0TaqO3-FvRmG.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136149350090711040/pu/img/UlPTtpqj9Ikvri2v.jpg",
-          "local": "2136149395598872773_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136149350090711040/pu/vid/avc1/1080x1920/_L2A0TaqO3-FvRmG.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136149350090711040/pu/img/UlPTtpqj9Ikvri2v.jpg",
-          "local": "2136149395598872773_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在陈列室特斯拉跑车的眼皮底下。低位摄像头仰视碳纤维底面、前轮和悬架。\n\n#特斯拉 #TeslaRoadster #Roadster #EV https://t.co/ez80i8ZWBq"
-    },
-    {
-      "text": "RT @MattHolm3: Awesome chatting w my bro John about cybercab!",
-      "link": "https://x.com/teslaownersSV/status/2136146074683543563",
-      "date": "Thu Dec 24 17:04:46 +0000 2026",
-      "tweet_id": "2136146074683543563",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Meet the First Private Tesla Cybercab Owner (Matt Holm Interview) @mattholm3 https://x.com/i/broadcasts/2OdyYdWmkgkPqb",
-        "text_zh": "认识第一位私人特斯拉 Cyber​​cab 车主（马特·霍尔姆采访）@mattholm3 https://x.com/i/broadcasts/2OdyYdWmkgkPqb"
-      },
-      "ctx_done": 1,
-      "text_zh": "RT @MattHolm3：与我的兄弟约翰谈论网络出租车真是太棒了！"
-    },
-    {
-      "text": "Awesome chatting w my bro John about cybercab!",
-      "link": "https://x.com/MattHolm3/status/2136146027744764210",
-      "date": "Thu Dec 24 17:04:35 +0000 2026",
-      "tweet_id": "2136146027744764210",
-      "quoted": {
-        "user": "teslaownersSV",
-        "text": "Meet the First Private Tesla Cybercab Owner (Matt Holm Interview) @mattholm3 https://x.com/i/broadcasts/2OdyYdWmkgkPqb",
-        "text_zh": "认识第一位私人特斯拉 Cyber​​cab 车主（马特·霍尔姆采访）@mattholm3 https://x.com/i/broadcasts/2OdyYdWmkgkPqb"
-      },
-      "ctx_done": 1,
-      "text_zh": "和我的兄弟约翰谈论网络出租车真是太棒了！"
-    },
-    {
-      "text": "sorry for the brevity, Matt was able to join back after being cut off a couple of times",
-      "link": "https://x.com/teslaownersSV/status/2136143414303564132",
-      "date": "Thu Dec 24 16:54:12 +0000 2026",
-      "tweet_id": "2136143414303564132",
-      "reply_to": "teslaownersSV",
-      "ctx_done": 1,
-      "text_zh": "抱歉抱歉，马特在被切断几次后又重新加入"
-    },
-    {
-      "text": "Meet the First Private Tesla Cybercab Owner (Matt Holm Interview) @mattholm3 https://t.co/wefVBIZhLR",
-      "link": "https://x.com/teslaownersSV/status/2136138474415595522",
-      "date": "Thu Dec 24 16:34:34 +0000 2026",
-      "tweet_id": "2136138474415595522",
-      "ctx_done": 1,
-      "text_zh": "认识第一位私人特斯拉 Cyber​​cab 车主（Matt Holm 采访）@mattholm3 https://t.co/wefVBIZhLR"
-    },
-    {
-      "text": "be @elonmusk \nmove to North America at 17 with $2,000 and a suitcase of books\n\nsleep on an office futon and shower at the YMCA while building Zip2\n\nsell PayPal, take the payout, and instead of retiring put all of it into electric cars and rockets\n\nget laughed out of Russia trying https://t.co/UTKjDhS9jp",
-      "link": "https://x.com/teslaownersSV/status/2136135323193352484",
-      "date": "Thu Dec 24 16:22:03 +0000 2026",
-      "tweet_id": "2136135323193352484",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136135271905378304/vid/avc1/1080x1920/-FB3Mg-KS59sJX9S.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136135271905378304/img/FcklLDOAlRpLtURI.jpg",
-          "local": "2136135323193352484_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136135271905378304/vid/avc1/1080x1920/-FB3Mg-KS59sJX9S.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136135271905378304/img/FcklLDOAlRpLtURI.jpg",
-          "local": "2136135323193352484_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "是@elonmusk \n17 岁时，带着 2,000 美元和一箱书搬到北美\n\n建造 Zip2 时，睡在办公室蒲团上并在 YMCA 淋浴\n\n卖掉 PayPal，拿到付款，然后把所有的钱都投入到电动汽车和火箭中，而不是退休\n\n尝试在俄罗斯被嘲笑 https://t.co/UTKjDhS9jp"
-    },
-    {
-      "text": "Starlink connects volunteer air ambulance flights across remote islands in the Philippines, so pilots and flight nurses can check live weather and line up ground ambulances before they land.\n\nIn Palawan, a boat transfer from an isolated island clinic can take 14 to 20 hours. With https://t.co/LkyoBf925t",
-      "link": "https://x.com/teslaownersSV/status/2136127763266367863",
-      "date": "Thu Dec 24 15:52:00 +0000 2026",
-      "tweet_id": "2136127763266367863",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136127715396714496/pu/vid/avc1/1920x1080/9sO18pPf80MTelV8.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136127715396714496/pu/img/GevhU6w-IzkJe9PJ.jpg",
-          "local": "2136127763266367863_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136127715396714496/pu/vid/avc1/1920x1080/9sO18pPf80MTelV8.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136127715396714496/pu/img/GevhU6w-IzkJe9PJ.jpg",
-          "local": "2136127763266367863_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "星链连接菲律宾偏远岛屿上的志愿空中救护航班，因此飞行员和飞行护士可以在降落前查看实时天气并安排地面救护车。\n\n在巴拉望岛，从孤岛诊所乘船前往可能需要 14 至 20 小时。与 https://t.co/LkyoBf925t"
-    },
-    {
-      "text": "Elon Musk on April 24, 2017, on stage at TED2017 in Vancouver, in conversation with Chris Anderson. Asked why flying cars would not be a better fix for traffic than tunnels, he explained the problem with cars flying overhead.\n\n\"Let's just say that if something's flying over your https://t.co/P4rwxVk5Fy",
-      "link": "https://x.com/teslaownersSV/status/2136099970931405201",
-      "date": "Thu Dec 24 14:01:34 +0000 2026",
-      "tweet_id": "2136099970931405201",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136099946084331520/pu/vid/avc1/1920x1080/X5QHJ1QZQykYb-gH.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136099946084331520/pu/img/Ap3WsTJcVq6fSU5g.jpg",
-          "local": "2136099970931405201_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136099946084331520/pu/vid/avc1/1920x1080/X5QHJ1QZQykYb-gH.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136099946084331520/pu/img/Ap3WsTJcVq6fSU5g.jpg",
-          "local": "2136099970931405201_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2017 年 4 月 24 日，埃隆·马斯克在温哥华 TED2017 的舞台上与克里斯·安德森对话。当被问及为什么飞行汽车不会比隧道更好地解决交通问题时，他解释了汽车飞过头顶的问题。\n\n“这么说吧，如果有东西飞过你的 https://t.co/P4rwxVk5Fy"
-    },
-    {
-      "text": "FORMER WHITE HOUSE PRESS SECRETARY ARI FLEISCHER: Calls @elonmusk \"the genius\" comparing SpaceX's double catch to California's high-speed rail\n\n\"The purpose of spending the money is to put people on a train and take them from San Francisco to Los Angeles. It is not to create https://t.co/HCgPwOiruQ",
-      "link": "https://x.com/teslaownersSV/status/2136094060674715873",
-      "date": "Thu Dec 24 13:38:05 +0000 2026",
-      "tweet_id": "2136094060674715873",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136094049228443648/pu/vid/avc1/1280x720/OVjOOcmSh4FxP-kt.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136094049228443648/pu/img/d4ORB0KlJDW0_jmT.jpg",
-          "local": "2136094060674715873_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136094049228443648/pu/vid/avc1/1280x720/OVjOOcmSh4FxP-kt.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136094049228443648/pu/img/d4ORB0KlJDW0_jmT.jpg",
-          "local": "2136094060674715873_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "前白宫新闻秘书 ARI FLEISCHER：将 SpaceX 的双重捕获与加州高铁进行比较，称 @elonmusk 为“天才”\n\n“花钱的目的是让人们坐上火车，将他们从旧金山带到洛杉矶。并不是为了创造https://t.co/HCgPwOiruQ"
-    },
-    {
-      "text": "Official Tesla Cybercab window sticker specs:\n• $29,990 ($31,380 with $1,390 destination)\n• 176 MPGe combined (185 city / 166 highway)\n• 19 kWh per 100 miles\n• 279 miles EPA range\n• $500 annual fuel cost ($5,500 saved over 5 years)\n• 60% US/Canadian parts, built in Austin, https://t.co/FrTEjFUMCt",
-      "link": "https://x.com/teslaownersSV/status/2136088523413283004",
-      "date": "Thu Dec 24 13:16:05 +0000 2026",
-      "tweet_id": "2136088523413283004",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTpMS7WoAA58oV.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTpMS7WoAA58oV.jpg?format=jpg&name=large",
-          "local": "2136088523413283004_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTpMS7WoAA58oV.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTpMS7WoAA58oV.jpg?format=jpg&name=large",
-          "local": "2136088523413283004_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "官方 Tesla Cybercab 车窗贴纸规格：\n• 29,990 美元（31,380 美元，目的地为 1,390 美元）\n• 综合 176 MPGe（185 城市/166 高速公路）\n• 每 100 英里 19 千瓦时\n• 279 英里 EPA 续航里程\n• 每年 500 美元的燃料成本（5 年内节省 5,500 美元）\n• 60% 美国/加拿大零件，在奥斯汀制造，https://t.co/FrTEjFUMCt"
     }
   ]
 }
