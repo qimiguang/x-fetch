@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2026-12-31T21:30:43Z",
-  "count": 25,
+  "updated_at": "2027-01-01T06:11:53Z",
+  "count": 26,
   "tweets": [
+    {
+      "text": "Tesla Self-Driving 15.2 exits Los Angeles International Airport During Post-Christmas Rush\n\nImagine having a driverless car that could take you wait for you at the airport and take you home completely autonomously... the technology is here now. https://t.co/pCx9fgct3H",
+      "link": "https://x.com/wholemars/status/2138758741294280904",
+      "date": "Thu Dec 31 22:06:34 +0000 2026",
+      "tweet_id": "2138758741294280904",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138755932226297856/vid/avc1/3840x2160/T7pICflFEbzEv_TH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138755932226297856/img/F_UUDIDViTS5oeiw.jpg",
+          "local": "2138758741294280904_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138755932226297856/vid/avc1/3840x2160/T7pICflFEbzEv_TH.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138755932226297856/img/F_UUDIDViTS5oeiw.jpg",
+          "local": "2138758741294280904_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉自动驾驶 15.2 在圣诞节后高峰期离开洛杉矶国际机场\n\n想象一下，有一辆无人驾驶汽车可以带你在机场等你，并完全自主地带你回家……这项技术现在就在这里。 https://t.co/pCx9fgct3H"
+    },
     {
       "text": "I took Tesla Self-Driving 15.2.1 on a 2 hour long test through Los Angeles storms with @BLKMDL3.\n\nHere's the full video of the extended test and our first impressions. https://t.co/4UYnUjO8lV",
       "link": "https://x.com/wholemars/status/2138566204327670233",

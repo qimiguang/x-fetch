@@ -1,8 +1,432 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2026-12-31T21:23:55Z",
+  "updated_at": "2027-01-01T06:11:48Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "What are you hoping for in 2027?",
+      "link": "https://x.com/teslaownersSV/status/2138877730259406871",
+      "date": "Fri Jan 01 05:59:23 +0000 2027",
+      "tweet_id": "2138877730259406871",
+      "ctx_done": 1,
+      "text_zh": "2027年你有什么希望？"
+    },
+    {
+      "text": "Grok 5 has the highest reported scores on three coding benchmarks in SpaceX Super Intelligence's launch table: SWE-Marathon (85.0%), FrontierSWE V2 (71.9%) and TeslaBench (85.3%).\n\nCritics said xAI started years late, yet Grok 5 is #1 on TeslaBench among the six models shown, a https://t.co/rvxbeydYpZ",
+      "link": "https://x.com/teslaownersSV/status/2138875373827825775",
+      "date": "Fri Jan 01 05:50:02 +0000 2027",
+      "tweet_id": "2138875373827825775",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7P0YHXIAAewNy.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7P0YHXIAAewNy.jpg?format=jpg&name=large",
+          "local": "2138875373827825775_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7P0YHXIAAewNy.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7P0YHXIAAewNy.jpg?format=jpg&name=large",
+          "local": "2138875373827825775_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 SpaceX Super Intelligence 发射表中的三个编码基准测试中得分最高：SWE-Marathon (85.0%)、FrontierSWE V2 (71.9%) 和 TeslaBench (85.3%)。\n\n批评者称 xAI 起步晚了几年，但 Grok 5 在 TeslaBench 所示的六种模型中排名第一，https://t.co/rvxbeydYpZ"
+    },
+    {
+      "text": "Grok 5 ranks #3 overall on SemiAnalysis GDPx at 29.9%, and #1 in both Recursive Self-Improvement and Finance.\n\nCritics said xAI started years late, yet it's first in those two fields and the top general-purpose model in Cybersecurity.\nGDPx spans 206 tasks across specialized https://t.co/qNEJ2eMt3S",
+      "link": "https://x.com/teslaownersSV/status/2138871598157324422",
+      "date": "Fri Jan 01 05:35:01 +0000 2027",
+      "tweet_id": "2138871598157324422",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7MYmdXIAA5ONw.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7MYmdXIAA5ONw.jpg?format=jpg&name=large",
+          "local": "2138871598157324422_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7MYmdXIAA5ONw.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7MYmdXIAA5ONw.jpg?format=jpg&name=large",
+          "local": "2138871598157324422_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 SemiAnalysis GDPx 上总体排名第 3（29.9%），在递归自我改进和金融方面排名第 1。\n\n批评人士表示，xAI 起步较晚，但它在这两个领域都是第一，而且是网络安全领域顶级的通用模型。\nGDPx 涵盖 206 项专门任务 https://t.co/qNEJ2eMt3S"
+    },
+    {
+      "text": "Grok 5 ranks #1 on AA-Briefcase with 1822 Elo, ahead of Claude Sonnet 5.5 at 1804 and Claude Opus 5.5 at 1786.\n\nCritics said xAI started years late, yet it's #1 here, on a benchmark where AI agents produce spreadsheets, presentations and memos from thousands of business files. https://t.co/THamba91JS",
+      "link": "https://x.com/teslaownersSV/status/2138867917269713277",
+      "date": "Fri Jan 01 05:20:24 +0000 2027",
+      "tweet_id": "2138867917269713277",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7JCWdW0AErgrr.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7JCWdW0AErgrr.jpg?format=jpg&name=large",
+          "local": "2138867917269713277_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7JCWdW0AErgrr.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha7JCWdW0AErgrr.jpg?format=jpg&name=large",
+          "local": "2138867917269713277_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 AA-Briefcase 上以 1822 Elo 排名第一，领先于 1804 年的 Claude Sonnet 5.5 和 1786 年的 Claude Opus 5.5。\n\n批评者表示，xAI 起步较晚，但在人工智能代理从数千个业务文件中生成电子表格、演示文稿和备忘录的基准测试中，它却排名第一。 https://t.co/THamba91JS"
+    },
+    {
+      "text": "Elon Musk's 2026, company by company.\n\nTesla: unsupervised Robotaxi, the first production Cybercab and Optimus Gen 3.\nSpaceX: 136 Falcon missions, and the tower caught both Super Heavy and Starship on the final flight.\nStarlink: the first V3 satellites in orbit, launched on https://t.co/q3yRTZvyom",
+      "link": "https://x.com/teslaownersSV/status/2138841862030922139",
+      "date": "Fri Jan 01 03:36:52 +0000 2027",
+      "tweet_id": "2138841862030922139",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138841822176727041/pu/vid/avc1/1920x1080/swEiFW-dNuglpZB7.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138841822176727041/pu/img/btHyeZ8J7BdzWOy2.jpg",
+          "local": "2138841862030922139_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138841822176727041/pu/vid/avc1/1920x1080/swEiFW-dNuglpZB7.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138841822176727041/pu/img/btHyeZ8J7BdzWOy2.jpg",
+          "local": "2138841862030922139_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 的 2026 年，逐家公司。\n\nTesla：无人监管的 Robotaxi、首款量产 Cybercab 和 Optimus Gen 3。\nSpaceX：136 次猎鹰任务，塔在最后一次飞行中捕获了 Super Heavy 和 Starship。\nStarlink：第一颗在轨 V3 卫星，在 https://t.co/q3yRTZvyom 上发射"
+    },
+    {
+      "text": "Secretary of State Marco Rubio and Elon Musk walking the red carpet at Mar-a-Lago for Trump's New Year's Eve party, with Elon holding Lil X's hand.\n\nFrom building rockets to ringing in 2027 with the Secretary of State. @elonmusk https://t.co/oPLbp8YstA",
+      "link": "https://x.com/teslaownersSV/status/2138841237398397186",
+      "date": "Fri Jan 01 03:34:23 +0000 2027",
+      "tweet_id": "2138841237398397186",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6wxTjXEAAAZw9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6wxTjXEAAAZw9.jpg?format=jpg&name=large",
+          "local": "2138841237398397186_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6wxTjXEAAAZw9.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6wxTjXEAAAZw9.jpg?format=jpg&name=large",
+          "local": "2138841237398397186_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "国务卿马可·卢比奥 (Marco Rubio) 和埃隆·马斯克 (Elon Musk) 走在海湖庄园 (Mar-a-Lago) 的红地毯上，参加特朗普的新年前夜派对，埃隆 (Elon) 握着 Lil X 的手。\n\n从制造火箭到与国务卿一起敲响 2027 年的钟声。 @elonmusk https://t.co/oPLbp8YstA"
+    },
+    {
+      "text": "Elon Musk is a man of the people.\n\nThe Mar-a-Lago crowd erupted in cheers the moment President Trump gave him a shoutout at tonight's New Year's Eve party. @elonmusk https://t.co/j8o7PQ77sR",
+      "link": "https://x.com/teslaownersSV/status/2138841108813652243",
+      "date": "Fri Jan 01 03:33:52 +0000 2027",
+      "tweet_id": "2138841108813652243",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138841085472313344/pu/vid/avc1/1740x1038/jmzKX2jXdMAtuP2a.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138841085472313344/pu/img/cLvwMJpWXK2PztCg.jpg",
+          "local": "2138841108813652243_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138841085472313344/pu/vid/avc1/1740x1038/jmzKX2jXdMAtuP2a.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138841085472313344/pu/img/cLvwMJpWXK2PztCg.jpg",
+          "local": "2138841108813652243_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克是一个人民的人。\n\n当特朗普总统在今晚的除夕派对上向他致意时，海湖庄园的人群爆发出欢呼声。 @elonmusk https://t.co/j8o7PQ77sR"
+    },
+    {
+      "text": "Elon Musk with Shivon and 𝕏. https://t.co/0XDSGBL1mN",
+      "link": "https://x.com/teslaownersSV/status/2138831591925486078",
+      "date": "Fri Jan 01 02:56:03 +0000 2027",
+      "tweet_id": "2138831591925486078",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6n_4-bYAAHV6o.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6n_4-bYAAHV6o.jpg?format=jpg&name=large",
+          "local": "2138831591925486078_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6n_4-bYAAHV6o.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6n_4-bYAAHV6o.jpg?format=jpg&name=large",
+          "local": "2138831591925486078_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克 (Elon Musk) 与 Shivon 和𝕏。 https://t.co/0XDSGBL1mN"
+    },
+    {
+      "text": "BREAKING: Elon Musk at Trump’s New Year Eve Party in Mar A Lago https://t.co/jcpbPhSq57",
+      "link": "https://x.com/teslaownersSV/status/2138829036365430912",
+      "date": "Fri Jan 01 02:45:54 +0000 2027",
+      "tweet_id": "2138829036365430912",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138812036310036480/vid/avc1/1280x720/QHTASmyQc1jgt9fV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138812036310036480/img/gnCAGnWZLjpQeDUs.jpg",
+          "local": "2138829036365430912_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138812036310036480/vid/avc1/1280x720/QHTASmyQc1jgt9fV.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138812036310036480/img/gnCAGnWZLjpQeDUs.jpg",
+          "local": "2138829036365430912_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "突发新闻：埃隆·马斯克 (Elon Musk) 出席特朗普在海湖庄园举行的除夕派对 https://t.co/jcpbPhSq57"
+    },
+    {
+      "text": "Tesla's Robotaxi fleet in Texas just passed 3,000 registered vehicles for the first time, at 3,081. Cybercabs account for 2,347 of them, or 76%.\n\nThat's about 220 more than a week ago. Critics said a car with no steering wheel would never leave the show floor, and now it makes up https://t.co/XFSbgCducF",
+      "link": "https://x.com/teslaownersSV/status/2138827560687485030",
+      "date": "Fri Jan 01 02:40:02 +0000 2027",
+      "tweet_id": "2138827560687485030",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6kVRzXQAAJ3-e.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6kVRzXQAAJ3-e.jpg?format=jpg&name=large",
+          "local": "2138827560687485030_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6kVRzXQAAJ3-e.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6kVRzXQAAJ3-e.jpg?format=jpg&name=large",
+          "local": "2138827560687485030_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉在德克萨斯州的 Robotaxi 车队注册车辆数量首次突破 3,000 辆，达到 3,081 辆。其中，网约车数量为 2,347 辆，占 76%。\n\n比一周前增加了大约 220 个。批评者说没有方向盘的汽车永远不会离开展厅，现在它弥补了 https://t.co/XFS​​bgCducF"
+    },
+    {
+      "text": "Our biggest year yet. 2026 thank you.",
+      "link": "https://x.com/teslaownersSV/status/2138825201072918551",
+      "date": "Fri Jan 01 02:30:40 +0000 2027",
+      "tweet_id": "2138825201072918551",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "Thank you, 2026, for being our biggest and baddest year ever.\n\n• Collaborating with @SHAQ @NICKIMINAJ  • Interviewing @elonmusk @mayemusk  • @theXtakeover Austin, Japan, and Tesla Takeover Austria   • Filming inside @boringcompany production facility • The Roadster https://t.co/Wo9mUjDJaJ",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2132140997371166720/vid/avc1/3840x2160/XsW1rpBJ1gDLIKDv.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
+            "local": "2138825201072918551q_0.jpg"
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2132140997371166720/vid/avc1/3840x2160/XsW1rpBJ1gDLIKDv.mp4",
+            "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132140997371166720/img/KaolKcf3_n69R6IU.jpg",
+            "local": "2138825201072918551q_1.jpg"
+          }
+        ],
+        "text_zh": "感谢 2026 年，它是我们有史以来最重要也是最糟糕的一年。\n\n• 与@SHAQ @NICKIMINAJ 合作 • 采访@elonmusk @mayemusk • @theXtakeover 日本奥斯汀和特斯拉收购奥地利 • 在@boringcompany 生产设施内拍摄• The Roadster https://t.co/Wo9mUjDJaJ"
+      },
+      "ctx_done": 1,
+      "text_zh": "我们迄今为止最重要的一年。 2026 谢谢你。"
+    },
+    {
+      "text": "JUST IN: President Trump shouts out @elonmusk and his son X from the Mar-a-Lago New Year's Eve stage\n\n\"We have a man that loves sending rockets up... Elon Musk!\"\n\nThe crowd erupted. What a way to close out a year of 141 SpaceX launches.\n\nVideo: @EricLDaugh https://t.co/X6twsNlVsU",
+      "link": "https://x.com/teslaownersSV/status/2138820046956728566",
+      "date": "Fri Jan 01 02:10:11 +0000 2027",
+      "tweet_id": "2138820046956728566",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138820030452080640/pu/vid/avc1/1280x720/scJ1C5SjYt6zJbFJ.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138820030452080640/pu/img/GMNgKant_JpZzpvR.jpg",
+          "local": "2138820046956728566_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138820030452080640/pu/vid/avc1/1280x720/scJ1C5SjYt6zJbFJ.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138820030452080640/pu/img/GMNgKant_JpZzpvR.jpg",
+          "local": "2138820046956728566_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "刚刚：特朗普总统在海湖庄园跨年夜舞台上大声喊出@elonmusk 和他的儿子 X\n\n“我们有一个喜欢发射火箭的人……埃隆·马斯克！”\n\n人群爆发了。以这样的方式结束 SpaceX 141 次发射的一年。\n\n视频：@EricLDaugh https://t.co/X6twsNlVsU"
+    },
+    {
+      "text": "Five years ago it was a person in a suit. Next, according to @elonmusk: \"Optimus will probably be able to play at FIFA elite level within a year or so.\"\n\nhttps://t.co/8TVEipHpaH",
+      "link": "https://x.com/teslaownersSV/status/2138816254324461923",
+      "date": "Fri Jan 01 01:55:06 +0000 2027",
+      "tweet_id": "2138816254324461923",
+      "quoted": {
+        "user": "teslaownersSV",
+        "text": "It started with a person in a suit dancing on Tesla's AI Day stage in 2021, and critics laughed it off as a costume.\n\nFive years later, Optimus Gen 3 is working on its own. From Bumblebee to Gen 1, Gen 2 and the gold Gen 2.5, each step looks less like a prototype and more like a https://t.co/vCIonasL4J",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=large",
+            "local": "2138816254324461923q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=large",
+            "local": "2138816254324461923q_1.jpg"
+          }
+        ],
+        "text_zh": "一开始是一个穿着西装的人在 2021 年特斯拉的人工智能日舞台上跳舞，批评者嘲笑它是一种服装。\n\n五年后，Optimus Gen 3 开始独立工作。从 Bumblebee 到 Gen 1、Gen 2 和黄金 Gen 2.5，每一步看起来不太像原型，而更像 https://t.co/vCIonasL4J"
+      },
+      "ctx_done": 1,
+      "text_zh": "五年前，那是一个穿着西装的人。接下来，根据 @elonmusk 的说法：“擎天柱可能会在一年左右的时间内达到 FIFA 精英级别。”\n\nhttps://t.co/8TVEipHpaH"
+    },
+    {
+      "text": "In the rain, FSD 15.2.1 came to a full stop for a car that arrived late. At a later intersection, the light turned green as we pulled up. https://t.co/CZnj9EGVcj",
+      "link": "https://x.com/teslaownersSV/status/2138801428139221390",
+      "date": "Fri Jan 01 00:56:12 +0000 2027",
+      "tweet_id": "2138801428139221390",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138801380575805440/pu/vid/avc1/1080x1920/N5doSdPaQPTQY1q4.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138801380575805440/pu/img/nJuIQtrnwUGU9LeK.jpg",
+          "local": "2138801428139221390_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138801380575805440/pu/vid/avc1/1080x1920/N5doSdPaQPTQY1q4.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138801380575805440/pu/img/nJuIQtrnwUGU9LeK.jpg",
+          "local": "2138801428139221390_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "雨中，FSD 15.2.1 为一辆迟到的车停了下来。在后来的一个十字路口，当我们停下来时，灯变成了绿灯。 https://t.co/CZnj9EGVcj"
+    },
+    {
+      "text": "RT @jimmydouglas: We did it. Plug sold 5,000 EVs in 2026. Holy moly.",
+      "link": "https://x.com/teslaownersSV/status/2138800989927018605",
+      "date": "Fri Jan 01 00:54:27 +0000 2027",
+      "tweet_id": "2138800989927018605",
+      "ctx_done": 1,
+      "text_zh": "RT @jimmydouglas：我们做到了。 Plug 在 2026 年售出了 5,000 辆电动汽车。天哪。"
+    },
+    {
+      "text": "RT @Tesla: This was our 2026\n\nJanuary\n– Unsupervised @robotaxi rides begin in Austin\n\nFebruary\n– First production Cybercab rolls off the li…",
+      "link": "https://x.com/teslaownersSV/status/2138799444279873878",
+      "date": "Fri Jan 01 00:48:19 +0000 2027",
+      "tweet_id": "2138799444279873878",
+      "ctx_done": 1,
+      "text_zh": "RT @Tesla：这是我们的 2026 年\n\n一月\n–无人监督的@robotaxi 游乐设施在奥斯汀开始\n\n二月\n– 首款量产 Cybercab 下线……"
+    },
+    {
+      "text": "I waited until the Cybertruck was partway into a parking spot to see if FSD 15.2.1 would still accept a change. I picked a spot two spots over, and it caught the change. https://t.co/9JJBO8i8wv",
+      "link": "https://x.com/teslaownersSV/status/2138795223643717766",
+      "date": "Fri Jan 01 00:31:32 +0000 2027",
+      "tweet_id": "2138795223643717766",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138795182367633408/pu/vid/avc1/1080x1920/kcfMIObMNF_c17Rs.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138795182367633408/pu/img/W60KdsyiOr88oFx2.jpg",
+          "local": "2138795223643717766_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138795182367633408/pu/vid/avc1/1080x1920/kcfMIObMNF_c17Rs.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138795182367633408/pu/img/W60KdsyiOr88oFx2.jpg",
+          "local": "2138795223643717766_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "我一直等到 Cyber​​truck 进入停车位，看看 FSD 15.2.1 是否仍会接受更改。我选了两个位置以上的地方，它捕捉到了变化。 https://t.co/9JJBO8i8wv"
+    },
+    {
+      "text": "It started with a person in a suit dancing on Tesla's AI Day stage in 2021, and critics laughed it off as a costume.\n\nFive years later, Optimus Gen 3 is working on its own. From Bumblebee to Gen 1, Gen 2 and the gold Gen 2.5, each step looks less like a prototype and more like a https://t.co/vCIonasL4J",
+      "link": "https://x.com/teslaownersSV/status/2138791984873488520",
+      "date": "Fri Jan 01 00:18:40 +0000 2027",
+      "tweet_id": "2138791984873488520",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=large",
+          "local": "2138791984873488520_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha6D-gBWwAAhusx.jpg?format=jpg&name=large",
+          "local": "2138791984873488520_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "一开始是一个穿着西装的人在 2021 年特斯拉的人工智能日舞台上跳舞，批评者嘲笑它是一种服装。\n\n五年后，Optimus Gen 3 开始独立工作。从 Bumblebee 到 Gen 1、Gen 2 和黄金 Gen 2.5，每一步看起来不太像原型，而更像 https://t.co/vCIonasL4J"
+    },
+    {
+      "text": "We did it. Plug sold 5,000 EVs in 2026. Holy moly.",
+      "link": "https://x.com/jimmydouglas/status/2138790355114012830",
+      "date": "Fri Jan 01 00:12:12 +0000 2027",
+      "tweet_id": "2138790355114012830",
+      "ctx_done": 1,
+      "text_zh": "我们做到了。 Plug 在 2026 年售出了 5,000 辆电动汽车。天哪。"
+    },
+    {
+      "text": "FSD 15.2.1 backed the Cybertruck in after I changed parking spots. That was the final park of the drive. https://t.co/4h2v2555Rj",
+      "link": "https://x.com/teslaownersSV/status/2138789298748965126",
+      "date": "Fri Jan 01 00:08:00 +0000 2027",
+      "tweet_id": "2138789298748965126",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138789242058702848/pu/vid/avc1/1080x1920/EG1ZA9r88iM8lRhN.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138789242058702848/pu/img/1FaROfHnWhKYOOzP.jpg",
+          "local": "2138789298748965126_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2138789242058702848/pu/vid/avc1/1080x1920/EG1ZA9r88iM8lRhN.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2138789242058702848/pu/img/1FaROfHnWhKYOOzP.jpg",
+          "local": "2138789298748965126_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "在我更换停车位后，FSD 15.2.1 支持 Cyber​​truck。那是车程的最后一个公园。 https://t.co/4h2v2555Rj"
+    },
+    {
+      "text": "Grok 5 is the fastest of the top AI models. It finishes an Artificial Analysis task in 10.4 minutes, vs 17.9 for GPT-6.3 Astra, 24.2 for Gemini 4 Neon and 27.2 for Claude Opus 5.6.\n\nFaster, cheaper, and near the top on intelligence, from a model that only started training on Dec https://t.co/DV72GYu7hI",
+      "link": "https://x.com/teslaownersSV/status/2138782605566697928",
+      "date": "Thu Dec 31 23:41:24 +0000 2026",
+      "tweet_id": "2138782605566697928",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha57cjlXoAAaLEN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha57cjlXoAAaLEN.jpg?format=jpg&name=large",
+          "local": "2138782605566697928_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha57cjlXoAAaLEN.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha57cjlXoAAaLEN.jpg?format=jpg&name=large",
+          "local": "2138782605566697928_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 是顶级 AI 模型中速度最快的。它在 10.4 分钟内完成人工分析任务，而 GPT-6.3 Astra 为 17.9 分钟，Gemini 4 Neon 为 24.2 分钟，Claude Opus 5.6 为 27.2 分钟。\n\n更快、更便宜，并且智能水平接近顶级，来自 12 月才开始训练的模型 https://t.co/DV72GYu7hI"
+    },
+    {
+      "text": "This was our 2026\n\nJanuary\n– Unsupervised @robotaxi rides begin in Austin\n\nFebruary\n– First production Cybercab rolls off the line at Giga Texas – no steering wheel, no pedals\n\nMarch\n– Announced Terafab together with @spacexai \n\n– Model Y crosses 4 million cumulative sales\n\nApril",
+      "link": "https://x.com/Tesla/status/2138741568387600579",
+      "date": "Thu Dec 31 20:58:20 +0000 2026",
+      "tweet_id": "2138741568387600579",
+      "ctx_done": 1,
+      "text_zh": "这是我们的2026年\n\n一月\n–无人监督的@robotaxi 游乐设施在奥斯汀开始\n\n二月\n– 第一辆量产 Cybercab 在 Giga Texas 下线 – 没有方向盘，没有踏板\n\n三月\n– 与 @spacexai 一起宣布 Terafab \n\n– Model Y 累计销量突破 400 万辆\n\n四月"
+    },
     {
       "text": "Tesla ranked No. 1 among imported car brands in South Korea for 10 consecutive months, from February to November 2026, according to KAIDA data.\n\nThe milestone highlights Tesla’s growing presence in one of Asia-Pacific’s most competitive automotive markets.\n\nAnother major https://t.co/lnPSXLvIZw",
       "link": "https://x.com/teslaownersSV/status/2138599911533031794",
@@ -3765,462 +4189,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "官方 Tesla Cybercab 车窗贴纸规格：\n• 29,990 美元（31,380 美元，目的地为 1,390 美元）\n• 综合 176 MPGe（185 城市/166 高速公路）\n• 每 100 英里 19 千瓦时\n• 279 英里 EPA 续航里程\n• 每年 500 美元的燃料成本（5 年内节省 5,500 美元）\n• 60% 美国/加拿大零件，在奥斯汀制造，https://t.co/FrTEjFUMCt"
-    },
-    {
-      "text": "“Any product that needs a manual to work is broken.”\n― Elon Musk https://t.co/9TYdZlzfGj",
-      "link": "https://x.com/teslaownersSV/status/2136088398087831826",
-      "date": "Thu Dec 24 13:15:35 +0000 2026",
-      "tweet_id": "2136088398087831826",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTouLObcAEp8-_.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTouLObcAEp8-_.jpg?format=jpg&name=large",
-          "local": "2136088398087831826_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTouLObcAEp8-_.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTouLObcAEp8-_.jpg?format=jpg&name=large",
-          "local": "2136088398087831826_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“任何需要手册才能工作的产品都是坏的。”\n——埃隆·马斯克 https://t.co/9TYdZlzfGj"
-    },
-    {
-      "text": "Tim Walz called Elon a \"dipshit\" and said, \"I stand by it.\" Then Booster 23 flew into the Mechazilla arms, and Ship 43 followed. https://t.co/duDjtvcE9d",
-      "link": "https://x.com/teslaownersSV/status/2136082998588067941",
-      "date": "Thu Dec 24 12:54:08 +0000 2026",
-      "tweet_id": "2136082998588067941",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136082971224391682/pu/vid/avc1/1920x1080/3zK_kM4qDTdWlzy0.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136082971224391682/pu/img/1duJEowBJCyNsa5n.jpg",
-          "local": "2136082998588067941_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136082971224391682/pu/vid/avc1/1920x1080/3zK_kM4qDTdWlzy0.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136082971224391682/pu/img/1duJEowBJCyNsa5n.jpg",
-          "local": "2136082998588067941_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "蒂姆·沃尔兹（Tim Walz）称埃隆为“白痴”，并说：“我坚持这一点。”然后23号助推器飞进了机甲兹拉的怀抱，43号船紧随其后。 https://t.co/duDjtvcE9d"
-    },
-    {
-      "text": "Elizabeth Warren said a handful of billionaires \"pop champagne in their $300 million yachts\" while working people pile on bills. Then Booster 23 and Ship 43 flew home and got caught by the chopsticks. https://t.co/QxY94LXuhg",
-      "link": "https://x.com/teslaownersSV/status/2136077668441350642",
-      "date": "Thu Dec 24 12:32:57 +0000 2026",
-      "tweet_id": "2136077668441350642",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136077641035722752/pu/vid/avc1/1920x1080/WY6BMY-7gJNPDn1I.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136077641035722752/pu/img/SH8Z1qiwpzhxblpy.jpg",
-          "local": "2136077668441350642_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136077641035722752/pu/vid/avc1/1920x1080/WY6BMY-7gJNPDn1I.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136077641035722752/pu/img/SH8Z1qiwpzhxblpy.jpg",
-          "local": "2136077668441350642_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "伊丽莎白·沃伦 (Elizabeth Warren) 表示，少数亿万富翁“在他们价值 3 亿美元的游艇上开香槟”，而工薪阶层却在大肆挥霍。随后23号助推器和43号船飞回家，被筷子夹住。 https://t.co/QxY94LXuhg"
-    },
-    {
-      "text": "Starlink is offering new residential customers in select U.S. areas 50% off service for the first 6 months, with plans starting at just $27.50/month.\n\n$0 upfront hardware cost through the rental option.\nAn additional $150 referral credit for both the new customer and the https://t.co/AsGiZe7IAJ",
-      "link": "https://x.com/teslaownersSV/status/2136076395713560977",
-      "date": "Thu Dec 24 12:27:53 +0000 2026",
-      "tweet_id": "2136076395713560977",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTd-NtaEAEXRQa.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTd-NtaEAEXRQa.jpg?format=jpg&name=large",
-          "local": "2136076395713560977_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTd-NtaEAEXRQa.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTd-NtaEAEXRQa.jpg?format=jpg&name=large",
-          "local": "2136076395713560977_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Starlink 为美国部分地区的新住宅客户提供前 6 个月 50% 的服务折扣，计划起价仅为每月 27.50 美元。\n\n通过租赁选项，前期硬件成本为 0 美元。\n新客户和 https://t.co/AsGiZe7IAJ 均可获得 150 美元的额外推荐积分"
-    },
-    {
-      "text": "Elizabeth Warren called Elon \"the world's richest freeloader.\" Then Booster 23 flew into the Mechazilla arms, and Ship 43 followed. https://t.co/1V59kMlkfl",
-      "link": "https://x.com/teslaownersSV/status/2136071952896844120",
-      "date": "Thu Dec 24 12:10:14 +0000 2026",
-      "tweet_id": "2136071952896844120",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136071925914869760/pu/vid/avc1/1920x1080/y46QD4AgBGfRS5EX.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136071925914869760/pu/img/3IoI2CNK6OV-PK3E.jpg",
-          "local": "2136071952896844120_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136071925914869760/pu/vid/avc1/1920x1080/y46QD4AgBGfRS5EX.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136071925914869760/pu/img/3IoI2CNK6OV-PK3E.jpg",
-          "local": "2136071952896844120_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "伊丽莎白·沃伦 (Elizabeth Warren) 称埃隆为“世界上最富有的贪图便宜者”。然后23号助推器飞进了机甲兹拉的怀抱，43号船紧随其后。 https://t.co/1V59kMlkfl"
-    },
-    {
-      "text": "A 2018 Model 3 can still stop you in your tracks.\n\nWhile everyone watches the newest Tesla rollouts, plenty of owners are still driving the cars that helped build this club. This is Jahrvis, the 2018 RWD Model 3 driven by our Media Director Brandon.\n\nWhat year is your oldest https://t.co/whsiuj9CmX",
-      "link": "https://x.com/teslaownersSV/status/2136066363894477125",
-      "date": "Thu Dec 24 11:48:02 +0000 2026",
-      "tweet_id": "2136066363894477125",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTVCb_WAAA2CA7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTVCb_WAAA2CA7.jpg?format=jpg&name=large",
-          "local": "2136066363894477125_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTVCb_WAAA2CA7.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTVCb_WAAA2CA7.jpg?format=jpg&name=large",
-          "local": "2136066363894477125_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2018 年款 Model 3 仍然可以让您停下脚步。\n\n虽然每个人都在观看最新的特斯拉推出，但许多车主仍在驾驶帮助建立这个俱乐部的汽车。这是 Jahrvis，由我们的媒体总监 Brandon 驾驶的 2018 款 RWD Model 3。\n\n您最大的年份是哪一年 https://t.co/whsiuj9CmX"
-    },
-    {
-      "text": "Tech creator Marques Brownlee has reportedly received a VIN for his Tesla Cybercab, with delivery expected next week.\n\nThe two-seat Cybercab features a fully autonomous design with no steering wheel or pedals.\nTesla unveiled the vehicle in 2024, with customer deliveries now https://t.co/OIPw0IhuQB",
-      "link": "https://x.com/teslaownersSV/status/2136061184797532228",
-      "date": "Thu Dec 24 11:27:27 +0000 2026",
-      "tweet_id": "2136061184797532228",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTQLdeb0AAdg4r.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTQLdeb0AAdg4r.jpg?format=jpg&name=large",
-          "local": "2136061184797532228_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaTQLdeb0AAdg4r.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaTQLdeb0AAdg4r.jpg?format=jpg&name=large",
-          "local": "2136061184797532228_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "据报道，科技创始人马克斯·布朗利 (Marques Brownlee) 已收到他的特斯拉 Cyber​​cab 的 VIN，预计下周交付。\n\n两座 Cyber​​cab 采用完全自主设计，没有方向盘或踏板。\n特斯拉将于 2024 年推出该车，现已开始向客户交付 https://t.co/OIPw0IhuQB"
-    },
-    {
-      "text": "Designing a breakthrough is the easy part. Scaling full reusability and volume production is what actually changes the world.\n\n\"The making of a production line that builds and launches many is extremely hard.\"\n\nVideo: Air Warfare Symposium (2020) https://t.co/dyI7VyYGCZ",
-      "link": "https://x.com/teslaownersSV/status/2136060840428151118",
-      "date": "Thu Dec 24 11:26:05 +0000 2026",
-      "tweet_id": "2136060840428151118",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136060824158392321/pu/vid/avc1/1920x1080/Lk3QWdWmJ63W21Ek.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136060824158392321/pu/img/dub0gP5zOUWVtQ-P.jpg",
-          "local": "2136060840428151118_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136060824158392321/pu/vid/avc1/1920x1080/Lk3QWdWmJ63W21Ek.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136060824158392321/pu/img/dub0gP5zOUWVtQ-P.jpg",
-          "local": "2136060840428151118_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "设计突破是比较容易的部分。扩大完全可重用性和批量生产才是真正改变世界的因素。\n\n“建立一条能够建造和发射许多产品的生产线是极其困难的。”\n\n视频：空战研讨会（2020）https://t.co/dyI7VyYGCZ"
-    },
-    {
-      "text": "Elon Musk called Cybercab production starting in April 2026. Today, Tesla added a single-day record 416 Cybercabs in Texas.\n\nOn November 6, 2025, at the Tesla Annual Shareholder Meeting in Austin, @elonmusk said Cybercab would start production right there at Giga Texas in April https://t.co/4cdbCu3aJE",
-      "link": "https://x.com/teslaownersSV/status/2136055713440862718",
-      "date": "Thu Dec 24 11:05:42 +0000 2026",
-      "tweet_id": "2136055713440862718",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136055677680234496/pu/vid/avc1/1920x1080/NQ5aO1XWzqiEXnQZ.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136055677680234496/pu/img/L7jzb7cYC6tdzKoR.jpg",
-          "local": "2136055713440862718_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136055677680234496/pu/vid/avc1/1920x1080/NQ5aO1XWzqiEXnQZ.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136055677680234496/pu/img/L7jzb7cYC6tdzKoR.jpg",
-          "local": "2136055713440862718_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克 (Elon Musk) 称 Cyber​​cab 生产将于 2026 年 4 月开始。今天，特斯拉在德克萨斯州新增了 416 辆 Cyber​​cab，创下单日产量纪录。\n\n2025 年 11 月 6 日，在奥斯汀举行的特斯拉年度股东大会上，@elonmusk 表示 Cyber​​cab 将于 4 月在德克萨斯州 Giga 开始生产 https://t.co/4cdbCu3aJE"
-    },
-    {
-      "text": "Starlink Mobile is now available in Seychelles with Airtel. Airtel customers can stay connected with SMS and messaging apps on their phones, even in cellular dead zones 📱🛰️ https://t.co/KDYx7cjH8F",
-      "link": "https://x.com/Starlink/status/2135832918341845202",
-      "date": "Wed Dec 23 20:20:24 +0000 2026",
-      "tweet_id": "2135832918341845202",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=large",
-          "local": "2135832918341845202_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=large",
-          "local": "2135832918341845202_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Starlink Mobile 现已通过 Airtel 在塞舌尔推出。 Airtel 客户可以通过手机上的短信和消息应用程序保持联系，即使在蜂窝盲区 📱🛰️ https://t.co/KDYx7cjH8F"
-    },
-    {
-      "text": "🎁 If you're buying one real gift this year, make it Eight Sleep.\n\nIt's the original, the one people who did the research sleep on. Set it once and it adjusts your temperature on its own all night.\n\nUse code TOSV for their current December offer 👉 https://t.co/FMQiG2jzhD https://t.co/d8t3Qo4Jb0",
-      "link": "https://x.com/teslaownersSV/status/2135830194548088887",
-      "date": "Wed Dec 23 20:09:34 +0000 2026",
-      "tweet_id": "2135830194548088887",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135830031481896960/vid/avc1/1440x2560/1QSHqGJIq4ndeJSS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135830031481896960/img/_eGUjdrOZeyiK7Mu.jpg",
-          "local": "2135830194548088887_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135830031481896960/vid/avc1/1440x2560/1QSHqGJIq4ndeJSS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135830031481896960/img/_eGUjdrOZeyiK7Mu.jpg",
-          "local": "2135830194548088887_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "🎁 如果你今年要买一份真正的礼物，那就选八睡吧。\n\n这是原来的，是做研究的人睡觉的地方。设置一次，它就会整夜自行调节温度。\n\n使用代码 TOSV 获取当前 12 月优惠 👉 https://t.co/FMQiG2jzhD https://t.co/d8t3Qo4Jb0"
-    },
-    {
-      "text": "RT @JoshWest247: Opening the door of a privately owned Cybercab! https://t.co/haByIk3OVW",
-      "link": "https://x.com/teslaownersSV/status/2135826099397595297",
-      "date": "Wed Dec 23 19:53:18 +0000 2026",
-      "tweet_id": "2135826099397595297",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135825014775562240/vid/avc1/3840x2160/rqUPaDDj-Qmpux5G.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135825014775562240/img/5mmGdilSoIZKrMS6.jpg",
-          "local": "2135826099397595297_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135825014775562240/vid/avc1/3840x2160/rqUPaDDj-Qmpux5G.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135825014775562240/img/5mmGdilSoIZKrMS6.jpg",
-          "local": "2135826099397595297_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "RT @JoshWest247：打开私人拥有的 Cyber​​cab 的门！ https://t.co/haByIk3OVW"
-    },
-    {
-      "text": "RT @JoshWest247: Matt is going for his first ride to see friends at Lustre Pearl East in Austin!\n\nFor those that don’t know Matt, he is one…",
-      "link": "https://x.com/teslaownersSV/status/2135826073279676734",
-      "date": "Wed Dec 23 19:53:12 +0000 2026",
-      "tweet_id": "2135826073279676734",
-      "ctx_done": 1,
-      "text_zh": "RT @JoshWest247：马特将第一次骑行去奥斯汀的 Lustre Pearl East 去看望朋友！\n\n对于那些不认识马特的人来说，他是一个……"
-    },
-    {
-      "text": "Opening the door of a privately owned Cybercab! https://t.co/haByIk3OVW",
-      "link": "https://x.com/JoshWest247/status/2135825140566880379",
-      "date": "Wed Dec 23 19:49:29 +0000 2026",
-      "tweet_id": "2135825140566880379",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135825014775562240/vid/avc1/3840x2160/rqUPaDDj-Qmpux5G.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135825014775562240/img/5mmGdilSoIZKrMS6.jpg",
-          "local": "2135825140566880379_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135825014775562240/vid/avc1/3840x2160/rqUPaDDj-Qmpux5G.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135825014775562240/img/5mmGdilSoIZKrMS6.jpg",
-          "local": "2135825140566880379_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "打开私人拥有的 Cyber​​cab 的门！ https://t.co/haByIk3OVW"
-    },
-    {
-      "text": "October 2024, @MKBHD on Cybercab under $30,000 before 2027: \"I will shave my head on camera because I'm that confident they won't do it.\"\n\nToday: \"Got my Cybercab VIN for delivery next week.\"\n\nVideo: MKBHD https://t.co/hTX8A6pdfg",
-      "link": "https://x.com/teslaownersSV/status/2135818374143693237",
-      "date": "Wed Dec 23 19:22:36 +0000 2026",
-      "tweet_id": "2135818374143693237",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135818353524506624/pu/vid/avc1/1280x720/FuCPlkMlQ0MYWGfu.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135818353524506624/pu/img/zbiXaLFKFj6Szebd.jpg",
-          "local": "2135818374143693237_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135818353524506624/pu/vid/avc1/1280x720/FuCPlkMlQ0MYWGfu.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135818353524506624/pu/img/zbiXaLFKFj6Szebd.jpg",
-          "local": "2135818374143693237_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "2024 年 10 月，@MKBHD 在 Cyber​​cab 上表示 2027 年之前价格低于 30,000 美元：“我会在镜头前剃光头，因为我确信他们不会这么做。”\n\n今天：“收到了我的 Cyber​​cab VIN，下周将交付。”\n\n视频：MKBHD https://t.co/hTX8A6pdfg"
-    },
-    {
-      "text": "Matt is going for his first ride to see friends at Lustre Pearl East in Austin!\n\nFor those that don’t know Matt, he is one of the most generous people you could possibly meet. \n\nWithin just a short time of him being the first person in the world to get his own Cybercab, he is https://t.co/eMTkXvR9CQ",
-      "link": "https://x.com/JoshWest247/status/2135816940140802248",
-      "date": "Wed Dec 23 19:16:54 +0000 2026",
-      "tweet_id": "2135816940140802248",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135815938368843776/vid/avc1/2160x3840/IJA40K-PiwvcLPYF.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135815938368843776/img/hII2pKXIukLOqI0y.jpg",
-          "local": "2135816940140802248_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135815938368843776/vid/avc1/2160x3840/IJA40K-PiwvcLPYF.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135815938368843776/img/hII2pKXIukLOqI0y.jpg",
-          "local": "2135816940140802248_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "马特将第一次骑行去奥斯汀的 Lustre Pearl East 拜访朋友！\n\n对于那些不认识马特的人来说，他是你可能遇到的最慷慨的人之一。 \n\n在他成为世界上第一个拥有自己的 Cyber​​cab 的人后不久，他就成为了 https://t.co/eMTkXvR9CQ"
-    },
-    {
-      "text": "Tesla's first Cybercab delivery to a customer went to my friend @MattHolm3, president of Tesla Owners of Austin. \n\nNo steering wheel, no pedals, no side mirrors, two seats, gold. It starts at $29,990 plus a $299 monthly autonomy subscription. \n\nAnd Marques Brownlee bet he'd shave https://t.co/svrvQoeUK2",
-      "link": "https://x.com/teslaownersSV/status/2135809586036904285",
-      "date": "Wed Dec 23 18:47:41 +0000 2026",
-      "tweet_id": "2135809586036904285",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135809426078752768/vid/avc1/1080x1920/fOOYHgiyMDN5c8J3.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135809426078752768/img/Cxg6M4FW-QrKOJp8.jpg",
-          "local": "2135809586036904285_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135809426078752768/vid/avc1/1080x1920/fOOYHgiyMDN5c8J3.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135809426078752768/img/Cxg6M4FW-QrKOJp8.jpg",
-          "local": "2135809586036904285_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "特斯拉向客户交付的第一辆 Cyber​​cab 是我的朋友@MattHolm3，他是奥斯汀特斯拉车主的总裁。 \n\n没有方向盘，没有踏板，没有后视镜，两个座位，金色。它的起价为 29,990 美元，另加每月 299 美元的自治订阅费。 \n\n马克斯·布朗利打赌他会刮胡子 https://t.co/svrvQoeUK2"
-    },
-    {
-      "text": "Never bet against Elon Musk.\n\n@MKBHD promised to shave his head on camera if Tesla shipped the Cybercab to regular buyers for under $30,000 before the end of 2026.\n\nToday he got his VIN for delivery next week.\n\nVideo: MKBHD https://t.co/raC80czqQn",
-      "link": "https://x.com/teslaownersSV/status/2135804373712114093",
-      "date": "Wed Dec 23 18:26:58 +0000 2026",
-      "tweet_id": "2135804373712114093",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135804356108648448/pu/vid/avc1/1280x720/BOHIOxFHnkEMVLEs.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135804356108648448/pu/img/IJJBF2P8YM4lY948.jpg",
-          "local": "2135804373712114093_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135804356108648448/pu/vid/avc1/1280x720/BOHIOxFHnkEMVLEs.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135804356108648448/pu/img/IJJBF2P8YM4lY948.jpg",
-          "local": "2135804373712114093_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "永远不要与埃隆·马斯克打赌。\n\n@MKBHD 承诺，如果特斯拉在 2026 年底之前以低于 3 万美元的价格将 Cybercab 运送给普通买家，他将在镜头前剃光头。\n\n今天他收到了下周交付的车辆识别号。\n\n视频：MKBHD https://t.co/raC80czqQn"
-    },
-    {
-      "text": "Grok Bot is changing everything.\nMost people still think of AI as a chat window you ask one question at a time. Grok Bot is a full team working in the background, handling real tasks while you focus on everything else.\nOnce you use it, going back to a normal chatbot feels like",
-      "link": "https://x.com/teslaownersSV/status/2135800513555996832",
-      "date": "Wed Dec 23 18:11:38 +0000 2026",
-      "tweet_id": "2135800513555996832",
-      "ctx_done": 1,
-      "text_zh": "Grok Bot 正在改变一切。\n大多数人仍然认为人工智能是一个聊天窗口，一次只问一个问题。 Grok Bot 是一个在后台工作的完整团队，在您专注于其他事情的同时处理实际任务。\n一旦你使用它，就会感觉回到正常的聊天机器人"
-    },
-    {
-      "text": "Elon Musk is an amazing father.  https://t.co/ODK93kzDoI",
-      "link": "https://x.com/teslaownersSV/status/2135795124408082605",
-      "date": "Wed Dec 23 17:50:13 +0000 2026",
-      "tweet_id": "2135795124408082605",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135771667443920896/vid/avc1/1080x1920/fzvgipGBzSqp3Ruy.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135771667443920896/img/3200YvU-6G_2ffB8.jpg",
-          "local": "2135795124408082605_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135771667443920896/vid/avc1/1080x1920/fzvgipGBzSqp3Ruy.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135771667443920896/img/3200YvU-6G_2ffB8.jpg",
-          "local": "2135795124408082605_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克是一位了不起的父亲。  https://t.co/ODK93kzDoI"
-    },
-    {
-      "text": "Starship 43 dropping straight into the tower arms on Flight 16, seen from right below.\nEngineering is magic.\n\nVideo: SpaceX https://t.co/FfSujrMInS",
-      "link": "https://x.com/teslaownersSV/status/2135792115217002915",
-      "date": "Wed Dec 23 17:38:16 +0000 2026",
-      "tweet_id": "2135792115217002915",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135792082291671040/pu/vid/avc1/720x1280/pxk-dXENskgeW1r-.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135792082291671040/pu/img/ThZSgAFb4pBUJa2g.jpg",
-          "local": "2135792115217002915_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2135792082291671040/pu/vid/avc1/720x1280/pxk-dXENskgeW1r-.mp4?tag=12",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2135792082291671040/pu/img/ThZSgAFb4pBUJa2g.jpg",
-          "local": "2135792115217002915_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "从正下方看，43 号星舰笔直落入 16 号航班的塔臂中。\n工程是魔法。\n\n视频：SpaceX https://t.co/FfSujrMINS"
-    },
-    {
-      "text": "Up close with the front end of the Tesla Roadster Thrust at Santana Row. Exposed carbon fiber nose, see-through front camera, and woven carbon finish across the front lip. https://t.co/VYvrImMi3u",
-      "link": "https://x.com/teslaownersSV/status/2135789806491947478",
-      "date": "Wed Dec 23 17:29:05 +0000 2026",
-      "tweet_id": "2135789806491947478",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135789759008292864/vid/avc1/1080x1920/5wMpBA0a78IOJydc.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135789759008292864/img/-kizTrhrOzwA1EnR.jpg",
-          "local": "2135789806491947478_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135789759008292864/vid/avc1/1080x1920/5wMpBA0a78IOJydc.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135789759008292864/img/-kizTrhrOzwA1EnR.jpg",
-          "local": "2135789806491947478_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "在 Santana Row 近距离观察 Tesla Roadster Thrust 的前端。外露式碳纤维鼻子、透明前置摄像头和前唇上的编织碳饰面。 https://t.co/VYvrImMi3u"
     }
   ]
 }
