@@ -1,7 +1,7 @@
 {
   "username": "teslascope",
-  "updated_at": "2027-01-01T17:18:11Z",
-  "count": 10,
+  "updated_at": "2027-01-01T23:28:08Z",
+  "count": 8,
   "tweets": [
     {
       "text": "Merry Christmas Eve everyone! 🎄\n\nToday, we’ve submitted a preliminary 1.0.0 release to Apple for intended release on the App Store.\n\nThis update includes dozens of refinements for the iPhone Duo, redesigned Drive and Charging views, and improvements to our Deutsch translations. https://t.co/Q75KITRDUg",
@@ -198,41 +198,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "我们走吧！ @vehiclescope @teslascope 更新了应用程序以支持 iPhone Duo！太漂亮了😍 https://t.co/SdW6xprunn"
-    },
-    {
-      "text": "All Tesla Semis on our platform are on 2026.38.6.\n\nIn addition, we've found that the earlier Tesla Semis included HW3, but the \"V2\" includes the latest AI4 computer. https://t.co/JHD7rQN8Qm",
-      "link": "https://x.com/teslascope/status/2127886414281081066",
-      "date": "Tue Dec 01 22:03:50 +0000 2026",
-      "tweet_id": "2127886414281081066",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=large",
-          "local": "2127886414281081066_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HYfFYB6boAAKzj9.png?format=jpg&name=large",
-          "local": "2127886414281081066_1.jpg"
-        }
-      ],
-      "quoted": {
-        "user": "teslascope",
-        "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers.",
-        "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
-      },
-      "ctx_done": 1,
-      "text_zh": "我们平台上的所有 Tesla Semi 均于 2026 年 38 月 6 日上市。\n\n此外，我们发现早期的 Tesla Semi 包含 HW3，但“V2”包含最新的 AI4 计算机。 https://t.co/JHD7rQN8Qm"
-    },
-    {
-      "text": "We're pleased to share that a small number of users have recently added their Tesla Semis on our platform! 🤯\n\nWe'll be adding improved support for these vehicles this month. Thank you to our early testers.",
-      "link": "https://x.com/teslascope/status/2127883787417850160",
-      "date": "Tue Dec 01 21:53:23 +0000 2026",
-      "tweet_id": "2127883787417850160",
-      "ctx_done": 1,
-      "text_zh": "我们很高兴地告诉大家，少数用户最近在我们的平台上添加了他们的 Tesla Semi！ 🤯\n\n本月我们将增加对这些车辆的改进支持。感谢我们的早期测试人员。"
     }
   ]
 }

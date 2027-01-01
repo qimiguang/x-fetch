@@ -1,8 +1,30 @@
 {
   "username": "wholemars",
-  "updated_at": "2027-01-01T17:18:51Z",
+  "updated_at": "2027-01-01T23:29:03Z",
   "count": 26,
   "tweets": [
+    {
+      "text": "At 2 AM on New Year's Day, one of the most dangerous times to drive, LA's roads were filled with drunk drivers and road debris during a major storm.\n\nTesla Self-Driving 15.2.1 handled it all for me perfectly with one tap. https://t.co/Z4wrkT1Ayt",
+      "link": "https://x.com/wholemars/status/2139104016118554906",
+      "date": "Fri Jan 01 20:58:34 +0000 2027",
+      "tweet_id": "2139104016118554906",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139102840203378688/vid/avc1/3840x2160/379SF0paQsnkHRIG.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2139102840203378688/img/aU-Aj8sAoqLjk0wB.jpg",
+          "local": "2139104016118554906_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139102840203378688/vid/avc1/3840x2160/379SF0paQsnkHRIG.mp4",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2139102840203378688/img/aU-Aj8sAoqLjk0wB.jpg",
+          "local": "2139104016118554906_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "元旦凌晨 2 点，这是驾车最危险的时间之一，在一场大暴风雨中，洛杉矶的道路上挤满了醉酒司机和道路碎片。\n\nTesla 自动驾驶 15.2.1 只需轻轻一按，就完美地为我处理了这一切。 https://t.co/Z4wrkT1Ayt"
+    },
     {
       "text": "Tesla Self-Driving 15.2 exits Los Angeles International Airport During Post-Christmas Rush\n\nImagine having a driverless car that could take you wait for you at the airport and take you home completely autonomously... the technology is here now. https://t.co/pCx9fgct3H",
       "link": "https://x.com/wholemars/status/2138758741294280904",
@@ -557,28 +579,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "特斯拉自动驾驶 15.0.2 完美行驶到洛杉矶市中心，然后停在街上 https://t.co/qWVBKDPK2s"
-    },
-    {
-      "text": "Tesla Self-Driving 15 handled today's storms in Los Angeles with ease https://t.co/06LsVnVMdk",
-      "link": "https://x.com/wholemars/status/2127904729951084695",
-      "date": "Tue Dec 01 23:16:36 +0000 2026",
-      "tweet_id": "2127904729951084695",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127903999315906560/vid/avc1/3840x2160/ekVRLHNcny_PlcrF.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127903999315906560/img/9ax_gepLVDfzzcI8.jpg",
-          "local": "2127904729951084695_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127903999315906560/vid/avc1/3840x2160/ekVRLHNcny_PlcrF.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127903999315906560/img/9ax_gepLVDfzzcI8.jpg",
-          "local": "2127904729951084695_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "Tesla 自动驾驶 15 轻松应对今天洛杉矶的暴风雨 https://t.co/06LsVnVMdk"
     }
   ]
 }

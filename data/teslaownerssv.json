@@ -1,8 +1,476 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2027-01-01T17:18:48Z",
+  "updated_at": "2027-01-01T23:28:57Z",
   "count": 200,
   "tweets": [
+    {
+      "text": "Grok 5 debuts at #1 on BenchAudit's True Index, which ranks models on tests less exposed to training data.\n\nIt scored 78.0, ahead of Claude Opus 5.6 at 73.9 and GPT-6.3 Astra at 70.1. And it's still in beta.\n\n@elonmusk https://t.co/9s3P7KndIG",
+      "link": "https://x.com/teslaownersSV/status/2139139587712659960",
+      "date": "Fri Jan 01 23:19:55 +0000 2027",
+      "tweet_id": "2139139587712659960",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha_AHoKXwAAqYaz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha_AHoKXwAAqYaz.jpg?format=jpg&name=large",
+          "local": "2139139587712659960_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha_AHoKXwAAqYaz.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha_AHoKXwAAqYaz.jpg?format=jpg&name=large",
+          "local": "2139139587712659960_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 BenchAudit 的 True Index 上首次亮相，排名第一，该指数对较少接触训练数据的测试模型进行排名。\n\n它的得分为 78.0，领先于 Claude Opus 5.6（73.9）和 GPT-6.3 Astra（70.1）。而且它仍处于测试阶段。\n\n@elonmusk https://t.co/9s3P7KndIG"
+    },
+    {
+      "text": "12 hours of Grok 5 beat weeks of GPT-6.3 Astra.\n\nThat's from a builder pushing next-level physics in his own game, not from xAI. And it's still a beta that's only now expanding from 1,000 to 10,000 users.\n\n@elonmusk https://t.co/gdMXskJZIg",
+      "link": "https://x.com/teslaownersSV/status/2139137433539051625",
+      "date": "Fri Jan 01 23:11:22 +0000 2027",
+      "tweet_id": "2139137433539051625",
+      "quoted": {
+        "user": "mattshumer_",
+        "text": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored.",
+        "text_zh": "Grok 5 非常好。\n\nAstra 6.3 一直在努力突破我在余震 II 中想要的下一个物理水平。\n\nGrok 5 已经运行了约 12 小时，它比 Astra 6.3 在几周内取得的进展还要多！\n\n我很震惊。"
+      },
+      "ctx_done": 1,
+      "text_zh": "12 小时的 Grok 5 击败了 GPT-6.3 Astra 的几周。\n\n这是来自一位在自己的游戏中推动新水平物理的构建者，而不是来自 xAI。它仍然是一个测试版，现在才从 1,000 名用户扩展到 10,000 名用户。\n\n@elonmusk https://t.co/gdMXskJZIg"
+    },
+    {
+      "text": "Elon Musk and Trump last night. \n\nElon wearing 2027. https://t.co/2sU1rqF087",
+      "link": "https://x.com/teslaownersSV/status/2139135506961350678",
+      "date": "Fri Jan 01 23:03:42 +0000 2027",
+      "tweet_id": "2139135506961350678",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-8aCuboAA-0-n.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-8aCuboAA-0-n.jpg?format=jpg&name=large",
+          "local": "2139135506961350678_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-8aCuboAA-0-n.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-8aCuboAA-0-n.jpg?format=jpg&name=large",
+          "local": "2139135506961350678_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "埃隆·马斯克和特朗普昨晚。 \n\nElon 穿着 2027。https://t.co/2sU1rqF087"
+    },
+    {
+      "text": "JUST IN: The Grok 5 Beta is expanding 10x, from 1,000 to 10,000 users.\n\nBug fixes are landing many times a day, and better game graphics and sound are due later this week.\n\n@elonmusk\n\nSource: Elon Musk https://t.co/w7xDr1yieA https://t.co/p6tVy3Gtlc",
+      "link": "https://x.com/teslaownersSV/status/2139131134344630429",
+      "date": "Fri Jan 01 22:46:20 +0000 2027",
+      "tweet_id": "2139131134344630429",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-4bmFXAAAhx_m.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-4bmFXAAAhx_m.jpg?format=jpg&name=large",
+          "local": "2139131134344630429_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-4bmFXAAAhx_m.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-4bmFXAAAhx_m.jpg?format=jpg&name=large",
+          "local": "2139131134344630429_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+        "text_zh": "Grok 5 Beta 现已从 1,000 名用户扩大到 10,000 名用户。我们感谢所有的批评反馈！每天都会多次修复错误。 \n\n全面改进工作。更好的游戏图形和声音将于本周晚些时候登陆。"
+      },
+      "ctx_done": 1,
+      "text_zh": "刚刚发布：Grok 5 Beta 的用户数量扩大了 10 倍，从 1,000 名增加到 10,000 名。\n\n每天都会多次修复错误，本周晚些时候还将提供更好的游戏图形和声音。\n\n@埃隆马斯克\n\n资料来源：埃隆·马斯克 https://t.co/w7xDr1yieA https://t.co/p6tVy3Gtlc"
+    },
+    {
+      "text": "They wrote the doubt. Reality answered. @elonmusk https://t.co/cEQYRG96b4",
+      "link": "https://x.com/teslaownersSV/status/2139128340359315956",
+      "date": "Fri Jan 01 22:35:14 +0000 2027",
+      "tweet_id": "2139128340359315956",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2139128311297011712/pu/vid/avc1/1920x1080/shwzFAjwWBzgG1dC.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2139128311297011712/pu/img/owrynRlzWiN23SUH.jpg",
+          "local": "2139128340359315956_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2139128311297011712/pu/vid/avc1/1920x1080/shwzFAjwWBzgG1dC.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2139128311297011712/pu/img/owrynRlzWiN23SUH.jpg",
+          "local": "2139128340359315956_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "他们写下了疑问。现实给出了答案。 @elonmusk https://t.co/cEQYRG96b4"
+    },
+    {
+      "text": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+      "link": "https://x.com/elonmusk/status/2139127433043341772",
+      "date": "Fri Jan 01 22:31:37 +0000 2027",
+      "tweet_id": "2139127433043341772",
+      "ctx_done": 1,
+      "text_zh": "Grok 5 Beta 现已从 1,000 名用户扩大到 10,000 名用户。我们感谢所有的批评反馈！每天都会多次修复错误。 \n\n全面改进工作。更好的游戏图形和声音将于本周晚些时候登陆。"
+    },
+    {
+      "text": "Legacy media keeps writing the obituary. The NYT said Tesla's profit promises were \"wishful thinking\" and that Twitter was \"teetering on the edge.\"\n\nTesla went on to deliver 1.64 million cars in 2025, and X just closed 2026 with record usage.\n\n@elonmusk https://t.co/LIsluHdd7t https://t.co/JNn6WGhsqY",
+      "link": "https://x.com/teslaownersSV/status/2139112947968266648",
+      "date": "Fri Jan 01 21:34:04 +0000 2027",
+      "tweet_id": "2139112947968266648",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-n4_rXQAAru3j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-n4_rXQAAru3j.jpg?format=jpg&name=large",
+          "local": "2139112947968266648_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-n4_rXQAAru3j.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-n4_rXQAAru3j.jpg?format=jpg&name=large",
+          "local": "2139112947968266648_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130",
+        "text_zh": "@SERobinsonJr 《纽约时报》充斥着半真半假和彻头彻尾的谎言。 2013年，他们发表了一个完全捏造的故事，称特斯拉没电了，不得不被拖走，但被车辆日志证明是假的！彻头彻尾的垃圾出版物。  \n\n关于 Grok，我们训练了 ~130"
+      },
+      "ctx_done": 1,
+      "text_zh": "传统媒体不断撰写讣告。 《纽约时报》称，特斯拉的利润承诺是“一厢情愿”，推特正“摇摇欲坠”。\n\n特斯拉在 2025 年交付了 164 万辆汽车，而 X 刚刚在 2026 年结束时创下了使用量纪录。\n\n@elonmusk https://t.co/LIsluHdd7t https://t.co/JNn6WGhsqY"
+    },
+    {
+      "text": "WTF",
+      "link": "https://x.com/teslaownersSV/status/2139108341318402339",
+      "date": "Fri Jan 01 21:15:45 +0000 2027",
+      "tweet_id": "2139108341318402339",
+      "quoted": {
+        "user": "Kalshi",
+        "text": "California records tornadoes on back-to-back days as flooding and severe weather sweeps across the state",
+        "text_zh": "随着洪水和恶劣天气席卷全州，加州连续几天出现龙卷风"
+      },
+      "ctx_done": 1,
+      "text_zh": "搞什么鬼"
+    },
+    {
+      "text": "California records tornadoes on back-to-back days as flooding and severe weather sweeps across the state",
+      "link": "https://x.com/Kalshi/status/2139104878396100712",
+      "date": "Fri Jan 01 21:02:00 +0000 2027",
+      "tweet_id": "2139104878396100712",
+      "ctx_done": 1,
+      "text_zh": "随着洪水和恶劣天气席卷全州，加州连续几天出现龙卷风"
+    },
+    {
+      "text": "Ordered mine. How about you?",
+      "link": "https://x.com/teslaownersSV/status/2139101232593776721",
+      "date": "Fri Jan 01 20:47:31 +0000 2027",
+      "tweet_id": "2139101232593776721",
+      "quoted": {
+        "user": "SawyerMerritt",
+        "text": "Tesla has released a new Cybercab Spray Paint Hat on its online shop for $35.\n\nFeatures a raised Cybercab wordmark on the front and a Cybercab silhouette on the side. Includes an adjustable snapback closure and a breathable mesh backing.\n\nShop: https://t.co/e4GSGi3C62 https://t.co/k6ExW4CS8w",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_0.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_1.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_2.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_3.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_4.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=medium",
+            "full": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=large",
+            "local": "2139101232593776721q_5.jpg"
+          }
+        ],
+        "text_zh": "特斯拉在其在线商店发布了新款 Cyber​​cab 喷漆帽，售价 35 美元。\n\n正面有凸起的 Cyber​​cab 字标，侧面有 Cyber​​cab 轮廓。包括可调节按扣闭合和透气网状背衬。\n\n商店：https://t.co/e4GSGi3C62 https://t.co/k6ExW4CS8w"
+      },
+      "ctx_done": 1,
+      "text_zh": "订购了我的。你呢？"
+    },
+    {
+      "text": "Tesla has released a new Cybercab Spray Paint Hat on its online shop for $35.\n\nFeatures a raised Cybercab wordmark on the front and a Cybercab silhouette on the side. Includes an adjustable snapback closure and a breathable mesh backing.\n\nShop: https://t.co/e4GSGi3C62 https://t.co/k6ExW4CS8w",
+      "link": "https://x.com/SawyerMerritt/status/2139099729149743371",
+      "date": "Fri Jan 01 20:41:32 +0000 2027",
+      "tweet_id": "2139099729149743371",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_1.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_2.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bo5jXwAEs5a8.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_3.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bpeuXcAEruUm.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_4.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bp6KWQAAD6LD.jpg?format=jpg&name=large",
+          "local": "2139099729149743371_5.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉在其在线商店发布了新款 Cyber​​cab 喷漆帽，售价 35 美元。\n\n正面有凸起的 Cyber​​cab 字标，侧面有 Cyber​​cab 轮廓。包括可调节按扣闭合和透气网状背衬。\n\n商店：https://t.co/e4GSGi3C62 https://t.co/k6ExW4CS8w"
+    },
+    {
+      "text": "Only 33% of Americans trust the mass media to report the news fully, accurately and fairly. That is up slightly from last year's record low of 28%, but back in 1976 it was 72%.\n\nThe audience is drifting away too. Just 31% of Americans now follow the news all or most of the time, https://t.co/TAfb2TyPWZ",
+      "link": "https://x.com/teslaownersSV/status/2139099544012906787",
+      "date": "Fri Jan 01 20:40:48 +0000 2027",
+      "tweet_id": "2139099544012906787",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bsxoXgAAcohj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bsxoXgAAcohj.jpg?format=jpg&name=large",
+          "local": "2139099544012906787_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-bsxoXgAAcohj.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-bsxoXgAAcohj.jpg?format=jpg&name=large",
+          "local": "2139099544012906787_1.jpg"
+        }
+      ],
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@aaronburnett The legacy media always writes stories when I’m late, but almost never when I am early. \n\nI try to make predictions at the 50% percentile, meaning they will be early half the time and late half the time, but I am (obviously) pathologically optimistic by nature, so my track record",
+        "text_zh": "@aaronburnett 传统媒体总是在我迟到时写故事，但几乎从不在我早到时写故事。 \n\n我尝试以 50% 的百分位数进行预测，这意味着一半的时间会早，一半的时间会晚，但我（显然）本质上是病态乐观的，所以我的记录"
+      },
+      "ctx_done": 1,
+      "text_zh": "只有 33% 的美国人相信大众媒体能够全面、准确和公正地报道新闻。这比去年创纪录的低点 28% 略有上升，但 1976 年该数字为 72%。\n\n观众也渐行渐远。现在只有 31% 的美国人一直或大部分时间关注新闻，https://t.co/TAfb2TyPWZ"
+    },
+    {
+      "text": "RT @ChatCharge: This is your reminder that @ChatCharge is less than 3 months away!",
+      "link": "https://x.com/teslaownersSV/status/2139099125958529447",
+      "date": "Fri Jan 01 20:39:08 +0000 2027",
+      "tweet_id": "2139099125958529447",
+      "quoted": {
+        "user": "diywrapclub",
+        "text": "Impromptu Tesla meetups are the best",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-FCWjWAAARi9R.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/Ha-FCWjWAAARi9R.jpg?name=orig",
+            "local": "2139099125958529447q_0.jpg"
+          }
+        ],
+        "text_zh": "即兴特斯拉聚会是最好的"
+      },
+      "ctx_done": 1,
+      "text_zh": "RT @ChatCharge：这是您的提醒，@ChatCharge 还有不到 3 个月的时间！"
+    },
+    {
+      "text": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored.",
+      "link": "https://x.com/mattshumer_/status/2139093859934052616",
+      "date": "Fri Jan 01 20:18:13 +0000 2027",
+      "tweet_id": "2139093859934052616",
+      "quoted": {
+        "user": "mattshumer_",
+        "text": "Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.\n\nIt’s fucking ridiculously good.\n\nI can’t wait for you all to try it!!",
+        "text_zh": "Jfc Grok 5 是迄今为止我在 @spawn 上构建游戏所用过的最好的模型。\n\n这真是太好了。\n\n我迫不及待地想让大家尝试一下！"
+      },
+      "ctx_done": 1,
+      "text_zh": "Grok 5 非常好。\n\nAstra 6.3 一直在努力突破我在余震 II 中想要的下一个物理水平。\n\nGrok 5 已经运行了约 12 小时，它比 Astra 6.3 在几周内取得的进展还要多！\n\n我很震惊。"
+    },
+    {
+      "text": "JUST IN: X finished 2026 with a record 563 billion daily user active seconds, up 55% from 2025.\n\nCritics spent years predicting X would collapse after Elon bought it. Instead usage hit its highest level in four years, climbing steadily from September through December.\n\nPeople are https://t.co/wjmYIouwv0",
+      "link": "https://x.com/teslaownersSV/status/2139088255152693469",
+      "date": "Fri Jan 01 19:55:57 +0000 2027",
+      "tweet_id": "2139088255152693469",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-RbtBWsAEd9gs.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-RbtBWsAEd9gs.jpg?format=jpg&name=large",
+          "local": "2139088255152693469_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-RbtBWsAEd9gs.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha-RbtBWsAEd9gs.jpg?format=jpg&name=large",
+          "local": "2139088255152693469_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "JUST IN: X 在 2026 年结束时，每日用户活跃秒数达到创纪录的 5,630 亿秒，比 2025 年增长 55%。\n\n多年来，批评者一直预测 X 在埃隆收购后会崩溃。相反，使用量达到四年来的最高水平，从 9 月到 12 月稳步攀升。\n\n人们是 https://t.co/wjmYIouwv0"
+    },
+    {
+      "text": "This is your reminder that @ChatCharge is less than 3 months away!",
+      "link": "https://x.com/ChatCharge/status/2139082498776641984",
+      "date": "Fri Jan 01 19:33:04 +0000 2027",
+      "tweet_id": "2139082498776641984",
+      "quoted": {
+        "user": "diywrapclub",
+        "text": "Impromptu Tesla meetups are the best",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-FCWjWAAARi9R.jpg?name=orig",
+            "full": "https://pbs.twimg.com/media/Ha-FCWjWAAARi9R.jpg?name=orig",
+            "local": "2139082498776641984q_0.jpg"
+          }
+        ],
+        "text_zh": "即兴特斯拉聚会是最好的"
+      },
+      "ctx_done": 1,
+      "text_zh": "谨此提醒您，距离 @ChatCharge 只剩下不到 3 个月的时间了！"
+    },
+    {
+      "text": "When the odds aren’t in your favor and the most likely outcome may not be possible, never never give up.",
+      "link": "https://x.com/teslaownersSV/status/2139079086203138052",
+      "date": "Fri Jan 01 19:19:30 +0000 2027",
+      "tweet_id": "2139079086203138052",
+      "ctx_done": 1,
+      "text_zh": "当机会对你不利并且最有可能的结果可能无法实现时，永远不要放弃。"
+    },
+    {
+      "text": "Nobody writes the headline when Elon is early.\n\nGrok 5 arrived ahead of his own timeline. Colossus went from empty building to running in 122 days. Giga Shanghai went from dirt to cars in under a year.\n\nLate gets a news cycle. Early gets silence. And late still ends up done.",
+      "link": "https://x.com/teslaownersSV/status/2139074316759150765",
+      "date": "Fri Jan 01 19:00:33 +0000 2027",
+      "tweet_id": "2139074316759150765",
+      "quoted": {
+        "user": "elonmusk",
+        "text": "@aaronburnett The legacy media always writes stories when I’m late, but almost never when I am early. \n\nI try to make predictions at the 50% percentile, meaning they will be early half the time and late half the time, but I am (obviously) pathologically optimistic by nature, so my track record",
+        "text_zh": "@aaronburnett 传统媒体总是在我迟到时写故事，但几乎从不在我早到时写故事。 \n\n我尝试以 50% 的百分位数进行预测，这意味着一半的时间会早，一半的时间会晚，但我（显然）本质上是病态乐观的，所以我的记录"
+      },
+      "ctx_done": 1,
+      "text_zh": "当埃隆早到的时候，没有人会写标题。\n\nGrok 5 提前到达了他自己的时间表。 Colossus 从空置建筑到运行仅用了 122 天。 Giga 上海在不到一年的时间里从泥土变成了汽车。\n\n迟到会得到一个新闻周期。早得到沉默。晚了还是结束了。"
+    },
+    {
+      "text": "@aaronburnett The legacy media always writes stories when I’m late, but almost never when I am early. \n\nI try to make predictions at the 50% percentile, meaning they will be early half the time and late half the time, but I am (obviously) pathologically optimistic by nature, so my track record",
+      "link": "https://x.com/elonmusk/status/2139069662910439508",
+      "date": "Fri Jan 01 18:42:04 +0000 2027",
+      "tweet_id": "2139069662910439508",
+      "reply_to": "aaronburnett",
+      "ctx_done": 1,
+      "text_zh": "@aaronburnett 传统媒体总是在我迟到时写故事，但几乎从不在我早到时写故事。 \n\n我尝试以 50% 的百分位数进行预测，这意味着一半的时间会早，一半的时间会晚，但我（显然）本质上是病态乐观的，所以我的记录"
+    },
+    {
+      "text": "@elonmusk Source: Yessica Mejias on Instagram\nhttps://t.co/bFtfbOsPvc",
+      "link": "https://x.com/teslaownersSV/status/2139067219375960556",
+      "date": "Fri Jan 01 18:32:21 +0000 2027",
+      "tweet_id": "2139067219375960556",
+      "reply_to": "teslaownersSV",
+      "ctx_done": 1,
+      "text_zh": "@elonmusk 来源：Instagram 上的 Yessica Mejias\nhttps://t.co/bFtfbOsPvc"
+    },
+    {
+      "text": "Elon arriving at the Mar-a-Lago New Year's Gala with Shivon and X.\n\n@elonmusk https://t.co/fMsJmM2KSt",
+      "link": "https://x.com/teslaownersSV/status/2139067218495234242",
+      "date": "Fri Jan 01 18:32:21 +0000 2027",
+      "tweet_id": "2139067218495234242",
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2139067186094153728/pu/vid/avc1/1080x1920/B8HoC-fhUX0FLBty.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2139067186094153728/pu/img/HNTlj6hokcRjLlft.jpg",
+          "local": "2139067218495234242_0.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/ext_tw_video/2139067186094153728/pu/vid/avc1/1080x1920/B8HoC-fhUX0FLBty.mp4?tag=14",
+          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2139067186094153728/pu/img/HNTlj6hokcRjLlft.jpg",
+          "local": "2139067218495234242_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "Elon 与 Shivon 和 X 一起抵达海湖庄园新年晚会。\n\n@elonmusk https://t.co/fMsJmM2KSt"
+    },
+    {
+      "text": "“No, I don't ever give up. I'd have to be dead or completely incapacitated”\n― Elon Musk https://t.co/mj1RzE0FPK",
+      "link": "https://x.com/teslaownersSV/status/2139065425883435446",
+      "date": "Fri Jan 01 18:25:14 +0000 2027",
+      "tweet_id": "2139065425883435446",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha974goasAAEkkF.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha974goasAAEkkF.jpg?format=jpg&name=large",
+          "local": "2139065425883435446_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha974goasAAEkkF.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha974goasAAEkkF.jpg?format=jpg&name=large",
+          "local": "2139065425883435446_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "“不，我永远不会放弃。我要么死了，要么完全丧失能力”\n——埃隆·马斯克 https://t.co/mj1RzE0FPK"
+    },
+    {
+      "text": "Tesla is expected to report Q4 2026 results on Saturday, Jan 2, with analysts forecasting 481,871 deliveries and 16.8 GWh of energy storage per Tesla's compiled consensus, and about 479,000 deliveries per Visible Alpha.\nThe Tesla-compiled forecast is up 15.2% from 418,227 https://t.co/uIkMQQ2kUT",
+      "link": "https://x.com/teslaownersSV/status/2139058307214016718",
+      "date": "Fri Jan 01 17:56:56 +0000 2027",
+      "tweet_id": "2139058307214016718",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha92MgSX0AACgpt.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha92MgSX0AACgpt.jpg?format=jpg&name=large",
+          "local": "2139058307214016718_0.jpg"
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha92MgSX0AACgpt.jpg?format=jpg&name=medium",
+          "full": "https://pbs.twimg.com/media/Ha92MgSX0AACgpt.jpg?format=jpg&name=large",
+          "local": "2139058307214016718_1.jpg"
+        }
+      ],
+      "ctx_done": 1,
+      "text_zh": "特斯拉预计将于 1 月 2 日星期六公布 2026 年第四季度业绩，分析师预测，根据特斯拉编制的共识，交付量为 481,871 辆，储能量为 16.8 GWh，根据 Visible Alpha 的交付量约为 479,000 辆。\nTesla 编制的预测比 418,227 增长了 15.2% https://t.co/uIkMQQ2kUT"
+    },
     {
       "text": "Grok 5 Max ranks #1 in life sciences on Artificial Analysis' Terminal-Bench-Science with 80.7%, ahead of GPT-6.3 Astra at 71.9%.\n\nCritics said xAI started years late, yet Grok 5 jumped from 13% for Grok 4.7 to 79% across all of this benchmark's science tasks, where it ranks #3. https://t.co/yKPZlCeNaI",
       "link": "https://x.com/teslaownersSV/status/2139047536480370783",
@@ -1662,6 +2130,15 @@
       ],
       "ctx_done": 1,
       "text_zh": "Antigravity (@Antigravity_HQ) 将其圣诞老人雪橇盒艺术变成了节日拼图。卡片上写着“如果圣诞老人今年来得晚一点，这可能就落在我们身上了。”看起来我有一个谜题要拼。 https://t.co/OUcUORAOa8"
+    },
+    {
+      "text": "@SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130",
+      "link": "https://x.com/elonmusk/status/2138338069463912780",
+      "date": "Wed Dec 30 18:14:58 +0000 2026",
+      "tweet_id": "2138338069463912780",
+      "reply_to": "SERobinsonJr",
+      "ctx_done": 1,
+      "text_zh": "@SERobinsonJr 《纽约时报》充斥着半真半假和彻头彻尾的谎言。 2013年，他们发表了一个完全捏造的故事，称特斯拉没电了，不得不被拖走，但被车辆日志证明是假的！彻头彻尾的垃圾出版物。  \n\n关于 Grok，我们训练了 ~130"
     },
     {
       "text": "RT @AlSultan_Meriam: Dear Tesla family\nThese guy slammed this door into a Tesla at Target Sunnyvale parking\nDespite having plenty of room\nA…",
@@ -4024,449 +4501,6 @@
       ],
       "ctx_done": 1,
       "text_zh": "当你的团队在工厂车间里经历地狱时，领导者应该和他们在一起，而不是从上面看着。\n\n“我睡在地板上，这样正在经历困难时期的团队就可以看到我躺在地板上，他们知道我不在象牙塔里。无论如何 https://t.co/VAAZqnfcYE"
-    },
-    {
-      "text": "\"You've been spending a decade insisting and telling us Elon Musk is a genius. When you hear him talk, you realize he's actually an idiot.\"\n\nFate loves irony. https://t.co/7uwuXNIFUf",
-      "link": "https://x.com/teslaownersSV/status/2136636497608441948",
-      "date": "Sat Dec 26 01:33:32 +0000 2026",
-      "tweet_id": "2136636497608441948",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136636467816370176/pu/vid/avc1/1080x1920/LRNUvW_VyBiHlWyi.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136636467816370176/pu/img/_pfRelesJ9Zj4cGg.jpg",
-          "local": "2136636497608441948_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136636467816370176/pu/vid/avc1/1080x1920/LRNUvW_VyBiHlWyi.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136636467816370176/pu/img/_pfRelesJ9Zj4cGg.jpg",
-          "local": "2136636497608441948_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“你花了十年的时间坚持告诉我们埃隆·马斯克是个天才。当你听到他说话时，你意识到他实际上是个白痴。”\n\n命运喜欢讽刺。 https://t.co/7uwuXNIFUf"
-    },
-    {
-      "text": "Elon says calendar training time has improved about 50X since June, albeit from a weak base.\n\nHe also says they are now reaching loss numbers they could not reach before with any amount of compute.",
-      "link": "https://x.com/teslaownersSV/status/2136633115858616584",
-      "date": "Sat Dec 26 01:20:06 +0000 2026",
-      "tweet_id": "2136633115858616584",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@zephyr_z9 CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. \n\nWe are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
-        "text_zh": "@zephyr_z9 CE，其中 C 表示日历，自 6 月以来，训练时间的改进已提高了约 50 倍，尽管基础薄弱。 \n\n我们还实现了之前任何计算量都可以实现的损失（负对数似然）值。"
-      },
-      "ctx_done": 1,
-      "text_zh": "Elon 表示，自 6 月份以来，日历训练时间已增加了约 50 倍，尽管基础薄弱。\n\n他还表示，他们现在已经达到了以前使用任何计算量都无法达到的损失数字。"
-    },
-    {
-      "text": "Elon Musk on space exploration: \"There's no lack of will.\" People just need a feasible way.\nVideo: LA World Affairs Council (2013) https://t.co/MFgCvEdHQB",
-      "link": "https://x.com/teslaownersSV/status/2136626827082740000",
-      "date": "Sat Dec 26 00:55:06 +0000 2026",
-      "tweet_id": "2136626827082740000",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136626803150053376/pu/vid/avc1/1920x1080/KQnFh3LhmUA6wsnf.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136626803150053376/pu/img/eeGPMngbAlkrOqe5.jpg",
-          "local": "2136626827082740000_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136626803150053376/pu/vid/avc1/1920x1080/KQnFh3LhmUA6wsnf.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136626803150053376/pu/img/eeGPMngbAlkrOqe5.jpg",
-          "local": "2136626827082740000_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "埃隆·马斯克谈太空探索：“不乏意志。”人们只是需要一个可行的方法。\n视频：洛杉矶世界事务委员会 (2013) https://t.co/MFgCvEdHQB"
-    },
-    {
-      "text": "Elon just shared xAI's Grok roadmap targets on the Artificial Analysis Intelligence Index:\n\n- 1.8T model (currently in reinforcement learning): targeting around 49 to 55\n- 3.6T model (double the size with improved data distribution): aiming for 60+\n\nAnd xAI's reinforcement stack",
-      "link": "https://x.com/teslaownersSV/status/2136624537206702186",
-      "date": "Sat Dec 26 00:46:00 +0000 2026",
-      "tweet_id": "2136624537206702186",
-      "quoted": {
-        "user": "elonmusk",
-        "text": "@junyuan_shang @EquityDad The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental",
-        "text_zh": "@junyuan_shang @EquityDad 目前处于 RL 阶段的 1.8T 有望达到这些数字。 \n\n3.6T除了尺寸翻倍之外，数据分布也有显着改善。 60+在这里会很困难，但并非不可能。\n\n我们的重点是培训（包括基础培训、补充培训）"
-      },
-      "ctx_done": 1,
-      "text_zh": "Elon 刚刚分享了 xAI 在人工智能分析智能指数上的 Grok 路线图目标：\n\n- 1.8T模型（目前处于强化学习阶段）：针对49到55左右\n- 3.6T模型（大小加倍，数据分布得到改善）：目标是60+\n\n以及xAI的强化栈"
-    },
-    {
-      "text": "@junyuan_shang @EquityDad The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental",
-      "link": "https://x.com/elonmusk/status/2136622744225657059",
-      "date": "Sat Dec 26 00:38:53 +0000 2026",
-      "tweet_id": "2136622744225657059",
-      "reply_to": "junyuan_shang",
-      "ctx_done": 1,
-      "text_zh": "@junyuan_shang @EquityDad 目前处于 RL 阶段的 1.8T 有望达到这些数字。 \n\n3.6T除了尺寸翻倍之外，数据分布也有显着改善。 60+在这里会很困难，但并非不可能。\n\n我们的重点是培训（包括基础培训、补充培训）"
-    },
-    {
-      "text": "@zephyr_z9 CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. \n\nWe are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
-      "link": "https://x.com/elonmusk/status/2136619853720994249",
-      "date": "Sat Dec 26 00:27:24 +0000 2026",
-      "tweet_id": "2136619853720994249",
-      "reply_to": "zephyr_z9",
-      "ctx_done": 1,
-      "text_zh": "@zephyr_z9 CE，其中 C 表示日历，自 6 月以来，训练时间的改进已提高了约 50 倍，尽管基础薄弱。 \n\n我们还实现了之前任何计算量都可以实现的损失（负对数似然）值。"
-    },
-    {
-      "text": "BREAKING: Japan’s largest airline, All Nippon Airways (ANA), has announced plans to offer free Starlink Wi-Fi in every cabin on select Boeing 787 aircraft.\n\nThe rollout is scheduled to begin in 2028, bringing high-speed satellite internet to both domestic and international https://t.co/21rCJoLxVF",
-      "link": "https://x.com/teslaownersSV/status/2136530358866960726",
-      "date": "Fri Dec 25 18:31:47 +0000 2026",
-      "tweet_id": "2136530358866960726",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZ6-rfbEAApPuR.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZ6-rfbEAApPuR.jpg?format=jpg&name=large",
-          "local": "2136530358866960726_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZ6-rfbEAApPuR.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZ6-rfbEAApPuR.jpg?format=jpg&name=large",
-          "local": "2136530358866960726_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "突发新闻：日本最大的航空公司全日空航空公司 (ANA) 宣布计划在指定波音 787 飞机的每个机舱内提供免费的 Starlink Wi-Fi。\n\n计划于 2028 年开始推出，为国内和国际带来高速卫星互联网 https://t.co/21rCJoLxVF"
-    },
-    {
-      "text": "Super Heavy sliding straight out of the sky into the tower arms on Starship Flight 8.\n\n Engineering is magic. https://t.co/VREvT7A0BW",
-      "link": "https://x.com/teslaownersSV/status/2136521373145321717",
-      "date": "Fri Dec 25 17:56:04 +0000 2026",
-      "tweet_id": "2136521373145321717",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136521345412579328/vid/avc1/1080x1920/81AmNFbCN8-CJydS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136521345412579328/img/EJNjbaKLAldeIisB.jpg",
-          "local": "2136521373145321717_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136521345412579328/vid/avc1/1080x1920/81AmNFbCN8-CJydS.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136521345412579328/img/EJNjbaKLAldeIisB.jpg",
-          "local": "2136521373145321717_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "超级重型从空中直接滑入 Starship Flight 8 的塔臂。\n\n 工程是魔法。 https://t.co/VREvT7A0BW"
-    },
-    {
-      "text": "Grok Bot is the most proactive agentic team out there.\n\nI'm constantly on the move, and my routines never stop running in the background. I wake up every morning to work already completed and ready to go.\n\nIt doesn't wait around to be prompted. It just keeps moving.",
-      "link": "https://x.com/teslaownersSV/status/2136519241503539212",
-      "date": "Fri Dec 25 17:47:36 +0000 2026",
-      "tweet_id": "2136519241503539212",
-      "ctx_done": 1,
-      "text_zh": "Grok Bot 是最积极主动的代理团队。\n\n我一直在移动，我的日常工作永远不会停止在后台运行。我每天早上醒来，工作已经完成并准备出发。\n\n它不会等待提示。它只是不断移动。"
-    },
-    {
-      "text": "RT @teslaownersSV: Merry Christmas everyone. \n\nWishing all the best from my family to yours. \n\nThanks for all the support in 2026. https://…",
-      "link": "https://x.com/teslaownersSV/status/2136512785643380995",
-      "date": "Fri Dec 25 17:21:57 +0000 2026",
-      "tweet_id": "2136512785643380995",
-      "ctx_done": 1,
-      "text_zh": "RT @teslaownersSV：大家圣诞快乐。 \n\n祝愿我的家人一切顺利。 \n\n感谢大家2026年的支持。https://…"
-    },
-    {
-      "text": "Merry Christmas everyone. \n\nWishing all the best from my family to yours. \n\nThanks for all the support in 2026. https://t.co/JKXvsv5LUv",
-      "link": "https://x.com/teslaownersSV/status/2136506945628766498",
-      "date": "Fri Dec 25 16:58:44 +0000 2026",
-      "tweet_id": "2136506945628766498",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136506908177743872/vid/avc1/1080x1920/imeiwssN5TMWZX4T.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136506908177743872/img/rv7TcX0lmjyIOwqa.jpg",
-          "local": "2136506945628766498_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136506908177743872/vid/avc1/1080x1920/imeiwssN5TMWZX4T.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136506908177743872/img/rv7TcX0lmjyIOwqa.jpg",
-          "local": "2136506945628766498_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "大家圣诞快乐。 \n\n祝愿我的家人一切顺利。 \n\n感谢 2026 年的所有支持。https://t.co/JKXvsv5LUv"
-    },
-    {
-      "text": "“I was raised by books. Books, and then my parents”\n― Elon Musk https://t.co/vqdHSdHfzz",
-      "link": "https://x.com/teslaownersSV/status/2136504232216060316",
-      "date": "Fri Dec 25 16:47:57 +0000 2026",
-      "tweet_id": "2136504232216060316",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZjOCjbAAARkJT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZjOCjbAAARkJT.jpg?format=jpg&name=large",
-          "local": "2136504232216060316_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZjOCjbAAARkJT.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZjOCjbAAARkJT.jpg?format=jpg&name=large",
-          "local": "2136504232216060316_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“我是靠书长大的。书，然后是我的父母”\n——埃隆·马斯克 https://t.co/vqdHSdHfzz"
-    },
-    {
-      "text": "Hey @grok\n\n- My best tweet \n- My worst take \n- My funniest tweet \n- My favorite mutual \n- My most famous follower \n- My biggest supporter \n- My most used word \n- Who I talk to the most \n- What I’m famous for (if anything lol) \n- One thing I should leave in 2026",
-      "link": "https://x.com/teslaownersSV/status/2136499788325785785",
-      "date": "Fri Dec 25 16:30:18 +0000 2026",
-      "tweet_id": "2136499788325785785",
-      "quoted": {
-        "user": "Newsforce",
-        "text": "Hey @grok\n\n- My best tweet \n- My worst take \n- My funniest tweet \n- My favorite mutual \n- My most famous follower \n- My biggest supporter \n- My most used word \n- Who I talk to the most \n- What I’m famous for (if anything lol) \n- One thing I should leave in 2026",
-        "text_zh": "嘿@grok\n\n- 我最好的推文 \n- 我最糟糕的看法 \n- 我最有趣的推文 \n- 我最喜欢的共同点 \n- 我最著名的追随者 \n- 我最大的支持者 \n- 我最常用的词 \n- 我和谁说话最多 \n- 我因什么而出名（如果有的话，哈哈） \n- 2026 年我应该离开的一件事"
-      },
-      "ctx_done": 1,
-      "text_zh": "嘿@grok\n\n- 我最好的推文 \n- 我最糟糕的看法 \n- 我最有趣的推文 \n- 我最喜欢的共同点 \n- 我最著名的追随者 \n- 我最大的支持者 \n- 我最常用的词 \n- 我和谁说话最多 \n- 我因什么而出名（如果有的话，哈哈） \n- 2026 年我应该离开的一件事"
-    },
-    {
-      "text": "\"You need visionary people like Elon to get people going and to inspire them.\"\n\nAlex Filippenko on Elon Musk\nVideo: Lex Clips https://t.co/MYYsInbGQF",
-      "link": "https://x.com/teslaownersSV/status/2136495186704314674",
-      "date": "Fri Dec 25 16:12:01 +0000 2026",
-      "tweet_id": "2136495186704314674",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136495156165529600/pu/vid/avc1/1080x1920/6goCT023emIAjtVE.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136495156165529600/pu/img/x-8CCdRr-OJV07HL.jpg",
-          "local": "2136495186704314674_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136495156165529600/pu/vid/avc1/1080x1920/6goCT023emIAjtVE.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136495156165529600/pu/img/x-8CCdRr-OJV07HL.jpg",
-          "local": "2136495186704314674_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "“你需要像埃隆这样有远见的人来激励人们前进。”\n\n亚历克斯·菲利彭科谈埃隆·马斯克\n视频：Lex 剪辑 https://t.co/MYYsInbGQF"
-    },
-    {
-      "text": "Tesla has opened 2,663 new Supercharger stalls so far in Q4 2026, averaging 32 new stalls per day to support increased holiday travel demand.\n\nTesla deployed 38 mobile Supercharger stalls to provide additional capacity, marking the first deployment of its kind in Australia.\nThe https://t.co/QpEamHlBFP",
-      "link": "https://x.com/teslaownersSV/status/2136482876250370458",
-      "date": "Fri Dec 25 15:23:06 +0000 2026",
-      "tweet_id": "2136482876250370458",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZPxezaIAAKhMM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZPxezaIAAKhMM.jpg?format=jpg&name=large",
-          "local": "2136482876250370458_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaZPxezaIAAKhMM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaZPxezaIAAKhMM.jpg?format=jpg&name=large",
-          "local": "2136482876250370458_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "截至 2026 年第四季度，特斯拉已开设 2,663 个新的超级充电站，平均每天新增 32 个充电站，以支持不断增长的假日出行需求。\n\n特斯拉部署了 38 个移动超级充电站以提供额外的容量，这是澳大利亚首次部署此类充电站。\nhttps://t.co/QpEamHlBFP"
-    },
-    {
-      "text": "AOC: \"This dude is not smart.\"\n\nFate loves irony https://t.co/q0LEYTmlXr",
-      "link": "https://x.com/teslaownersSV/status/2136462199539270040",
-      "date": "Fri Dec 25 14:00:56 +0000 2026",
-      "tweet_id": "2136462199539270040",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136462172628680705/pu/vid/avc1/1080x1920/yzM1t8UlZ-bNlGx_.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136462172628680705/pu/img/tEWpe7T2_Lv9jn4l.jpg",
-          "local": "2136462199539270040_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136462172628680705/pu/vid/avc1/1080x1920/yzM1t8UlZ-bNlGx_.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136462172628680705/pu/img/tEWpe7T2_Lv9jn4l.jpg",
-          "local": "2136462199539270040_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "AOC：“这家伙不聪明。”\n\n命运喜欢讽刺 https://t.co/q0LEYTmlXr"
-    },
-    {
-      "text": "AOC asks what expertise Elon Musk has in \"approving medical devices, in biomedical engineering devices.\"\n\nFate loves irony https://t.co/KpCLUsQTFs",
-      "link": "https://x.com/teslaownersSV/status/2136439520643907792",
-      "date": "Fri Dec 25 12:30:49 +0000 2026",
-      "tweet_id": "2136439520643907792",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136439485600530435/pu/vid/avc1/1080x1920/Gm6srDllXgBCU566.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136439485600530435/pu/img/9qm8oWXw3pDkmLgD.jpg",
-          "local": "2136439520643907792_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136439485600530435/pu/vid/avc1/1080x1920/Gm6srDllXgBCU566.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136439485600530435/pu/img/9qm8oWXw3pDkmLgD.jpg",
-          "local": "2136439520643907792_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "AOC 询问埃隆·马斯克在“批准医疗设备、生物医学工程设备”方面拥有哪些专业知识。\n\n命运喜欢讽刺 https://t.co/KpCLUsQTFs"
-    },
-    {
-      "text": "A YEAR OF WORKING WITH AI | THE STACK\n\n‘I can’t tell you how much my life has improved and how much more efficient I am.’\n\n@teslaownersSV looks back at how AI changed his daily workload over the course of 2026. https://t.co/CGB92CWeYt",
-      "link": "https://x.com/Newsforce/status/2136435539934928921",
-      "date": "Fri Dec 25 12:15:00 +0000 2026",
-      "tweet_id": "2136435539934928921",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
-          "local": "2136435539934928921_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135033851906777088/vid/avc1/1920x1080/rFQxUdcJnc-vMOkZ.mp4",
-          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135033851906777088/img/0lslTBrfAKLS6MMo.jpg",
-          "local": "2136435539934928921_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "与人工智能合作的一年 |堆栈\n\n“我无法告诉你我的生活改善了多少，效率提高了多少。”\n\n@teslaownersSV 回顾了 2026 年人工智能如何改变他的日常工作量。https://t.co/CGB92CWeYt"
-    },
-    {
-      "text": "AOC: \"Elon Musk is not a scientist. He is not an engineer. He is a billionaire con man with a lot of money.\"\n\nFate loves irony https://t.co/RlWXcTUAdI",
-      "link": "https://x.com/teslaownersSV/status/2136416797649707093",
-      "date": "Fri Dec 25 11:00:31 +0000 2026",
-      "tweet_id": "2136416797649707093",
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136416765210918912/pu/vid/avc1/1080x1920/M6jsTOmFAMahi35z.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136416765210918912/pu/img/-o-FOZdf7YzR__5u.jpg",
-          "local": "2136416797649707093_0.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2136416765210918912/pu/vid/avc1/1080x1920/M6jsTOmFAMahi35z.mp4?tag=14",
-          "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2136416765210918912/pu/img/-o-FOZdf7YzR__5u.jpg",
-          "local": "2136416797649707093_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "AOC：“埃隆·马斯克不是科学家。他不是工程师。他是一个拥有很多钱的亿万富翁骗子。”\n\n命运喜欢讽刺 https://t.co/RlWXcTUAdI"
-    },
-    {
-      "text": "Starlink could reach around 100 Tbps of bandwidth capacity per Starship flight by 2028, more than four times the 24 Tbps achieved on a recent flight.\n\nThe projected increase would come from denser satellite deployment and improved performance per satellite.\n\nElon Musk points to https://t.co/TOfGuLckTg",
-      "link": "https://x.com/teslaownersSV/status/2136407461838152076",
-      "date": "Fri Dec 25 10:23:26 +0000 2026",
-      "tweet_id": "2136407461838152076",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaYLGEybkAAw0M9.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaYLGEybkAAw0M9.jpg?format=jpg&name=large",
-          "local": "2136407461838152076_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaYLGEybkAAw0M9.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaYLGEybkAAw0M9.jpg?format=jpg&name=large",
-          "local": "2136407461838152076_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "到 2028 年，每次 Starship 飞行的 Starlink 带宽容量可能达到约 100 Tbps，是最近一次飞行所达到的 24 Tbps 的四倍多。\n\n预计的增长将来自更密集的卫星部署和每颗卫星性能的提高。\n\n埃隆·马斯克指出 https://t.co/TOfGuLckTg"
-    },
-    {
-      "text": "Tesla Japan vehicles are eligible for a proposed ¥762,000 CEV subsidy under Japan’s 2027 fiscal year budget.\n\nEstimated prices after the subsidy:\n\nModel 3: from ¥4.55 million\n\nModel Y: from ¥4.82 million\n\nModel Y L: from ¥6.72 million\n\nThe subsidy is intended for new vehicle https://t.co/iUVMFsdvlJ",
-      "link": "https://x.com/teslaownersSV/status/2136404134400258387",
-      "date": "Fri Dec 25 10:10:12 +0000 2026",
-      "tweet_id": "2136404134400258387",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaYH6ziakAA9JcM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaYH6ziakAA9JcM.jpg?format=jpg&name=large",
-          "local": "2136404134400258387_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaYH6ziakAA9JcM.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaYH6ziakAA9JcM.jpg?format=jpg&name=large",
-          "local": "2136404134400258387_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "根据日本 2027 财年预算，特斯拉日本汽车有资格获得拟议的 762,000 日元 CEV 补贴。\n\n补贴后预计价格：\n\n型号3：455万日元起\n\nY型：482万日元起\n\nY L型：672万日元起\n\n该补贴适用于新车 https://t.co/iUVMFsdvlJ"
-    },
-    {
-      "text": "Hey @grok\n\n- My best tweet \n- My worst take \n- My funniest tweet \n- My favorite mutual \n- My most famous follower \n- My biggest supporter \n- My most used word \n- Who I talk to the most \n- What I’m famous for (if anything lol) \n- One thing I should leave in 2026",
-      "link": "https://x.com/Newsforce/status/2136400084048789641",
-      "date": "Fri Dec 25 09:54:07 +0000 2026",
-      "tweet_id": "2136400084048789641",
-      "quoted": {
-        "user": "alx",
-        "text": "Hey @grok\n\n- My best tweet \n- My worst take \n- My funniest tweet \n- My favorite mutual \n- My most famous follower \n- My biggest supporter \n- My most used word \n- Who I talk to the most \n- What I’m famous for (if anything lol) \n- One thing I should leave in 2026",
-        "text_zh": "嘿@grok\n\n- 我最好的推文 \n- 我最糟糕的看法 \n- 我最有趣的推文 \n- 我最喜欢的共同点 \n- 我最著名的追随者 \n- 我最大的支持者 \n- 我最常用的词 \n- 我和谁说话最多 \n- 我因什么而出名（如果有的话，哈哈） \n- 2026 年我应该离开的一件事"
-      },
-      "ctx_done": 1,
-      "text_zh": "嘿@grok\n\n- 我最好的推文 \n- 我最糟糕的看法 \n- 我最有趣的推文 \n- 我最喜欢的共同点 \n- 我最著名的追随者 \n- 我最大的支持者 \n- 我最常用的词 \n- 我和谁说话最多 \n- 我因什么而出名（如果有的话，哈哈） \n- 2026 年我应该离开的一件事"
-    },
-    {
-      "text": "Starlink Mobile is now live in Seychelles with Airtel, giving people across the islands a way to stay connected beyond cell towers.\n\nAirtel customers with compatible Android phones can send texts and use low-bandwidth apps like WhatsApp and maps in cellular dead zones, with a",
-      "link": "https://x.com/teslaownersSV/status/2136385682729791802",
-      "date": "Fri Dec 25 08:56:53 +0000 2026",
-      "tweet_id": "2136385682729791802",
-      "quoted": {
-        "user": "Starlink",
-        "text": "Starlink Mobile is now available in Seychelles with Airtel. Airtel customers can stay connected with SMS and messaging apps on their phones, even in cellular dead zones 📱🛰️ https://t.co/KDYx7cjH8F",
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=large",
-            "local": "2136385682729791802q_0.jpg"
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=medium",
-            "full": "https://pbs.twimg.com/media/HaQApSobQAAXaS4.jpg?format=jpg&name=large",
-            "local": "2136385682729791802q_1.jpg"
-          }
-        ],
-        "text_zh": "Starlink Mobile 现已通过 Airtel 在塞舌尔推出。 Airtel 客户可以通过手机上的短信和消息应用程序保持联系，即使在蜂窝盲区 📱🛰️ https://t.co/KDYx7cjH8F"
-      },
-      "ctx_done": 1,
-      "text_zh": "Starlink Mobile 现已与 Airtel 一起在塞舌尔上线，为岛上的人们提供了一种超越手机信号塔保持联系的方式。\n\n拥有兼容 Android 手机的 Airtel 客户可以在蜂窝死区发送短信并使用 WhatsApp 等低带宽应用程序和地图，"
-    },
-    {
-      "text": "Elon Musk with his family on Christmas Eve 1996, their first Christmas in the USA.\nPhoto: Maye Musk https://t.co/bukt8ZTfBN",
-      "link": "https://x.com/teslaownersSV/status/2136376901102919960",
-      "date": "Fri Dec 25 08:21:59 +0000 2026",
-      "tweet_id": "2136376901102919960",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaXveIXWoAAn-4g.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaXveIXWoAAn-4g.jpg?format=jpg&name=large",
-          "local": "2136376901102919960_0.jpg"
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaXveIXWoAAn-4g.jpg?format=jpg&name=medium",
-          "full": "https://pbs.twimg.com/media/HaXveIXWoAAn-4g.jpg?format=jpg&name=large",
-          "local": "2136376901102919960_1.jpg"
-        }
-      ],
-      "ctx_done": 1,
-      "text_zh": "1996 年平安夜，埃隆·马斯克 (Elon Musk) 与家人在美国度过的第一个圣诞节。\n照片：Maye Musk https://t.co/bukt8ZTfBN"
     }
   ]
 }
