@@ -1,6 +1,6 @@
 {
   "username": "teslaownersSV",
-  "updated_at": "2027-01-02T05:44:11Z",
+  "updated_at": "2027-01-02T13:27:40Z",
   "count": 200,
   "tweets": [
     {
@@ -8,21 +8,24 @@
       "link": "https://x.com/teslaownersSV/status/2139223990518575390",
       "date": "Sat Jan 02 04:55:18 +0000 2027",
       "tweet_id": "2139223990518575390",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "“别让我一个人在这儿跳舞”"
     },
     {
       "text": "RT @teslaownersSV: I built this Super Heavy booster-catch game with Grok 5 in Grok Build. Catching it is harder than it looks.\n@elonmusk ht…",
       "link": "https://x.com/teslaownersSV/status/2139204991453962749",
       "date": "Sat Jan 02 03:39:49 +0000 2027",
       "tweet_id": "2139204991453962749",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：我在 Grok Build 中使用 Grok 5 构建了这款 Super Heavy booster-catch 游戏。抓住它比看起来更难。\n@elonmusk ht…"
     },
     {
       "text": "RT @teslaownersSV: I built this Roadster Rocket game with Grok 5 in Grok Build. Flying a Roadster through sky rings is harder than it looks…",
       "link": "https://x.com/teslaownersSV/status/2139204964589387809",
       "date": "Sat Jan 02 03:39:42 +0000 2027",
       "tweet_id": "2139204964589387809",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "RT @teslaownersSV：我在 Grok Build 中使用 Grok 5 构建了这款 Roadster Rocket 游戏。驾驶敞篷跑车穿过天环比看起来更难……"
     },
     {
       "text": "Everyone's dancing. Elon is already on Mars.\n@elonmusk\n\nVideo: Dillon Loomis https://t.co/r2vjkFlSg6",
@@ -43,7 +46,8 @@
           "local": "2139204323745611883_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "每个人都在跳舞。埃隆已经在火星上。\n@埃隆马斯克\n\n视频：狄龙·卢米斯 https://t.co/r2vjkFlSg6"
     },
     {
       "text": "I built this Roadster Rocket game with Grok 5 in Grok Build. Flying a Roadster through sky rings is harder than it looks.\n@elonmusk https://t.co/eiiMuoofkk",
@@ -64,7 +68,8 @@
           "local": "2139198070118142095_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "我在 Grok Build 中使用 Grok 5 构建了这款 Roadster Rocket 游戏。驾驶敞篷跑车穿过天环比看起来更难。\n@elonmusk https://t.co/eiiMuoofkk"
     },
     {
       "text": "FSD 15.2.1 has these parking lots mapped out, and I can tap a spot to send my truck there. In the second lot of this drive, I pointed out that it also knows where the streets are. https://t.co/8M8c1wdXSY",
@@ -85,7 +90,8 @@
           "local": "2139197536761946318_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "FSD 15.2.1 绘制了这些停车场，我可以点击一个位置将我的卡车送到那里。在本次驾驶的第二部分中，我指出它也知道街道在哪里。 https://t.co/8M8c1wdXSY"
     },
     {
       "text": "Tapping the screen in a parking lot is enough to send my Cybertruck where I want it to go. \"It is pretty insane that I can pretty much have a remote control car by just tapping my truck.\" https://t.co/uljau2OHQ7",
@@ -106,7 +112,8 @@
           "local": "2139191259486957671_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "在停车场点击屏幕就足以将我的 Cyber​​truck 发送到我想去的地方。 “这太疯狂了，我只需点击我的卡车就可以拥有一辆遥控汽车。” https://t.co/uljau2OHQ7"
     },
     {
       "text": "I built this Super Heavy booster-catch game with Grok 5 in Grok Build. Catching it is harder than it looks.\n@elonmusk https://t.co/HniJPb6mtB",
@@ -127,7 +134,8 @@
           "local": "2139187795977539888_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "我在 Grok Build 中使用 Grok 5 构建了这款 Super Heavy booster-catch 游戏。抓住它比看起来更难。\n@elonmusk https://t.co/HniJPb6mtB"
     },
     {
       "text": "When I thought a parking spot might get my truck stuck, FSD 15.2.1 let me cancel it and back into a different spot. \"You get to kind of control your own destiny. That's huge in situations like this.\" https://t.co/lPG7w7Jxle",
@@ -148,14 +156,16 @@
           "local": "2139184967431135246_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "当我认为某个停车位可能会让我的卡车卡住时，FSD 15.2.1 让我取消停车并返回到另一个停车位。 “你可以控制自己的命运。在这种情况下，这是很重要的。” https://t.co/lPG7w7Jxle"
     },
     {
       "text": "OMG Grok 5 is absolutely INSANE!!!!! I am creating games with only a prompt!!!! \n\nHOLY CRAP @elonmusk",
       "link": "https://x.com/teslaownersSV/status/2139184682566885874",
       "date": "Sat Jan 02 02:19:07 +0000 2027",
       "tweet_id": "2139184682566885874",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "天哪，Grok 5 绝对是疯狂的！！！！我正在创建游戏，只有提示！！！！ \n\n天哪@elonmusk"
     },
     {
       "text": "FSD 15.2.1 found its own parking spot after I selected the school parking lot just before it pulled over. It went into the lot, looped around, and parked. https://t.co/TuKNUhAcpj",
@@ -176,14 +186,16 @@
           "local": "2139178671394967727_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "在我选择学校停车场后，FSD 15.2.1 在它靠边停车之前找到了自己的停车位。它走进停车场，绕了一圈，然后停了下来。 https://t.co/TuKNUhAcpj"
     },
     {
       "text": "RT @Giga_tito: Today marks a significant milestone in my life -\n\nOn January 1st 2026, I was diagnosed with Leukemia and my whole world felt…",
       "link": "https://x.com/teslaownersSV/status/2139167375975170235",
       "date": "Sat Jan 02 01:10:20 +0000 2027",
       "tweet_id": "2139167375975170235",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "RT @Giga_tito：今天标志着我生命中的一个重要里程碑 -\n\n2026 年 1 月 1 日，我被诊断出患有白血病，我的整个世界都感到……"
     },
     {
       "text": "UPDATE: SpaceXSI says you'll be able to use Grok models in the Grok app, Grok Build and the API to build your own AI models and products.\n\nTwo limits stay: no distilling or extracting its models, and Grok Bot and third-party models in Grok Build still can't be used to build https://t.co/8OV5fKCUyT",
@@ -206,9 +218,11 @@
       ],
       "quoted": {
         "user": "SpaceXSI",
-        "text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting"
+        "text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting",
+        "text_zh": "Grok 5 旨在帮助您进行 SI/AI 工作。我们的术语应该清楚地说明这一点，因此我们正在澄清它们。\n\n您将能够在 Grok 应用程序、Grok Build 和 API 中使用 Grok 模型来构建您自己的 AI 模型和产品。两个限制将保留：\n\n- 无需蒸馏或提取"
       },
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "更新：SpaceXSI 表示您将能够在 Grok 应用程序、Grok Build 和 API 中使用 Grok 模型来构建您自己的 AI 模型和产品。\n\n仍然有两个限制：不能蒸馏或提取其模型，并且 Grok Bot 和 Grok Build 中的第三方模型仍然不能用于构建 https://t.co/8OV5fKCUyT"
     },
     {
       "text": "Maye Musk filmed Elon with 7-week-old Lil X in June 2020.\n\n\"Does my voice sound familiar? This is your dad speaking.\" @elonmusk\n\nVideo: Maye Musk https://t.co/mYuZm5aPLv",
@@ -229,14 +243,16 @@
           "local": "2139165423899660685_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "2020 年 6 月，梅耶·马斯克 (Maye Musk) 拍摄了埃隆 (Elon) 与 7 周大的 Lil X 的视频。\n\n“我的声音是不是很熟悉？这是你爸爸在说话。” @埃隆马斯克\n\n视频：梅耶·马斯克 https://t.co/mYuZm5aPLv"
     },
     {
       "text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting",
       "link": "https://x.com/SpaceXSI/status/2139165034978718117",
       "date": "Sat Jan 02 01:01:02 +0000 2027",
       "tweet_id": "2139165034978718117",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "Grok 5 旨在帮助您进行 SI/AI 工作。我们的术语应该清楚地说明这一点，因此我们正在澄清它们。\n\n您将能够在 Grok 应用程序、Grok Build 和 API 中使用 Grok 模型来构建您自己的 AI 模型和产品。两个限制将保留：\n\n- 无需蒸馏或提取"
     },
     {
       "text": "FSD 15.2.1 was about to pull over on the street at the elementary school. I tapped the parking lot at the last second, and it went straight in and parked.\n\n0:00 Late parking lot pick\n0:25 First lot, hopping between spots\n2:02 Tapping and changing spots\n5:42 Backing into a spot https://t.co/7BuCIrFQvW",
@@ -257,7 +273,8 @@
           "local": "2139157516164714890_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "FSD 15.2.1 即将停在小学的街道上。我最后一秒点了停车场，它直接进去停了下来。\n\n0:00 晚到停车场取车\n0:25 第一批，在景点之间跳跃\n2:02 敲击和改变点\n5:42 倒车到指定地点 https://t.co/7BuCIrFQvW"
     },
     {
       "text": "JUST IN: Elon Musk says Grok's terms of service are changing to let users build their own AI.\n\nThat includes AI that competes with them. Most AI companies try to stop users from building rivals.\n\n@elonmusk\n\nSource: Elon Musk on X\n\nhttps://t.co/4g4i9MLsQd https://t.co/qK6DAhaT1D",
@@ -280,9 +297,11 @@
       ],
       "quoted": {
         "user": "elonmusk",
-        "text": "@dogeofficialceo We are changing our ToS to be consistent with this philosophy"
+        "text": "@dogeofficialceo We are changing our ToS to be consistent with this philosophy",
+        "text_zh": "@dogeofficialceo 我们正在更改我们的服务条款以符合这一理念"
       },
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "最新消息：埃隆·马斯克 (Elon Musk) 表示，Grok 的服务条款正在发生变化，以便让用户构建自己的人工智能。\n\n这包括与他们竞争的人工智能。大多数人工智能公司都试图阻止用户建立竞争对手。\n\n@埃隆马斯克\n\n资料来源：Elon Musk 在 X 上\n\nhttps://t.co/4g4i9MLsQd https://t.co/qK6DAhaT1D"
     },
     {
       "text": "Grok 5 is #1 on BenchAudit's Long-Horizon Index at 76.3, ahead of Claude Opus 5.6 at 72.9 and Gemini 4 Neon at 71.2.\nThe index ranks models on audited, multi-step work rather than short tasks.\n@elonmusk https://t.co/FF1M241a62",
@@ -303,7 +322,8 @@
           "local": "2139145077905662348_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 BenchAudit 的长期指数中排名第一，为 76.3，领先于 Claude Opus 5.6（72.9）和 Gemini 4 Neon（71.2）。\n该指数根据经过审核的多步骤工作而不是短期任务对模型进行排名。\n@elonmusk https://t.co/FF1M241a62"
     },
     {
       "text": "Grok 5 takes 2 of the top 3 spots on Cursor's CursorBench 4.1 coding benchmark.\n\nGrok 5 Max is just 0.2 points behind GPT-6.3 Astra Max at about 27% less per task. Grok 5 Medium scores 64.3% at $2.29, beating Claude Opus 5.6 Max at $15.62.\n\nStill in beta. @elonmusk https://t.co/Hj7RWo4aPp",
@@ -324,7 +344,8 @@
           "local": "2139142313217499360_1.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "Grok 5 在 Cursor 的 CursorBench 4.1 编码基准测试中占据前 3 位中的 2 位。\n\nGrok 5 Max 仅落后 GPT-6.3 Astra Max 0.2 个百分点，每项任务减少约 27%。 Grok 5 Medium 得分为 64.3%，售价为 2.29 美元，击败了 Claude Opus 5.6 Max（15.62 美元）。\n\n仍处于测试阶段。 @elonmusk https://t.co/Hj7RWo4aPp"
     },
     {
       "text": "Grok 5 debuts at #1 on BenchAudit's True Index, which ranks models on tests less exposed to training data.\n\nIt scored 78.0, ahead of Claude Opus 5.6 at 73.9 and GPT-6.3 Astra at 70.1. And it's still in beta.\n\n@elonmusk https://t.co/9s3P7KndIG",
@@ -355,7 +376,8 @@
       "tweet_id": "2139137433539051625",
       "quoted": {
         "user": "mattshumer_",
-        "text": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored."
+        "text": "Grok 5 is shockingly good.\n\nAstra 6.3 has been struggling to break through to the next-level physics I want in Aftershock II.\n\nGrok 5 has been running for ~12hrs and it’s made more progress than Astra 6.3 did in weeks!\n\nI’m floored.",
+        "text_zh": "Grok 5 非常好。\n\nAstra 6.3 一直在努力突破我在余震 II 中想要的下一个物理水平。\n\nGrok 5 已经运行了约 12 小时，它比 Astra 6.3 在几周内取得的进展还要多！\n\n我很震惊。"
       },
       "ctx_done": 1,
       "text_zh": "12 小时的 Grok 5 击败了 GPT-6.3 Astra 的几周。\n\n这是来自一位在自己的游戏中推动新水平物理的构建者，而不是来自 xAI。它仍然是一个测试版，现在才从 1,000 名用户扩展到 10,000 名用户。\n\n@elonmusk https://t.co/gdMXskJZIg"
@@ -366,7 +388,8 @@
       "date": "Fri Jan 01 23:10:23 +0000 2027",
       "tweet_id": "2139137186490363987",
       "reply_to": "dogeofficialceo",
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "@dogeofficialceo 我们正在更改我们的服务条款以符合这一理念"
     },
     {
       "text": "Elon Musk and Trump last night. \n\nElon wearing 2027. https://t.co/2sU1rqF087",
@@ -1348,7 +1371,8 @@
           "local": "2138877891043868869_19.jpg"
         }
       ],
-      "ctx_done": 1
+      "ctx_done": 1,
+      "text_zh": "今天是我人生中一个重要的里程碑——\n\n2026 年 1 月 1 日，我被诊断出患有白血病，我的整个世界感觉完全停止了......我真的希望在这次生活更新的摆布下充满恐惧和恐惧，但我内心的其他东西升起 https://t.co/SDC8Ky65ms"
     },
     {
       "text": "What are you hoping for in 2027?",
